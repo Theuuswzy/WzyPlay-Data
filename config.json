@@ -1,0 +1,22 @@
+{
+  "appsJsonUrl": "https://raw.githubusercontent.com/Theuuswzy/WzyPlay-Data/main/apps.json",
+  "mirrorJsonUrl": "https://raw.githubusercontent.com/Theuuswzy/WzyPlay-Data/main/mirror.json",
+  "maintenanceMode": false,
+  "maintenanceMessage": "",
+  "announcement": "",
+  "minStoreVersion": "1.0.0",
+  "latestStoreVersion": "1.0.0",
+  "storeDownloadUrl": "",
+  "supportEmail": "",
+  "enableRebuildDateCheck": true,
+  "socials": {
+    "github": "https://github.com/Theuuswzy",
+    "x": "",
+    "discord": "",
+    "coffee": ""
+  },
+  "devProfile": {
+    "name": "Theuswzy",
+    "bio": "WzyPlay — Loja Android independente desenvolvida por Theuswzy."
+  }
+}
