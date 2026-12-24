@@ -364,6 +364,124 @@
       .hero { padding: 56px 0 24px; }
       .showcase-wrap { margin: 34px auto 64px; }
     }
+
+    /* Interactive Live Catalog Explorer */
+    .catalog-section { margin: 0 auto 78px; }
+    .catalog-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .catalog-search {
+      flex: 1 1 260px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .catalog-search:focus { border-color: var(--accent); }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .cat-chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .cat-chip:hover { color: var(--text); border-color: rgba(255,255,255,0.22); }
+    .cat-chip.active {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: var(--border-strong);
+      color: var(--accent-soft);
+    }
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .app-tile {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .app-tile:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+    .app-head { display: flex; align-items: center; gap: 12px; }
+    .app-ico {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: linear-gradient(135deg, #10b981, #0ea5e9);
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #080b10;
+    }
+    .app-meta { min-width: 0; flex: 1; }
+    .app-name { font-weight: 700; font-size: 0.96rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .app-sub { font-size: 0.78rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .app-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .catalog-more { text-align: center; margin-top: 22px; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 7, 11, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      max-width: 560px;
+      width: 100%;
+      max-height: 86vh;
+      overflow-y: auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .modal-shots {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+    .modal-shots img {
+      height: 220px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+    }
   </style>
 </head>
 <body>
@@ -384,6 +502,7 @@
         <span>WzyPlay</span>
       </a>
       <nav class="nav-links">
+        <a href="#explorar">Catálogo</a>
         <a href="#telas">Telas</a>
         <a href="#recursos">Recursos</a>
         <a href="https://github.com/Theuuswzy/WzyPlay" target="_blank" rel="noopener">GitHub</a>
@@ -471,6 +590,48 @@
       </div>
     </section>
 
+    <section id="explorar" class="catalog-section">
+      <div class="section-head">
+        <h2>Explore o catálogo ao vivo</h2>
+        <p id="catalogCount">Carregando aplicativos em português...</p>
+      </div>
+      <div class="catalog-controls">
+        <input id="catalogSearch" class="catalog-search" type="search" placeholder="Buscar app, jogo, emulador ou categoria..." autocomplete="off" />
+        <div class="chip-row" id="catalogChips">
+          <button class="cat-chip active" data-cat="Todos">Todos</button>
+          <button class="cat-chip" data-cat="Ports & Jogos">Ports &amp; Jogos</button>
+          <button class="cat-chip" data-cat="Mídia">Mídia</button>
+          <button class="cat-chip" data-cat="Utilitários">Utilitários</button>
+          <button class="cat-chip" data-cat="Privacidade">Privacidade</button>
+          <button class="cat-chip" data-cat="PC">PC</button>
+          <button class="cat-chip" data-cat="TV">TV</button>
+        </div>
+      </div>
+      <div id="catalogGrid" class="catalog-grid"></div>
+      <div class="catalog-more">
+        <button id="catalogMoreBtn" class="btn btn-ghost" style="display:none;">Ver mais aplicativos</button>
+      </div>
+    </section>
+
+    <div id="appModal" class="modal-backdrop" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <div class="app-head">
+          <img id="mIcon" class="app-ico" alt="" />
+          <div class="app-meta">
+            <div id="mName" class="app-name" style="font-size:1.2rem;"></div>
+            <div id="mSub" class="app-sub"></div>
+          </div>
+          <button id="mClose" class="cat-chip" aria-label="Fechar">Fechar</button>
+        </div>
+        <p id="mDesc" style="color:var(--muted);font-size:0.93rem;"></p>
+        <div id="mShots" class="modal-shots"></div>
+        <div class="cta-group" style="justify-content:flex-start;">
+          <a class="btn btn-primary" href="https://github.com/Theuuswzy/WzyPlay/releases/download/v1.4.0/WzyPlay-1.4.0.apk">Instalar pelo WzyPlay</a>
+          <a id="mRepo" class="btn btn-ghost" target="_blank" rel="noopener">Fonte oficial</a>
+        </div>
+      </div>
+    </div>
+
     <section class="download-box">
       <h2>Pronto para testar o WzyPlay?</h2>
       <p>Instale uma única vez e receba todas as próximas versões direto por dentro do aplicativo.</p>
@@ -488,5 +649,121 @@
       <a href="./privacy">Privacidade</a>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      let allApps = [];
+      let activeCat = 'Todos';
+      let shown = 12;
+      const grid = document.getElementById('catalogGrid');
+      const countEl = document.getElementById('catalogCount');
+      const searchEl = document.getElementById('catalogSearch');
+      const moreBtn = document.getElementById('catalogMoreBtn');
+      const modal = document.getElementById('appModal');
+
+      function matches(app, q) {
+        if (activeCat !== 'Todos') {
+          const cat = (app.category || '').toLowerCase();
+          const plat = (app.platform || '').toLowerCase();
+          if (activeCat === 'PC' && !plat.includes('pc') && !plat.includes('windows') && !plat.includes('desktop')) return false;
+          else if (activeCat === 'TV' && !plat.includes('tv')) return false;
+          else if (activeCat !== 'PC' && activeCat !== 'TV' && !cat.includes(activeCat.toLowerCase().split(' ')[0])) return false;
+        }
+        if (!q) return true;
+        const hay = `${app.name || ''} ${app.description || ''} ${app.author || ''} ${app.category || ''}`.toLowerCase();
+        return hay.includes(q);
+      }
+
+      function openModal(app) {
+        document.getElementById('mName').textContent = app.name || 'App';
+        document.getElementById('mSub').textContent = `${app.category || 'Geral'} • ${app.author || 'Open Source'}${app.stars ? ' • ★ ' + Number(app.stars).toLocaleString('pt-BR') : ''}`;
+        document.getElementById('mDesc').textContent = app.description || 'Aplicativo verificado no catálogo WzyPlay.';
+        const ico = document.getElementById('mIcon');
+        ico.src = app.icon || '';
+        ico.onerror = () => { ico.style.display = 'none'; };
+        ico.style.display = app.icon ? 'block' : 'none';
+        const repo = document.getElementById('mRepo');
+        repo.href = app.repoUrl || 'https://github.com/Theuuswzy/WzyPlay';
+        const shots = document.getElementById('mShots');
+        shots.innerHTML = '';
+        (app.screenshots || []).slice(0, 5).forEach(u => {
+          const img = document.createElement('img');
+          img.src = u;
+          img.loading = 'lazy';
+          img.onerror = () => img.remove();
+          shots.appendChild(img);
+        });
+        modal.classList.add('open');
+      }
+
+      function render() {
+        const q = (searchEl.value || '').trim().toLowerCase();
+        const filtered = allApps.filter(a => matches(a, q));
+        countEl.textContent = `${filtered.length.toLocaleString('pt-BR')} aplicativos encontrados • atualizado diariamente em PT-BR`;
+        grid.innerHTML = '';
+        filtered.slice(0, shown).forEach(app => {
+          const card = document.createElement('div');
+          card.className = 'app-tile';
+          card.onclick = () => openModal(app);
+          const head = document.createElement('div');
+          head.className = 'app-head';
+          if (app.icon && app.icon.startsWith('http')) {
+            const img = document.createElement('img');
+            img.className = 'app-ico';
+            img.src = app.icon;
+            img.loading = 'lazy';
+            img.alt = app.name || '';
+            img.onerror = () => {
+              const fb = document.createElement('div');
+              fb.className = 'app-ico';
+              fb.textContent = (app.name || 'W')[0].toUpperCase();
+              img.replaceWith(fb);
+            };
+            head.appendChild(img);
+          } else {
+            const fb = document.createElement('div');
+            fb.className = 'app-ico';
+            fb.textContent = (app.name || 'W')[0].toUpperCase();
+            head.appendChild(fb);
+          }
+          const meta = document.createElement('div');
+          meta.className = 'app-meta';
+          meta.innerHTML = `<div class="app-name"></div><div class="app-sub"></div>`;
+          meta.querySelector('.app-name').textContent = app.name || 'App';
+          meta.querySelector('.app-sub').textContent = `${app.category || 'Geral'}${app.stars ? ' • ★ ' + Number(app.stars).toLocaleString('pt-BR') : ''}`;
+          head.appendChild(meta);
+          const desc = document.createElement('div');
+          desc.className = 'app-desc';
+          desc.textContent = app.description || 'Aplicativo disponível no WzyPlay.';
+          card.appendChild(head);
+          card.appendChild(desc);
+          grid.appendChild(card);
+        });
+        moreBtn.style.display = filtered.length > shown ? 'inline-flex' : 'none';
+      }
+
+      document.querySelectorAll('#catalogChips .cat-chip').forEach(btn => {
+        btn.onclick = () => {
+          document.querySelectorAll('#catalogChips .cat-chip').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeCat = btn.dataset.cat;
+          shown = 12;
+          render();
+        };
+      });
+      searchEl.oninput = () => { shown = 12; render(); };
+      moreBtn.onclick = () => { shown += 12; render(); };
+      document.getElementById('mClose').onclick = () => modal.classList.remove('open');
+      modal.onclick = (e) => { if (e.target === modal) modal.classList.remove('open'); };
+
+      fetch('./data/apps.json')
+        .then(r => r.json())
+        .then(data => {
+          allApps = Array.isArray(data) ? data : (data.apps || []);
+          render();
+        })
+        .catch(() => { countEl.textContent = 'Catálogo disponível no aplicativo WzyPlay.'; });
+    })();
+  </script>
 </body>
 </html>
