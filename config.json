@@ -4,9 +4,9 @@
   "maintenanceMessage": "",
   "announcement": "",
   "minStoreVersion": "1.0.0",
-  "latestStoreVersion": "1.1.0",
-  "latestStoreVersionCode": 2,
-  "storeDownloadUrl": "https://github.com/Theuuswzy/WzyPlay/releases/download/v1.1.0/WzyPlay-1.1.0.apk",
+  "latestStoreVersion": "1.2.0",
+  "latestStoreVersionCode": 3,
+  "storeDownloadUrl": "https://github.com/Theuuswzy/WzyPlay/releases/download/v1.2.0/WzyPlay-1.2.0.apk",
   "supportEmail": "",
   "socials": {
     "website": "https://wzyplay.pages.dev/"
