@@ -23,7 +23,9 @@ jobs:
       - name: Build WzyPlay catalog from sources.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/build_wzyplay_catalog.mjs
+        run: |
+          node scripts/build_wzyplay_catalog.mjs
+          cp apps.json site/data/apps.json
 
       - name: Commit updated apps.json
         run: |
