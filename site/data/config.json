@@ -1,0 +1,18 @@
+{
+  "appsJsonUrl": "https://wzyplay.pages.dev/data/apps.json",
+  "maintenanceMode": false,
+  "maintenanceMessage": "",
+  "announcement": "",
+  "minStoreVersion": "1.0.0",
+  "latestStoreVersion": "1.0.0",
+  "latestStoreVersionCode": 1,
+  "storeDownloadUrl": "https://github.com/Theuuswzy/WzyPlay-Data/releases/download/v1.0.0/WzyPlay-1.0.0.apk",
+  "supportEmail": "",
+  "socials": {
+    "website": "https://wzyplay.pages.dev/"
+  },
+  "devProfile": {
+    "name": "Theuswzy",
+    "bio": "WzyPlay — Loja Android independente desenvolvida por Theuswzy."
+  }
+}

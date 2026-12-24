@@ -1,0 +1,36 @@
+name: WzyPlay-Data Daily Catalog Sync
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout WzyPlay-Data
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build WzyPlay catalog from sources.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build_wzyplay_catalog.mjs
+
+      - name: Commit updated apps.json
+        run: |
+          git config user.name "wzyplay-bot"
+          git config user.email "bot@wzyplay.pages.dev"
+          git add apps.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(catalog): automated daily WzyPlay catalog sync"
+            git push
+          fi
