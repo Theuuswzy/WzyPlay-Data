@@ -35,9 +35,11 @@
       "https://apt.izzysoft.de/fdroid/repo/org.polymorphicshade.tubular/en-US/phoneScreenshots/03.png",
       "https://apt.izzysoft.de/fdroid/repo/org.polymorphicshade.tubular/en-US/phoneScreenshots/04.png"
     ],
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/org.polymorphicshade.tubular_1009.apk",
-    "version": "0.28.4",
-    "sizeBytes": 10989082
+    "downloadUrl": "https://github.com/polymorphicshade/Tubular/releases/download/v0.28.4/tubular_v0.28.4.apk",
+    "version": "v0.28.4",
+    "sizeBytes": 10989082,
+    "latestVersion": "v0.28.4",
+    "downloadCount": 60582
   },
   {
     "id": "pu_aurorastore",
@@ -83,9 +85,11 @@
       "https://apt.izzysoft.de/fdroid/repo/com.github.libretube/en-US/phoneScreenshots/Screenshot_2.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.github.libretube/en-US/phoneScreenshots/Screenshot_3.jpg"
     ],
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.github.libretube_72.apk",
+    "downloadUrl": "https://github.com/M66B/NetGuard/releases/download/2.337/NetGuard-v2.337-release.apk",
     "version": "2.337",
-    "sizeBytes": 3222200
+    "sizeBytes": 3222200,
+    "latestVersion": "2.337",
+    "downloadCount": 68698
   },
   {
     "id": "pu_appmanager",
@@ -107,9 +111,11 @@
       "https://apt.izzysoft.de/fdroid/repo/InfinityLoop1309.NewPipeEnhanced/en-US/phoneScreenshots/05-history.jpg",
       "https://apt.izzysoft.de/fdroid/repo/InfinityLoop1309.NewPipeEnhanced/en-US/phoneScreenshots/06-backup.jpg"
     ],
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/InfinityLoop1309.NewPipeEnhanced_111504.apk",
-    "version": "4.1.1",
-    "sizeBytes": 28270163
+    "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
+    "version": "v4.1.1",
+    "sizeBytes": 28270163,
+    "latestVersion": "v4.1.1",
+    "downloadCount": 144966
   },
   {
     "id": "pu_lspatch",
@@ -131,9 +137,11 @@
       "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-5.jpg",
       "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-6.jpg"
     ],
-    "downloadUrl": "https://f-droid.org/repo/oss.krtirtho.spotube_45.apk",
-    "version": "0.6",
-    "sizeBytes": 7205134
+    "downloadUrl": "https://github.com/JingMatrix/LSPatch/releases/download/v1.2/manager-v1.2-487-release.apk",
+    "version": "v1.2",
+    "sizeBytes": 13196420,
+    "latestVersion": "v1.2",
+    "downloadCount": 100845
   },
   {
     "id": "rvx_manager",
@@ -155,9 +163,11 @@
       "https://apt.izzysoft.de/fdroid/repo/com.metrolist.music/en-US/phoneScreenshots/screenshot_5.jpeg",
       "https://apt.izzysoft.de/fdroid/repo/com.metrolist.music/en-US/phoneScreenshots/screenshot_6.jpeg"
     ],
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.metrolist.music_156.apk",
-    "version": "",
-    "sizeBytes": 0
+    "downloadUrl": "https://github.com/inotia00/revanced-manager/releases/download/v1.25.7/rvx-manager-v1.25.7-universal.apk",
+    "version": "v1.25.7",
+    "sizeBytes": 46560732,
+    "latestVersion": "v1.25.7",
+    "downloadCount": 211172
   },
   {
     "id": "revanced_gmscore",
@@ -179,9 +189,11 @@
       "https://apt.izzysoft.de/fdroid/repo/com.dd3boh.outertune/en-US/phoneScreenshots/05.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.dd3boh.outertune/en-US/phoneScreenshots/06.jpg"
     ],
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.dd3boh.outertune_71.apk",
-    "version": "",
-    "sizeBytes": 0
+    "downloadUrl": "https://github.com/ReVanced/GmsCore/releases/download/v0.3.13.2.250932/app.revanced.android.gms-250932004-hw-signed.apk",
+    "version": "v0.3.13.2.250932",
+    "sizeBytes": 105543571,
+    "latestVersion": "v0.3.13.2.250932",
+    "downloadCount": 7737373
   },
   {
     "id": "morphe_desktop",
@@ -219,7 +231,8 @@
     "latestVersion": "v4.9.1",
     "size": "72.5 MB",
     "featured": true,
-    "source": "GitHub"
+    "source": "GitHub",
+    "downloadCount": 478899
   },
   {
     "id": "mihon",
@@ -240,7 +253,8 @@
     "sizeBytes": 27755052,
     "latestVersion": "v0.21.3",
     "size": "26.5 MB",
-    "source": "GitHub"
+    "source": "GitHub",
+    "downloadCount": 1780449
   },
   {
     "id": "seal",
@@ -264,7 +278,8 @@
     "screenshots": [
       "https://f-droid.org/repo/com.junkfood.seal/en-US/phoneScreenshots/1.jpg",
       "https://f-droid.org/repo/com.junkfood.seal/en-US/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 3286177
   },
   {
     "id": "ytdlnis",
@@ -292,7 +307,8 @@
       "https://apt.izzysoft.de/fdroid/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/04.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/05.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/06.jpg"
-    ]
+    ],
+    "downloadCount": 18182
   },
   {
     "id": "antennapod",
@@ -366,7 +382,8 @@
     "stars": 7929,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 428419
   },
   {
     "id": "ppsspp",
@@ -441,7 +458,8 @@
       "https://apt.izzysoft.de/fdroid/repo/io.github.samolego.canta/en-US/phoneScreenshots/screenshot-main.png",
       "https://apt.izzysoft.de/fdroid/repo/io.github.samolego.canta/en-US/phoneScreenshots/screenshot-preset-edit-apps.png",
       "https://apt.izzysoft.de/fdroid/repo/io.github.samolego.canta/en-US/phoneScreenshots/screenshot-preset-screen.png"
-    ]
+    ],
+    "downloadCount": 199393
   },
   {
     "id": "gh_889269724",
@@ -473,7 +491,7 @@
     "icon": "https://packages.codeberg.org/~izzy/fdroid/repo/dev.imranr.obtainium/en-US/icon.png",
     "version": "v1.7.6",
     "latestVersion": "v1.7.6",
-    "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
+    "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
     "repoUrl": "https://github.com/ImranR98/Obtainium",
     "githubRepo": "ImranR98/Obtainium",
     "packageName": "dev.imranr.obtainium",
@@ -489,7 +507,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/dev.imranr.obtainium/en-US/phoneScreenshots/1.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/dev.imranr.obtainium/en-US/phoneScreenshots/2.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/dev.imranr.obtainium/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 247236
   },
   {
     "id": "localsend",
@@ -498,7 +517,7 @@
     "icon": "https://apt.izzysoft.de/fdroid/repo/org.breezyweather/en-US/icon.png",
     "version": "v1.19.1",
     "latestVersion": "v1.19.1",
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/org.breezyweather_60203.apk",
+    "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
     "repoUrl": "https://github.com/localsend/localsend",
     "githubRepo": "localsend/localsend",
     "packageName": "org.breezyweather",
@@ -517,7 +536,8 @@
       "https://apt.izzysoft.de/fdroid/repo/org.breezyweather/en-US/phoneScreenshots/04-main-blocks-2.jpg",
       "https://apt.izzysoft.de/fdroid/repo/org.breezyweather/en-US/phoneScreenshots/05-settings.jpg",
       "https://apt.izzysoft.de/fdroid/repo/org.breezyweather/en-US/phoneScreenshots/06-sources.jpg"
-    ]
+    ],
+    "downloadCount": 698090
   },
   {
     "id": "shizuku",
@@ -541,7 +561,8 @@
     "screenshots": [
       "https://packages.codeberg.org/~izzy/fdroid/repo/moe.shizuku.privileged.api/en-US/phoneScreenshots/1.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/moe.shizuku.privileged.api/en-US/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 4599623
   },
   {
     "id": "installwithoptions",
@@ -550,7 +571,7 @@
     "icon": "https://f-droid.org/repo/com.termux/en-US/icon_7jMZ7XD80oeucmGEaTwktIRZexLtGWvJfKdVD6Wu2SI=.png",
     "version": "0.9.2",
     "latestVersion": "0.9.2",
-    "downloadUrl": "https://f-droid.org/repo/com.termux_1022.apk",
+    "downloadUrl": "https://github.com/zacharee/InstallWithOptions/releases/download/0.9.2/InstallWithOptions_0.9.2-release.apk",
     "repoUrl": "https://github.com/zacharee/InstallWithOptions",
     "githubRepo": "zacharee/InstallWithOptions",
     "packageName": "com.termux",
@@ -567,7 +588,8 @@
       "https://f-droid.org/repo/com.termux/en-US/phoneScreenshots/2.jpg",
       "https://f-droid.org/repo/com.termux/en-US/phoneScreenshots/3.jpg",
       "https://f-droid.org/repo/com.termux/en-US/phoneScreenshots/4.jpg"
-    ]
+    ],
+    "downloadCount": 381616
   },
   {
     "id": "darq",
@@ -597,14 +619,14 @@
     "icon": "https://apt.izzysoft.de/fdroid/repo/deltazero.amarok.foss/en-US/icon.png",
     "version": "v0.10.1",
     "latestVersion": "v0.10.1",
-    "downloadUrl": "https://github.com/deltazefiro/Amarok-Hider/releases/download/v0.10.1/Amarok-v0.10.1-foss.apk",
+    "downloadUrl": "https://github.com/deltazefiro/Amarok-Hider/releases/download/v0.10.1/Amarok-v0.10.1.apk",
     "repoUrl": "https://github.com/deltazefiro/Amarok-Hider",
     "githubRepo": "deltazefiro/Amarok-Hider",
     "packageName": "deltazero.amarok",
     "category": "Shizuku",
     "platform": "Android",
     "size": "7.1 MB",
-    "sizeBytes": 7450557,
+    "sizeBytes": 7619021,
     "author": "deltazefiro",
     "stars": 3400,
     "featured": false,
@@ -615,7 +637,8 @@
       "https://apt.izzysoft.de/fdroid/repo/deltazero.amarok.foss/en-US/phoneScreenshots/3.jpg",
       "https://apt.izzysoft.de/fdroid/repo/deltazero.amarok.foss/en-US/phoneScreenshots/4.jpg",
       "https://apt.izzysoft.de/fdroid/repo/deltazero.amarok.foss/en-US/phoneScreenshots/5.jpg"
-    ]
+    ],
+    "downloadCount": 69964
   },
   {
     "id": "sdmaid-se",
@@ -640,7 +663,8 @@
       "https://f-droid.org/repo/eu.darken.sdmse/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/eu.darken.sdmse/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/eu.darken.sdmse/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 64061
   },
   {
     "id": "material-files",
@@ -665,7 +689,8 @@
       "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 120793
   },
   {
     "id": "organicmaps",
@@ -689,7 +714,8 @@
     "screenshots": [
       "https://f-droid.org/repo/app.organicmaps/en-US/phoneScreenshots/1.jpg",
       "https://f-droid.org/repo/app.organicmaps/en-US/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 15364
   },
   {
     "id": "syncthing-fork",
@@ -714,7 +740,8 @@
       "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 107891
   },
   {
     "id": "lawnchair",
@@ -737,7 +764,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://apt.izzysoft.de/fdroid/repo/app.lawnchair/en-US/phoneScreenshots/device-frame.jpg"
-    ]
+    ],
+    "downloadCount": 288576
   },
   {
     "id": "kiss",
@@ -762,7 +790,8 @@
       "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 2939
   },
   {
     "id": "helboard",
@@ -771,14 +800,14 @@
     "icon": "https://f-droid.org/repo/org.adaway/en-US/icon_tKwcVT8aMbx2qao_fv-a4V5Epua_g0FOYWilovP7yjk=.png",
     "version": "v4.2",
     "latestVersion": "v4.2",
-    "downloadUrl": "https://f-droid.org/repo/org.adaway_60104.apk",
+    "downloadUrl": "https://github.com/HeliBorg/HeliBoard/releases/download/v4.2/HeliBoard_4.2-release.apk",
     "repoUrl": "https://github.com/Helium314/HeliBoard",
     "githubRepo": "Helium314/HeliBoard",
     "packageName": "org.adaway",
     "category": "Personalização",
     "platform": "Android",
     "size": "26.0 MB",
-    "sizeBytes": 27241608,
+    "sizeBytes": 22431797,
     "author": "HeliBorg",
     "stars": 6911,
     "featured": false,
@@ -789,7 +818,8 @@
       "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot3.png",
       "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot4.png",
       "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot5.png"
-    ]
+    ],
+    "downloadCount": 73317
   },
   {
     "id": "keepassdx",
@@ -817,7 +847,8 @@
       "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free/en-US/phoneScreenshots/screen4.png",
       "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free/en-US/phoneScreenshots/screen5.png",
       "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free/en-US/phoneScreenshots/screen6.png"
-    ]
+    ],
+    "downloadCount": 9972
   },
   {
     "id": "bitwarden",
@@ -826,14 +857,14 @@
     "icon": "https://f-droid.org/repo/app.smarttube.fdroid/en-US/icon_KnwIO7D77ElCWoxdIRGY0Z7FNkWDZWDXc_gIIgIBVGA=.png",
     "version": "v2026.12.0-bwpm",
     "latestVersion": "v2026.12.0-bwpm",
-    "downloadUrl": "https://f-droid.org/repo/app.smarttube.fdroid_2489.apk",
+    "downloadUrl": "https://github.com/bitwarden/android/releases/download/v2026.12.0-bwpm/com.x8bit.bitwarden.apk",
     "repoUrl": "https://github.com/bitwarden/android",
     "githubRepo": "bitwarden/android",
     "packageName": "com.teamsmart.videomanager.tv",
     "category": "Privacidade",
     "platform": "Android",
     "size": "95.8 MB",
-    "sizeBytes": 100464191,
+    "sizeBytes": 147087500,
     "author": "bitwarden",
     "stars": 22400,
     "featured": false,
@@ -842,7 +873,8 @@
       "https://f-droid.org/repo/app.smarttube.fdroid/en-US/phoneScreenshots/00.png",
       "https://f-droid.org/repo/app.smarttube.fdroid/en-US/phoneScreenshots/01.png",
       "https://f-droid.org/repo/app.smarttube.fdroid/en-US/phoneScreenshots/02.png"
-    ]
+    ],
+    "downloadCount": 44775
   },
   {
     "id": "aegis",
@@ -870,7 +902,8 @@
       "https://apt.izzysoft.de/fdroid/repo/com.beemdevelopment.aegis/en-US/phoneScreenshots/screenshot4.png",
       "https://apt.izzysoft.de/fdroid/repo/com.beemdevelopment.aegis/en-US/phoneScreenshots/screenshot5.png",
       "https://apt.izzysoft.de/fdroid/repo/com.beemdevelopment.aegis/en-US/phoneScreenshots/screenshot6.png"
-    ]
+    ],
+    "downloadCount": 74039
   },
   {
     "id": "ente-auth",
@@ -915,7 +948,8 @@
     "stars": 8665,
     "featured": true,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 396242
   },
   {
     "id": "thunderbird",
@@ -940,7 +974,8 @@
       "https://f-droid.org/repo/net.thunderbird.android/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/net.thunderbird.android/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/net.thunderbird.android/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 50367
   },
   {
     "id": "fossify-gallery",
@@ -949,14 +984,14 @@
     "icon": "https://f-droid.org/repo/org.fossify.gallery/en-US/icon.png",
     "version": "1.14.3",
     "latestVersion": "1.14.3",
-    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-52-foss-arm64-v8a-release.apk",
+    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-50-foss-release.apk",
     "repoUrl": "https://github.com/FossifyOrg/Gallery",
     "githubRepo": "FossifyOrg/Gallery",
     "packageName": "org.fossify.gallery",
     "category": "Personalização",
     "platform": "Android",
     "size": "16.7 MB",
-    "sizeBytes": 17488062,
+    "sizeBytes": 38543199,
     "author": "FossifyOrg",
     "stars": 4076,
     "featured": false,
@@ -968,7 +1003,8 @@
       "https://apt.izzysoft.de/fdroid/repo/org.fossify.gallery/en-US/phoneScreenshots/4_en-US.png",
       "https://apt.izzysoft.de/fdroid/repo/org.fossify.gallery/en-US/phoneScreenshots/5_en-US.png",
       "https://apt.izzysoft.de/fdroid/repo/org.fossify.gallery/en-US/phoneScreenshots/6_en-US.png"
-    ]
+    ],
+    "downloadCount": 43515
   },
   {
     "id": "fossify-music",
@@ -977,7 +1013,7 @@
     "icon": "https://f-droid.org/repo/org.localsend.localsend_app/en-US/icon_dWMGq3-j8OMRJVh9FIZdNi18jl9qo_z2pjjXR-l_oaI=.png",
     "version": "1.8.6",
     "latestVersion": "1.8.6",
-    "downloadUrl": "https://f-droid.org/repo/org.localsend.localsend_app_663.apk",
+    "downloadUrl": "https://github.com/FossifyOrg/Music-Player/releases/download/1.8.6/musicplayer-19-foss-release.apk",
     "repoUrl": "https://github.com/FossifyOrg/Music-Player",
     "githubRepo": "FossifyOrg/Music-Player",
     "packageName": "org.localsend.localsend_app",
@@ -994,7 +1030,8 @@
       "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/2.png",
       "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/3.png",
       "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/4.png"
-    ]
+    ],
+    "downloadCount": 7592
   },
   {
     "id": "magisk",
@@ -1003,14 +1040,14 @@
     "icon": "https://packages.codeberg.org/~izzy/fdroid/repo/com.topjohnwu.magisk/en-US/icon.png",
     "version": "v31.1",
     "latestVersion": "v31.1",
-    "downloadUrl": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/app-debug.apk",
+    "downloadUrl": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
     "repoUrl": "https://github.com/topjohnwu/Magisk",
     "githubRepo": "topjohnwu/Magisk",
     "packageName": "com.topjohnwu.magisk",
     "category": "Magisk",
     "platform": "Android",
     "size": "35.3 MB",
-    "sizeBytes": 37034525,
+    "sizeBytes": 10679283,
     "author": "topjohnwu",
     "stars": 65080,
     "featured": false,
@@ -1018,7 +1055,8 @@
     "screenshots": [
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.topjohnwu.magisk/en-US/phoneScreenshots/1.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.topjohnwu.magisk/en-US/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 1608113
   },
   {
     "id": "kernelsu",
@@ -1039,7 +1077,8 @@
     "stars": 22564,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 596062
   },
   {
     "id": "lsposed",
@@ -1069,14 +1108,14 @@
     "icon": "https://f-droid.org/repo/org.jellyfin.androidtv/en-US/icon.png",
     "version": "v0.20.3",
     "latestVersion": "v0.20.3",
-    "downloadUrl": "https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.20.3/jellyfin-androidtv-v0.20.3-debug.apk",
+    "downloadUrl": "https://github.com/jellyfin/jellyfin-androidtv/releases/download/v0.20.3/jellyfin-androidtv-v0.20.3-release.apk",
     "repoUrl": "https://github.com/jellyfin/jellyfin-androidtv",
     "githubRepo": "jellyfin/jellyfin-androidtv",
     "packageName": "org.jellyfin.androidtv",
     "category": "Mídia",
     "platform": "TV",
     "size": "49.1 MB",
-    "sizeBytes": 51474423,
+    "sizeBytes": 29957351,
     "author": "jellyfin",
     "stars": 4848,
     "featured": true,
@@ -1085,7 +1124,8 @@
       "https://f-droid.org/repo/org.jellyfin.androidtv/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/org.jellyfin.androidtv/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/org.jellyfin.androidtv/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 3527
   },
   {
     "id": "nova-tv",
@@ -1110,7 +1150,8 @@
       "https://f-droid.org/repo/org.courville.nova/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/org.courville.nova/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/org.courville.nova/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 7337
   },
   {
     "id": "just-player",
@@ -1135,7 +1176,8 @@
       "https://f-droid.org/repo/com.brouken.player/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/com.brouken.player/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.brouken.player/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 12674
   },
   {
     "id": "pc-obs",
@@ -1203,7 +1245,8 @@
       "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/4.png"
-    ]
+    ],
+    "downloadCount": 4379786
   },
   {
     "id": "pc-handbrake",
@@ -1268,7 +1311,8 @@
     "source": "WzyPlay Ports",
     "screenshots": [
       "https://raw.githubusercontent.com/CleverRaven/Cataclysm-DDA/HEAD/data/screenshots/ultica-showcase-sep-2021.png"
-    ]
+    ],
+    "downloadCount": 41286
   },
   {
     "id": "port_vita3k",
@@ -1294,7 +1338,8 @@
       "https://raw.githubusercontent.com/Vita3K/Vita3K-Android/HEAD/_readme/screenshots/A%20Rose%20in%20the%20Twilight.png",
       "https://raw.githubusercontent.com/Vita3K/Vita3K-Android/HEAD/_readme/screenshots/Alone%20With%20You.png",
       "https://raw.githubusercontent.com/Vita3K/Vita3K-Android/HEAD/_readme/screenshots/VA-11%20HALL-A.png"
-    ]
+    ],
+    "downloadCount": 2211951
   },
   {
     "id": "port_melonds",
@@ -1320,7 +1365,8 @@
       "https://raw.githubusercontent.com/rafaelvcaetano/melonDS-android/HEAD/.github/images/screenshot_mobile1.png",
       "https://raw.githubusercontent.com/rafaelvcaetano/melonDS-android/HEAD/.github/images/screenshot_mobile2.png",
       "https://raw.githubusercontent.com/rafaelvcaetano/melonDS-android/HEAD/.github/images/screenshot_mobile3.png"
-    ]
+    ],
+    "downloadCount": 593495
   },
   {
     "id": "port_azahar",
@@ -1341,7 +1387,8 @@
     "stars": 9050,
     "featured": true,
     "source": "WzyPlay Ports",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 266555
   },
   {
     "id": "port_supertuxkart",
@@ -1362,7 +1409,8 @@
     "stars": 5547,
     "featured": true,
     "source": "WzyPlay Ports",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 348441
   },
   {
     "id": "port_luanti",
@@ -1385,7 +1433,8 @@
     "source": "WzyPlay Ports",
     "screenshots": [
       "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/textures/base/pack/logo.png"
-    ]
+    ],
+    "downloadCount": 50370
   },
   {
     "id": "gh_1432967563",
@@ -1411,23 +1460,24 @@
       "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/HEAD/docs/assets/f-agents-en-light.webp",
       "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/HEAD/docs/assets/f-hive-en-light.webp",
       "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/HEAD/docs/assets/f-companion-en-light.webp"
-    ]
+    ],
+    "downloadCount": 136133
   },
   {
     "id": "gh_338719962",
     "name": "ReVanced Manager",
     "description": "Aplicativo oficial open-source do projeto ReVanced para selecionar e aplicar patches no Android.",
     "icon": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png",
-    "version": "v6.2.0",
-    "latestVersion": "v6.2.0",
-    "downloadUrl": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-android-all-arch.apk",
+    "version": "v2.6.0",
+    "latestVersion": "v2.6.0",
+    "downloadUrl": "https://github.com/ReVanced/revanced-manager/releases/download/v2.6.0/revanced-manager-2.6.0.apk",
     "repoUrl": "https://github.com/ReVanced/revanced-manager",
     "githubRepo": "ReVanced/revanced-manager",
     "packageName": "app.revanced.manager.flutter",
     "category": "Música",
     "platform": "Android",
     "size": "90.4 MB",
-    "sizeBytes": 94834905,
+    "sizeBytes": 46860298,
     "author": "team-spotube",
     "stars": 51503,
     "featured": false,
@@ -1435,7 +1485,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/team-spotube/spotube/HEAD/assets/feature-graphics/readme-hero.png",
       "https://raw.githubusercontent.com/team-spotube/spotube/HEAD/assets/feature-graphics/readme-mobile.png"
-    ]
+    ],
+    "downloadCount": 5527456
   },
   {
     "id": "gh_798049841",
@@ -1460,7 +1511,8 @@
       "https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 86099
   },
   {
     "id": "gh_661957079",
@@ -1469,7 +1521,7 @@
     "icon": "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic/en-US/icon.png",
     "version": "v1.13.2",
     "latestVersion": "v1.13.2",
-    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic_65.apk",
+    "downloadUrl": "https://github.com/gkd-kit/gkd/releases/download/v1.13.2/gkd-v1.13.2.apk",
     "repoUrl": "https://github.com/gkd-kit/gkd",
     "githubRepo": "gkd-kit/gkd",
     "packageName": "com.maxrave.simpmusic",
@@ -1488,7 +1540,8 @@
       "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic/en-US/phoneScreenshots/12.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic/en-US/phoneScreenshots/13.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic/en-US/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 54992
   },
   {
     "id": "gh_1101281251",
@@ -1515,7 +1568,8 @@
       "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/home.png",
       "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/search.png",
       "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/settings.png"
-    ]
+    ],
+    "downloadCount": 482133
   },
   {
     "id": "gh_110178895",
@@ -1536,7 +1590,8 @@
     "stars": 24581,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 143703
   },
   {
     "id": "gh_73614722",
@@ -1562,7 +1617,8 @@
       "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/StructureChart3.jpg",
       "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p1.png",
       "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
-    ]
+    ],
+    "downloadCount": 295
   },
   {
     "id": "gh_1380117",
@@ -1585,23 +1641,24 @@
     "source": "GitHub",
     "screenshots": [
       "https://github.com/getlantern/.github/blob/main/resources/cover_page.png"
-    ]
+    ],
+    "downloadCount": 30337
   },
   {
     "id": "gh_478710402",
     "name": "ImageToolbox",
     "description": "🖼️ Image Toolbox é um aplicativo poderoso para manipulação avançada de imagens. Oferece dezenas de recursos, desde ferramentas básicas como cortar e desenhar até filtros, OCR e uma ampla gama de opções de processamento de imagem.",
     "icon": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "4.2.0",
-    "latestVersion": "4.2.0",
-    "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.2.0/image-toolbox-4.2.0-arm64-v8a.apk",
+    "version": "4.3.1",
+    "latestVersion": "4.3.1",
+    "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-arm64-v8a.apk",
     "repoUrl": "https://github.com/T8RIN/ImageToolbox",
     "githubRepo": "T8RIN/ImageToolbox",
     "packageName": "ru.tech.imageresizershrinker",
     "category": "Leitura",
     "platform": "Android",
     "size": "112.4 MB",
-    "sizeBytes": 117873788,
+    "sizeBytes": 126820058,
     "author": "T8RIN",
     "stars": 16219,
     "featured": false,
@@ -1612,23 +1669,24 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/ru.tech.imageresizershrinker/en-US/phoneScreenshots/03.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/ru.tech.imageresizershrinker/en-US/phoneScreenshots/04.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/ru.tech.imageresizershrinker/en-US/phoneScreenshots/05.jpg"
-    ]
+    ],
+    "downloadCount": 9760
   },
   {
     "id": "gh_142308181",
     "name": "Gsy Github App Flutter",
     "description": "Flutter é um projeto de código aberto ultracompleto, com recursos avançados e adequado para aprendizado e uso diário. Vantagens da série GSYGithubApp: Atualmente temos sete versões de Flutter, Weex, ReactNative, Kotlin View, Kotlin Jetpack Compose, Compose MultiPlatform e Harmony ArkUI, com funções completas. A tecnologia dentro da estrutura do projeto cobre uma ampla gama de tópicos, com alto grau de conclusão, manutenção contínua e artigos de apoio, adequados para aprendizagem abrangente e referência de comparação.",
     "icon": "https://raw.githubusercontent.com/CarGuo/gsy_github_app_flutter/HEAD/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "8.2.2",
-    "latestVersion": "8.2.2",
-    "downloadUrl": "https://github.com/CarGuo/gsy_github_app_flutter/releases/download/8.2.2/app-release.apk",
+    "version": "8.2.6",
+    "latestVersion": "8.2.6",
+    "downloadUrl": "https://github.com/CarGuo/gsy_github_app_flutter/releases/download/8.2.6/app-release.apk",
     "repoUrl": "https://github.com/CarGuo/gsy_github_app_flutter",
     "githubRepo": "CarGuo/gsy_github_app_flutter",
     "packageName": "com.shuyu.gsygithub.gsygithubappflutter",
     "category": "Personalização",
     "platform": "Android",
     "size": "16.8 MB",
-    "sizeBytes": 17577915,
+    "sizeBytes": 17883178,
     "author": "CarGuo",
     "stars": 15520,
     "featured": false,
@@ -1638,23 +1696,24 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.shuyu.gsygithub.gsygithubappflutter/en-US/phoneScreenshots/02.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.shuyu.gsygithub.gsygithubappflutter/en-US/phoneScreenshots/03.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.shuyu.gsygithub.gsygithubappflutter/en-US/phoneScreenshots/04.jpg"
-    ]
+    ],
+    "downloadCount": 9
   },
   {
     "id": "gh_1426780056",
     "name": "Aerial Tv",
     "description": "Um desktop limpo para TVs domésticas: o desktop Android TV de código aberto foi projetado com referência ao tvOS. Não contém anúncios e assume o controle automaticamente após a inicialização. Um iniciador estilo tvOS para Xiaomi, TCL e outras TVs do mercado chinês.",
     "icon": "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "v2.35",
-    "latestVersion": "v2.35",
-    "downloadUrl": "https://github.com/pengchujin/aerial-tv/releases/download/v2.35/aerial-guard.apk",
+    "version": "v2.36",
+    "latestVersion": "v2.36",
+    "downloadUrl": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
     "repoUrl": "https://github.com/pengchujin/aerial-tv",
     "githubRepo": "pengchujin/aerial-tv",
     "packageName": "",
     "category": "Mídia",
     "platform": "Android",
     "size": "3.1 MB",
-    "sizeBytes": 3274584,
+    "sizeBytes": 3277982,
     "author": "pengchujin",
     "stars": 15310,
     "featured": false,
@@ -1664,23 +1723,24 @@
       "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/site/img/stock-xiaomi.jpg",
       "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/site/img/focus.jpg",
       "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/site/img/grid.jpg"
-    ]
+    ],
+    "downloadCount": 5343
   },
   {
     "id": "gh_1438540053",
     "name": "Mika",
     "description": "Um agente de IA no dispositivo para Android que opera aplicativos e a Web para realizar tarefas para você.",
     "icon": "https://raw.githubusercontent.com/wangzan101/Mika/HEAD/docs/media/logo.png",
-    "version": "v0.1.72",
-    "latestVersion": "v0.1.72",
-    "downloadUrl": "https://github.com/wangzan101/Mika/releases/download/v0.1.72/Mika-v0.1.72-arm64.apk",
+    "version": "v0.1.73",
+    "latestVersion": "v0.1.73",
+    "downloadUrl": "https://github.com/wangzan101/Mika/releases/download/v0.1.73/Mika-v0.1.73-arm64.apk",
     "repoUrl": "https://github.com/wangzan101/Mika",
     "githubRepo": "wangzan101/Mika",
     "packageName": "",
     "category": "Internet",
     "platform": "Android",
     "size": "158.1 MB",
-    "sizeBytes": 165810631,
+    "sizeBytes": 165990707,
     "author": "wangzan101",
     "stars": 12068,
     "featured": false,
@@ -1690,7 +1750,8 @@
       "https://raw.githubusercontent.com/wangzan101/Mika/HEAD/docs/media/readme/app-capsule-order.webp",
       "https://raw.githubusercontent.com/wangzan101/Mika/HEAD/docs/media/readme/app-ask-screen-save.webp",
       "https://raw.githubusercontent.com/wangzan101/Mika/HEAD/docs/media/readme/web-compare-phones.webp"
-    ]
+    ],
+    "downloadCount": 4617
   },
   {
     "id": "gh_251396732",
@@ -1713,7 +1774,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/niedev/RTranslator/v2.00/images/Paypal.png"
-    ]
+    ],
+    "downloadCount": 35397
   },
   {
     "id": "gh_1404840859",
@@ -1739,7 +1801,8 @@
       "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-hive-light.png",
       "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-hive-dark.png",
       "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-bloom-home.png"
-    ]
+    ],
+    "downloadCount": 80560
   },
   {
     "id": "gh_26357991",
@@ -1748,14 +1811,14 @@
     "icon": "https://f-droid.org/repo/org.isoron.uhabits/en-US/icon_dhJtIjNYdwt-e9Ky5Xm91xiWo0HtQPSEiEHTCAigQeQ=.png",
     "version": "v2.3.2",
     "latestVersion": "v2.3.2",
-    "downloadUrl": "https://github.com/iSoron/uhabits/releases/download/v2.3.2/loop-2.3.2-debug.apk",
+    "downloadUrl": "https://github.com/iSoron/uhabits/releases/download/v2.3.2/loop-2.3.2-release.apk",
     "repoUrl": "https://github.com/iSoron/uhabits",
     "githubRepo": "iSoron/uhabits",
     "packageName": "org.isoron.uhabits",
     "category": "Utilitários",
     "platform": "Android",
     "size": "27.2 MB",
-    "sizeBytes": 28514064,
+    "sizeBytes": 10665578,
     "author": "iSoron",
     "stars": 10546,
     "featured": false,
@@ -1766,7 +1829,8 @@
       "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 7295
   },
   {
     "id": "gh_946702247",
@@ -1789,7 +1853,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/rikkahub/rikkahub/HEAD/docs/img/poster.png"
-    ]
+    ],
+    "downloadCount": 5664
   },
   {
     "id": "gh_1048623630",
@@ -1816,23 +1881,24 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/moe.koiverse.archivetune/en-US/phoneScreenshots/screenshot_3.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/moe.koiverse.archivetune/en-US/phoneScreenshots/screenshot_4.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/moe.koiverse.archivetune/en-US/phoneScreenshots/screenshot_5.jpg"
-    ]
+    ],
+    "downloadCount": 315834
   },
   {
     "id": "gh_405856817",
     "name": "ServerBox",
     "description": "ServerBox — aplicativo de gerenciamento e monitoramento de servidor multiplataforma (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent e mais) com monitor web auto-hospedado, em Flutter & Rust.",
     "icon": "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "v1.0.2205",
-    "latestVersion": "v1.0.2205",
-    "downloadUrl": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2205/ServerBox_v1.0.2205_arm64.apk",
+    "version": "v1.0.2209",
+    "latestVersion": "v1.0.2209",
+    "downloadUrl": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_arm64.apk",
     "repoUrl": "https://github.com/lollipopkit/ServerBox",
     "githubRepo": "lollipopkit/ServerBox",
     "packageName": "tech.lolli.toolbox",
     "category": "Privacidade",
     "platform": "Android",
     "size": "67.0 MB",
-    "sizeBytes": 70267579,
+    "sizeBytes": 70279867,
     "author": "lollipopkit",
     "stars": 9373,
     "featured": false,
@@ -1840,7 +1906,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
       "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 4590
   },
   {
     "id": "gh_178835117",
@@ -1866,7 +1933,8 @@
       "https://raw.githubusercontent.com/CeuiLiSA/Pixiv-Shaft/HEAD/snap/pixshaft/frames/detail.webp",
       "https://raw.githubusercontent.com/CeuiLiSA/Pixiv-Shaft/HEAD/snap/pixshaft/frames/filters.webp",
       "https://raw.githubusercontent.com/CeuiLiSA/Pixiv-Shaft/HEAD/snap/pixshaft/frames/profile.webp"
-    ]
+    ],
+    "downloadCount": 4232
   },
   {
     "id": "gh_389813360",
@@ -1890,7 +1958,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/ComicSparks/pikapika/HEAD/images/reader.png",
       "https://raw.githubusercontent.com/ComicSparks/pikapika/HEAD/images/technologies.png"
-    ]
+    ],
+    "downloadCount": 3199
   },
   {
     "id": "gh_217150613",
@@ -1899,14 +1968,14 @@
     "icon": "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "v1.13.11",
     "latestVersion": "v1.13.11",
-    "downloadUrl": "https://github.com/Acode-Foundation/Acode/releases/download/v1.13.11/app-fdroid.apk",
+    "downloadUrl": "https://github.com/Acode-Foundation/Acode/releases/download/v1.13.11/app-normal.apk",
     "repoUrl": "https://github.com/Acode-Foundation/Acode",
     "githubRepo": "Acode-Foundation/Acode",
     "packageName": "",
     "category": "Privacidade",
     "platform": "Android",
     "size": "23.1 MB",
-    "sizeBytes": 24232645,
+    "sizeBytes": 40101977,
     "author": "Acode-Foundation",
     "stars": 8315,
     "featured": false,
@@ -1915,23 +1984,24 @@
       "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 6192
   },
   {
     "id": "gh_510342492",
     "name": "Client",
     "description": "Cliente F-Droid sem desordem, [espelho] https://codeberg.org/droidify/client",
     "icon": "https://raw.githubusercontent.com/Droid-ify/client/HEAD/metadata/en-US/images/icon.png",
-    "version": "v0.7.8",
-    "latestVersion": "v0.7.8",
-    "downloadUrl": "https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk",
+    "version": "v0.7.9",
+    "latestVersion": "v0.7.9",
+    "downloadUrl": "https://github.com/Droid-ify/client/releases/download/v0.7.9/app-release.apk",
     "repoUrl": "https://github.com/Droid-ify/client",
     "githubRepo": "Droid-ify/client",
     "packageName": "com.looker.droidify",
     "category": "Dev",
     "platform": "Android",
     "size": "5.7 MB",
-    "sizeBytes": 5997579,
+    "sizeBytes": 6034443,
     "author": "Droid-ify",
     "stars": 7949,
     "featured": false,
@@ -1941,7 +2011,8 @@
       "https://f-droid.org/repo/com.looker.droidify/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.looker.droidify/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/com.looker.droidify/en-US/phoneScreenshots/4.png"
-    ]
+    ],
+    "downloadCount": 3340
   },
   {
     "id": "gh_12989790",
@@ -1965,28 +2036,30 @@
     "screenshots": [
       "https://f-droid.org/repo/com.limelight/en-US/phoneScreenshots/1-pc.png",
       "https://f-droid.org/repo/com.limelight/en-US/phoneScreenshots/2-settings.png"
-    ]
+    ],
+    "downloadCount": 164968
   },
   {
     "id": "gh_390549311",
     "name": "SaltPlayerSource",
     "description": "Um reprodutor de música local multiplataforma em desenvolvimento contínuo desde 2020, atendendo a mais de um milhão de usuários. Este repositório é usado para rastreamento de problemas e lançamentos oficiais de pacotes Android.",
     "icon": "",
-    "version": "13.0.0",
-    "latestVersion": "13.0.0",
-    "downloadUrl": "https://github.com/Moriafly/SaltPlayerSource/releases/download/13.0.0/13.0.0-2026122201-official-arm64-v8a.apk",
+    "version": "13.1.0",
+    "latestVersion": "13.1.0",
+    "downloadUrl": "https://github.com/Moriafly/SaltPlayerSource/releases/download/13.1.0/13.1.0-2026122401-official-arm64-v8a.apk",
     "repoUrl": "https://github.com/Moriafly/SaltPlayerSource",
     "githubRepo": "Moriafly/SaltPlayerSource",
     "packageName": "",
     "category": "Música",
     "platform": "Android",
     "size": "14.9 MB",
-    "sizeBytes": 15672201,
+    "sizeBytes": 16044571,
     "author": "Moriafly",
     "stars": 7886,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 1697
   },
   {
     "id": "gh_1317174837",
@@ -2009,23 +2082,24 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/Clash-Projects/LastWave-Native/HEAD/assets/LastWave_banner_v2_1440p.png"
-    ]
+    ],
+    "downloadCount": 70407
   },
   {
     "id": "gh_418086942",
     "name": "Plain App",
     "description": "🔥 PlainApp é um aplicativo de código aberto que permite gerenciar seu telefone com segurança a partir de um navegador da web. Acesse arquivos, mídia, contatos, SMS, chamadas e muito mais por meio de uma interface simples e fácil de usar em seu desktop.",
     "icon": "https://raw.githubusercontent.com/plainhub/plain-app/HEAD/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "v4.0.15",
-    "latestVersion": "v4.0.15",
-    "downloadUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.15/PlainApp-4.0.15-64bit-Recommended.apk",
+    "version": "v4.0.17",
+    "latestVersion": "v4.0.17",
+    "downloadUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.17/PlainApp-4.0.17-64bit-Recommended.apk",
     "repoUrl": "https://github.com/plainhub/plain-app",
     "githubRepo": "plainhub/plain-app",
     "packageName": "com.ismartcoding.plain",
     "category": "Música",
     "platform": "Android",
     "size": "76.3 MB",
-    "sizeBytes": 80008315,
+    "sizeBytes": 80645925,
     "author": "plainhub",
     "stars": 7461,
     "featured": false,
@@ -2034,7 +2108,8 @@
       "https://raw.githubusercontent.com/plainhub/plain-app/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/plainhub/plain-app/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/plainhub/plain-app/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 902
   },
   {
     "id": "gh_248400799",
@@ -2057,7 +2132,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png"
-    ]
+    ],
+    "downloadCount": 11950
   },
   {
     "id": "gh_600800971",
@@ -2083,7 +2159,8 @@
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/collection_light_2.webp",
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/collection_light_3.webp",
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/collection_light_4.webp"
-    ]
+    ],
+    "downloadCount": 97764
   },
   {
     "id": "gh_987110251",
@@ -2109,7 +2186,8 @@
       "https://raw.githubusercontent.com/PixelPlayerHQ/PixelPlayer/HEAD/assets/screenshot2.jpeg",
       "https://raw.githubusercontent.com/PixelPlayerHQ/PixelPlayer/HEAD/assets/screenshot3.jpeg",
       "https://raw.githubusercontent.com/PixelPlayerHQ/PixelPlayer/HEAD/assets/screenshot4.jpeg"
-    ]
+    ],
+    "downloadCount": 170150
   },
   {
     "id": "gh_573284038",
@@ -2135,7 +2213,8 @@
       "https://raw.githubusercontent.com/reqable/reqable-app/HEAD/arts/screenshot_en_01.png",
       "https://raw.githubusercontent.com/reqable/reqable-app/HEAD/arts/screenshot_en_02.png",
       "https://raw.githubusercontent.com/reqable/reqable-app/HEAD/arts/screenshot_en_03.png"
-    ]
+    ],
+    "downloadCount": 16724
   },
   {
     "id": "gh_37333214",
@@ -2161,7 +2240,8 @@
       "https://raw.githubusercontent.com/naman14/Timber/master/graphics/screen3.png",
       "https://raw.githubusercontent.com/naman14/Timber/master/graphics/screen7.png",
       "https://raw.githubusercontent.com/naman14/Timber/master/graphics/screen8.png"
-    ]
+    ],
+    "downloadCount": 5477
   },
   {
     "id": "gh_293227683",
@@ -2184,7 +2264,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://user-images.githubusercontent.com/8813304/112016144-1e21ef00-8b35-11eb-8c33-362c8cbe6c0d.gif"
-    ]
+    ],
+    "downloadCount": 499
   },
   {
     "id": "gh_101451042",
@@ -2193,7 +2274,7 @@
     "icon": "https://f-droid.org/repo/com.celzero.bravedns/en-US/icon_1LYCbwQOGxYH9GDQZoFTraB2-nClFIEhkveS67mTONQ=.png",
     "version": "v2026.10.0",
     "latestVersion": "v2026.10.0",
-    "downloadUrl": "https://f-droid.org/repo/com.celzero.bravedns_709.apk",
+    "downloadUrl": "https://github.com/gsantner/markor/releases/download/v2026.10.0/net.gsantner.markor-v164-2026.10.0-flavorDefault-release.apk",
     "repoUrl": "https://github.com/gsantner/markor",
     "githubRepo": "gsantner/markor",
     "packageName": "com.celzero.bravedns",
@@ -2212,7 +2293,8 @@
       "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/6.png"
-    ]
+    ],
+    "downloadCount": 22703
   },
   {
     "id": "gh_21833183",
@@ -2237,7 +2319,8 @@
       "https://raw.githubusercontent.com/TeamAmaze/AmazeFileManager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/TeamAmaze/AmazeFileManager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/TeamAmaze/AmazeFileManager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 10615
   },
   {
     "id": "gh_104254445",
@@ -2258,7 +2341,8 @@
     "stars": 6519,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 44844
   },
   {
     "id": "gh_369408234",
@@ -2281,7 +2365,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/CodingGay/BlackDex/HEAD/nop_diff.jpg"
-    ]
+    ],
+    "downloadCount": 180353
   },
   {
     "id": "gh_397334149",
@@ -2304,7 +2389,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/TGX-Android/Telegram-X/HEAD/images/feature.png"
-    ]
+    ],
+    "downloadCount": 50401
   },
   {
     "id": "gh_106549179",
@@ -2327,7 +2413,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://www.bromite.org/android-icon-192x192.png"
-    ]
+    ],
+    "downloadCount": 796750
   },
   {
     "id": "gh_239663876",
@@ -2354,7 +2441,8 @@
       "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/02.jpg",
       "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/02.png",
       "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/03.jpg"
-    ]
+    ],
+    "downloadCount": 519417
   },
   {
     "id": "gh_633432671",
@@ -2380,7 +2468,8 @@
       "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/4.png"
-    ]
+    ],
+    "downloadCount": 408194
   },
   {
     "id": "gh_443774525",
@@ -2405,7 +2494,8 @@
       "https://raw.githubusercontent.com/ComicSparks/jasmine/HEAD/images/app_screen.png",
       "https://raw.githubusercontent.com/ComicSparks/jasmine/HEAD/images/reader_screen.png",
       "https://raw.githubusercontent.com/ComicSparks/jasmine/HEAD/images/technologies.png"
-    ]
+    ],
+    "downloadCount": 26106
   },
   {
     "id": "gh_60561834",
@@ -2430,7 +2520,8 @@
       "https://raw.githubusercontent.com/nextcloud/android/HEAD/doc/App_Screenshots.png",
       "https://raw.githubusercontent.com/nextcloud/android/HEAD/doc/providing-android-app-logs.png",
       "https://github.com/user-attachments/assets/713d71c5-3dec-4ec4-a3f2-8d28d025a9c6"
-    ]
+    ],
+    "downloadCount": 9282
   },
   {
     "id": "gh_200468551",
@@ -2455,7 +2546,8 @@
       "https://raw.githubusercontent.com/deckerst/aves/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/deckerst/aves/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/deckerst/aves/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 97798
   },
   {
     "id": "gh_407972408",
@@ -2482,7 +2574,8 @@
       "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot03.jpg",
       "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot04.jpg",
       "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot05.jpg"
-    ]
+    ],
+    "downloadCount": 11222
   },
   {
     "id": "gh_142573775",
@@ -2491,14 +2584,14 @@
     "icon": "https://raw.githubusercontent.com/RetroMusicPlayer/RetroMusicPlayer/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "v7.0.3",
     "latestVersion": "v7.0.3",
-    "downloadUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.3/app-fdroid-release.apk",
+    "downloadUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/download/v7.0.3/app-normal-release.apk",
     "repoUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer",
     "githubRepo": "RetroMusicPlayer/RetroMusicPlayer",
     "packageName": "code.name.monkey.retromusic",
     "category": "Música",
     "platform": "Android",
     "size": "8.5 MB",
-    "sizeBytes": 8877695,
+    "sizeBytes": 9634464,
     "author": "RetroMusicPlayer",
     "stars": 5452,
     "featured": false,
@@ -2506,7 +2599,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/RetroMusicPlayer/RetroMusicPlayer/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
       "https://raw.githubusercontent.com/RetroMusicPlayer/RetroMusicPlayer/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 20924
   },
   {
     "id": "gh_554140954",
@@ -2532,7 +2626,8 @@
       "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/HEAD/.github/images/ui_main_light.jpg",
       "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/HEAD/.github/images/ui_main_dark.jpg",
       "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/HEAD/.github/images/game.jpg"
-    ]
+    ],
+    "downloadCount": 44646
   },
   {
     "id": "gh_98831796",
@@ -2555,7 +2650,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
-    ]
+    ],
+    "downloadCount": 6182
   },
   {
     "id": "gh_743200516",
@@ -2578,7 +2674,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/komikku-app/komikku/HEAD/.github/readme-images/screens.png"
-    ]
+    ],
+    "downloadCount": 177210
   },
   {
     "id": "gh_62446262",
@@ -2605,7 +2702,8 @@
       "https://f-droid.org/repo/de.westnordost.streetcomplete/pt-BR/phoneScreenshots/screenshot3.png",
       "https://f-droid.org/repo/de.westnordost.streetcomplete/pt-BR/phoneScreenshots/screenshot4.png",
       "https://f-droid.org/repo/de.westnordost.streetcomplete/pt-BR/phoneScreenshots/screenshot5.png"
-    ]
+    ],
+    "downloadCount": 3799
   },
   {
     "id": "gh_516598834",
@@ -2614,14 +2712,14 @@
     "icon": "https://raw.githubusercontent.com/saber-notes/saber/HEAD/metadata/en-US/images/icon.png",
     "version": "v1.38.0",
     "latestVersion": "v1.38.0",
-    "downloadUrl": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_FOSS_v1.38.0.apk",
+    "downloadUrl": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.apk",
     "repoUrl": "https://github.com/saber-notes/saber",
     "githubRepo": "saber-notes/saber",
     "packageName": "com.adilhanney.saber",
     "category": "Utilitários",
     "platform": "Android",
     "size": "107.6 MB",
-    "sizeBytes": 112792573,
+    "sizeBytes": 139000638,
     "author": "saber-notes",
     "stars": 5207,
     "featured": false,
@@ -2631,23 +2729,24 @@
       "https://f-droid.org/repo/com.adilhanney.saber/pt-BR/phoneScreenshots/2_editor.png",
       "https://f-droid.org/repo/com.adilhanney.saber/pt-BR/phoneScreenshots/3_login.png",
       "https://f-droid.org/repo/com.adilhanney.saber/pt-BR/phoneScreenshots/4_settings.png"
-    ]
+    ],
+    "downloadCount": 9396
   },
   {
     "id": "gh_1034573460",
     "name": "NeriPlayer",
     "description": "Um reprodutor de áudio Android nativo que combina streaming de várias fontes, controle local, letras ricas e sincronização auto-hospedada. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
     "icon": "https://raw.githubusercontent.com/cwuom/NeriPlayer/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-    "version": "NeriPlayer-d9e5902a7.12230609",
-    "latestVersion": "NeriPlayer-d9e5902a7.12230609",
-    "downloadUrl": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-d9e5902a7.12230609/NeriPlayer-d9e5902a7.12230609-arm64-v8a.apk",
+    "version": "NeriPlayer-6b7718877.12250204",
+    "latestVersion": "NeriPlayer-6b7718877.12250204",
+    "downloadUrl": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6b7718877.12250204/NeriPlayer-6b7718877.12250204-arm64-v8a.apk",
     "repoUrl": "https://github.com/cwuom/NeriPlayer",
     "githubRepo": "cwuom/NeriPlayer",
     "packageName": "",
     "category": "Música",
     "platform": "Android",
     "size": "16.4 MB",
-    "sizeBytes": 17228419,
+    "sizeBytes": 24092269,
     "author": "cwuom",
     "stars": 5157,
     "featured": false,
@@ -2657,7 +2756,8 @@
       "https://raw.githubusercontent.com/cwuom/NeriPlayer/HEAD/docs/images/readme/highlight-mood-zh.webp",
       "https://raw.githubusercontent.com/cwuom/NeriPlayer/HEAD/docs/images/readme/highlight-word-zh.webp",
       "https://raw.githubusercontent.com/cwuom/NeriPlayer/HEAD/docs/images/readme/highlight-karaoke-zh.webp"
-    ]
+    ],
+    "downloadCount": 7593
   },
   {
     "id": "gh_707667804",
@@ -2666,14 +2766,14 @@
     "icon": "https://raw.githubusercontent.com/simondankelmann/Bluetooth-LE-Spam/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "v1.0.9",
     "latestVersion": "v1.0.9",
-    "downloadUrl": "https://github.com/simondankelmann/Bluetooth-LE-Spam/releases/download/v1.0.9/app-debug.apk",
+    "downloadUrl": "https://github.com/simondankelmann/Bluetooth-LE-Spam/releases/download/v1.0.9/app-release.apk",
     "repoUrl": "https://github.com/simondankelmann/Bluetooth-LE-Spam",
     "githubRepo": "simondankelmann/Bluetooth-LE-Spam",
     "packageName": "de.simon.dankelmann.bluetoothlespam",
     "category": "Utilitários",
     "platform": "Android",
     "size": "8.3 MB",
-    "sizeBytes": 8687548,
+    "sizeBytes": 6857773,
     "author": "simondankelmann",
     "stars": 5052,
     "featured": false,
@@ -2682,7 +2782,8 @@
       "https://raw.githubusercontent.com/simondankelmann/Bluetooth-LE-Spam/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/simondankelmann/Bluetooth-LE-Spam/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/simondankelmann/Bluetooth-LE-Spam/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 188144
   },
   {
     "id": "gh_598940882",
@@ -2707,7 +2808,8 @@
       "https://raw.githubusercontent.com/anilbeesetti/nextplayer/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/anilbeesetti/nextplayer/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/anilbeesetti/nextplayer/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 11412
   },
   {
     "id": "gh_342909700",
@@ -2728,7 +2830,8 @@
     "stars": 4962,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 339977
   },
   {
     "id": "gh_406570392",
@@ -2754,7 +2857,8 @@
       "https://raw.githubusercontent.com/jameskokoska/Cashew/HEAD/promotional/youtube-promo/thumbnail-oss.png",
       "https://raw.githubusercontent.com/jameskokoska/Cashew/HEAD/promotional/youtube-promo/thumbnail-year-best.png",
       "https://raw.githubusercontent.com/jameskokoska/Cashew/HEAD/promotional/youtube-promo/thumbnail.png"
-    ]
+    ],
+    "downloadCount": 24067
   },
   {
     "id": "gh_1382865521",
@@ -2778,7 +2882,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/nano-muse/nanoMuse/main/assets/brand/nanomuse-cover.png",
       "https://raw.githubusercontent.com/nano-muse/nanoMuse/main/assets/brand/devices-loop.png"
-    ]
+    ],
+    "downloadCount": 2827
   },
   {
     "id": "gh_288218307",
@@ -2805,7 +2910,8 @@
       "https://f-droid.org/repo/org.oxycblt.auxio/en-US/phoneScreenshots/shot2.png",
       "https://f-droid.org/repo/org.oxycblt.auxio/en-US/phoneScreenshots/shot3.png",
       "https://f-droid.org/repo/org.oxycblt.auxio/en-US/phoneScreenshots/shot4.png"
-    ]
+    ],
+    "downloadCount": 37827
   },
   {
     "id": "gh_435123691",
@@ -2831,7 +2937,8 @@
       "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/02.jpg",
       "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/03.jpg",
       "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/04.jpg"
-    ]
+    ],
+    "downloadCount": 12838
   },
   {
     "id": "gh_536800727",
@@ -2857,7 +2964,8 @@
       "https://raw.githubusercontent.com/jing332/tts-server-android/HEAD/images/2.jpg",
       "https://raw.githubusercontent.com/jing332/tts-server-android/HEAD/images/3.jpg",
       "https://raw.githubusercontent.com/jing332/tts-server-android/HEAD/images/4.jpg"
-    ]
+    ],
+    "downloadCount": 345092
   },
   {
     "id": "gh_227615179",
@@ -2884,7 +2992,8 @@
       "https://f-droid.org/repo/ch.protonvpn.android/en-US/phoneScreenshots/3.jpg",
       "https://f-droid.org/repo/ch.protonvpn.android/en-US/phoneScreenshots/4.jpg",
       "https://f-droid.org/repo/ch.protonvpn.android/en-US/phoneScreenshots/5.jpg"
-    ]
+    ],
+    "downloadCount": 47776
   },
   {
     "id": "gh_303360020",
@@ -2909,7 +3018,8 @@
       "https://raw.githubusercontent.com/fumiama/copymanga/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/fumiama/copymanga/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/fumiama/copymanga/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 13900
   },
   {
     "id": "gh_970794049",
@@ -2918,14 +3028,14 @@
     "icon": "https://raw.githubusercontent.com/vivizzz007/vivi-music/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "v7.0.5",
     "latestVersion": "v7.0.5",
-    "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.5/izzydroid-universal-foss-release.apk",
+    "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.5/vivi.apk",
     "repoUrl": "https://github.com/vivizzz007/vivi-music",
     "githubRepo": "vivizzz007/vivi-music",
     "packageName": "com.vivi.vivimusic",
     "category": "Música",
     "platform": "Android",
     "size": "12.2 MB",
-    "sizeBytes": 12791071,
+    "sizeBytes": 14382380,
     "author": "vivizzz007",
     "stars": 4452,
     "featured": false,
@@ -2934,7 +3044,8 @@
       "https://raw.githubusercontent.com/vivizzz007/vivi-music/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/vivizzz007/vivi-music/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/vivizzz007/vivi-music/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 146331
   },
   {
     "id": "gh_1109834595",
@@ -2960,7 +3071,8 @@
       "https://github.com/user-attachments/assets/b7bf634a-6ea4-4b22-8ccf-09593bf7bbed",
       "https://github.com/user-attachments/assets/b14e1067-a414-42fd-80c5-6d1f6086ab38",
       "https://github.com/user-attachments/assets/a5197458-d64a-4c6a-a6a3-9e1f36030205"
-    ]
+    ],
+    "downloadCount": 25164
   },
   {
     "id": "gh_371924281",
@@ -2987,23 +3099,24 @@
       "https://f-droid.org/repo/dev.jdtech.jellyfin/en-US/phoneScreenshots/3_en-US.png",
       "https://f-droid.org/repo/dev.jdtech.jellyfin/en-US/phoneScreenshots/4_en-US.png",
       "https://f-droid.org/repo/dev.jdtech.jellyfin/en-US/phoneScreenshots/5_en-US.png"
-    ]
+    ],
+    "downloadCount": 8373
   },
   {
     "id": "gh_1148143229",
     "name": "Android Dex",
     "description": "Alternativa universal Samsung DeX para todos os dispositivos Android. Execute aplicativos Android no Windows, Linux e macOS com janelas redimensionáveis, controles avançados de jogos FPS e espelhamento ADB sem fio de alto desempenho.",
     "icon": "",
-    "version": "Android-Dex-v.1.6",
-    "latestVersion": "Android-Dex-v.1.6",
-    "downloadUrl": "https://github.com/Shrey113/Android-Dex/releases/download/Android-Dex-v.1.6/AndroidDex_installer.apk",
+    "version": "Android-Dex-v.1.7",
+    "latestVersion": "Android-Dex-v.1.7",
+    "downloadUrl": "https://github.com/Shrey113/Android-Dex/releases/download/Android-Dex-v.1.7/AndroidDex_installer.apk",
     "repoUrl": "https://github.com/Shrey113/Android-Dex",
     "githubRepo": "Shrey113/Android-Dex",
     "packageName": "",
     "category": "Jogos",
     "platform": "Android",
     "size": "45.9 MB",
-    "sizeBytes": 48157167,
+    "sizeBytes": 60938205,
     "author": "Shrey113",
     "stars": 4321,
     "featured": false,
@@ -3013,7 +3126,8 @@
       "https://raw.githubusercontent.com/Shrey113/Android-Dex/HEAD/Data/preview_app_list.jpg",
       "https://raw.githubusercontent.com/Shrey113/Android-Dex/HEAD/Data/preview_app_windows.jpg",
       "https://raw.githubusercontent.com/Shrey113/Android-Dex/HEAD/Data/preview_settings.jpg"
-    ]
+    ],
+    "downloadCount": 2753
   },
   {
     "id": "gh_1079329832",
@@ -3040,28 +3154,30 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/io.github.aedev.flow/en-US/phoneScreenshots/03_shorts.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/io.github.aedev.flow/en-US/phoneScreenshots/04_subscriptions.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/io.github.aedev.flow/en-US/phoneScreenshots/05_channel.jpg"
-    ]
+    ],
+    "downloadCount": 114312
   },
   {
     "id": "gh_584651752",
     "name": "Revanced Extended",
     "description": "ReVanced eXtended (agora Morphe) YT e YT-M para usuários root e não root.",
     "icon": "",
-    "version": "169",
-    "latestVersion": "169",
-    "downloadUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/169/youtube-music-morphe-v9.35.54-arm64-v8a.apk",
+    "version": "170",
+    "latestVersion": "170",
+    "downloadUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/170/youtube-music-morphe-v9.35.54-arm64-v8a.apk",
     "repoUrl": "https://github.com/NoName-exe/revanced-extended",
     "githubRepo": "NoName-exe/revanced-extended",
     "packageName": "",
     "category": "Magisk",
     "platform": "Android",
     "size": "81.4 MB",
-    "sizeBytes": 85346030,
+    "sizeBytes": 85571310,
     "author": "NoName-exe",
     "stars": 4278,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 766
   },
   {
     "id": "gh_1389873042",
@@ -3086,7 +3202,8 @@
       "https://raw.githubusercontent.com/rushiranpise/Shizuku-Next/HEAD/docs/screenshots/home.png",
       "https://raw.githubusercontent.com/rushiranpise/Shizuku-Next/HEAD/docs/screenshots/apps.png",
       "https://raw.githubusercontent.com/rushiranpise/Shizuku-Next/HEAD/docs/screenshots/settings.png"
-    ]
+    ],
+    "downloadCount": 90518
   },
   {
     "id": "gh_1283291297",
@@ -3112,7 +3229,8 @@
       "https://raw.githubusercontent.com/LUC4N3X/Levyra-deepsound/HEAD/docs/assets/showcase/readme/row-02-studio.webp?v=m3-cards-32",
       "https://raw.githubusercontent.com/LUC4N3X/Levyra-deepsound/HEAD/docs/assets/showcase/readme/row-03-studio.webp?v=m3-cards-32",
       "https://raw.githubusercontent.com/LUC4N3X/Levyra-deepsound/HEAD/docs/assets/showcase/readme/row-04-studio.webp?v=m3-cards-40"
-    ]
+    ],
+    "downloadCount": 4105
   },
   {
     "id": "gh_66190491",
@@ -3139,7 +3257,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.apkupdater.ci/en-US/phoneScreenshots/03.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.apkupdater.ci/en-US/phoneScreenshots/04.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.apkupdater.ci/en-US/phoneScreenshots/05.png"
-    ]
+    ],
+    "downloadCount": 43097
   },
   {
     "id": "gh_413723669",
@@ -3165,7 +3284,8 @@
       "https://raw.githubusercontent.com/easybangumiorg/EasyBangumi/HEAD/screenshots/1.jpg",
       "https://raw.githubusercontent.com/easybangumiorg/EasyBangumi/HEAD/screenshots/2.jpg",
       "https://raw.githubusercontent.com/easybangumiorg/EasyBangumi/HEAD/screenshots/3.jpg"
-    ]
+    ],
+    "downloadCount": 5970
   },
   {
     "id": "gh_278638069",
@@ -3192,7 +3312,8 @@
       "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/03.jpg",
       "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/04.jpg",
       "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/05.jpg"
-    ]
+    ],
+    "downloadCount": 13969
   },
   {
     "id": "gh_1182800787",
@@ -3218,7 +3339,8 @@
       "https://raw.githubusercontent.com/ExTV/Podroid/HEAD/docs/screenshots/02-home-running.png",
       "https://raw.githubusercontent.com/ExTV/Podroid/HEAD/docs/screenshots/03-terminal-fastfetch.png",
       "https://raw.githubusercontent.com/ExTV/Podroid/HEAD/docs/screenshots/04-quick-settings.png"
-    ]
+    ],
+    "downloadCount": 11713
   },
   {
     "id": "gh_51870853",
@@ -3227,14 +3349,14 @@
     "icon": "https://raw.githubusercontent.com/SimpleMobileTools/Simple-Gallery/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "6.28.1",
     "latestVersion": "6.28.1",
-    "downloadUrl": "https://github.com/SimpleMobileTools/Simple-Gallery/releases/download/6.28.1/gallery-396-foss-release.apk",
+    "downloadUrl": "https://github.com/SimpleMobileTools/Simple-Gallery/releases/download/6.28.1/gallery-396-proprietary-release.apk",
     "repoUrl": "https://github.com/SimpleMobileTools/Simple-Gallery",
     "githubRepo": "SimpleMobileTools/Simple-Gallery",
     "packageName": "",
     "category": "Mídia",
     "platform": "Android",
     "size": "30.7 MB",
-    "sizeBytes": 32223101,
+    "sizeBytes": 39216370,
     "author": "SimpleMobileTools",
     "stars": 4045,
     "featured": false,
@@ -3243,7 +3365,8 @@
       "https://raw.githubusercontent.com/SimpleMobileTools/Simple-Gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.jpeg",
       "https://raw.githubusercontent.com/SimpleMobileTools/Simple-Gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.jpeg",
       "https://raw.githubusercontent.com/SimpleMobileTools/Simple-Gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.jpeg"
-    ]
+    ],
+    "downloadCount": 110823
   },
   {
     "id": "gh_1334392318",
@@ -3264,7 +3387,8 @@
     "stars": 4031,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 100947
   },
   {
     "id": "gh_561396202",
@@ -3288,7 +3412,8 @@
     "screenshots": [
       "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-01.webp",
       "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-02.webp"
-    ]
+    ],
+    "downloadCount": 13516
   },
   {
     "id": "gh_291472317",
@@ -3313,7 +3438,8 @@
       "https://raw.githubusercontent.com/Nain57/Smart-AutoClicker/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/Nain57/Smart-AutoClicker/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/Nain57/Smart-AutoClicker/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 13367
   },
   {
     "id": "gh_669697660",
@@ -3339,7 +3465,8 @@
       "https://github.com/AChep/keyguard-app/blob/master/screenshots/phone/Screenshot_20250825_174459.png",
       "https://github.com/AChep/keyguard-app/blob/master/screenshots/phone/Screenshot_20250825_174520.png",
       "https://github.com/AChep/keyguard-app/blob/master/screenshots/phone/Screenshot_20250825_174547.png"
-    ]
+    ],
+    "downloadCount": 7518
   },
   {
     "id": "gh_56722299",
@@ -3364,7 +3491,8 @@
       "https://raw.githubusercontent.com/mpv-android/mpv-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/mpv-android/mpv-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
       "https://raw.githubusercontent.com/mpv-android/mpv-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg"
-    ]
+    ],
+    "downloadCount": 74263
   },
   {
     "id": "gh_506451823",
@@ -3387,23 +3515,24 @@
     "source": "GitHub",
     "screenshots": [
       "https://skip.guoxicheng.top//images/main-interface-light.png"
-    ]
+    ],
+    "downloadCount": 16951
   },
   {
     "id": "gh_1424230892",
     "name": "Tubehaus",
     "description": "Um cliente privado do YouTube. Experimente agora em tube.haus ou hospede-o automaticamente (um docker compose); aplicativos nativos para Android, Windows, macOS, Linux e iPad/iPhone. Sem conta do Google, sem rastreamento. Não afiliado ao YouTube ou Google.",
     "icon": "",
-    "version": "app-v3.0.1",
-    "latestVersion": "app-v3.0.1",
-    "downloadUrl": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-3.0.1.apk",
+    "version": "app-v3.1.0",
+    "latestVersion": "app-v3.1.0",
+    "downloadUrl": "https://github.com/biolend83/tubehaus/releases/download/app-v3.1.0/TubeHaus-release-3.1.0.apk",
     "repoUrl": "https://github.com/biolend83/tubehaus",
     "githubRepo": "biolend83/tubehaus",
     "packageName": "",
     "category": "Mídia",
     "platform": "Android",
     "size": "48.2 MB",
-    "sizeBytes": 50581325,
+    "sizeBytes": 50609906,
     "author": "biolend83",
     "stars": 3621,
     "featured": false,
@@ -3413,7 +3542,8 @@
       "https://github.com/onedge.png?size=48",
       "https://github.com/Aaqibhafeezkhan.png?size=48",
       "https://github.com/bh-official.png?size=48"
-    ]
+    ],
+    "downloadCount": 5594
   },
   {
     "id": "gh_1073214662",
@@ -3438,7 +3568,8 @@
       "https://raw.githubusercontent.com/jqssun/android-titanium-browser/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/jqssun/android-titanium-browser/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/jqssun/android-titanium-browser/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 17138
   },
   {
     "id": "gh_935880908",
@@ -3464,7 +3595,8 @@
       "https://raw.githubusercontent.com/mytv-android/mytv-android/HEAD/screenshots/phone.png",
       "https://raw.githubusercontent.com/mytv-android/mytv-android/HEAD/screenshots/fold.png",
       "https://raw.githubusercontent.com/mytv-android/mytv-android/HEAD/screenshots/dualscreen.png"
-    ]
+    ],
+    "downloadCount": 14137
   },
   {
     "id": "gh_51639229",
@@ -3485,7 +3617,8 @@
     "stars": 3527,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 1757489
   },
   {
     "id": "gh_1381061871",
@@ -3494,14 +3627,14 @@
     "icon": "https://raw.githubusercontent.com/Cyletix/CyIME/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "1.16.13",
     "latestVersion": "1.16.13",
-    "downloadUrl": "https://github.com/Cyletix/CyIME/releases/download/1.16.13/CyIME-1.16.13-arm64-v8a.apk",
+    "downloadUrl": "https://github.com/Cyletix/CyIME/releases/download/1.16.13/CyIME-1.16.13-full-arm64-v8a.apk",
     "repoUrl": "https://github.com/Cyletix/CyIME",
     "githubRepo": "Cyletix/CyIME",
     "packageName": "",
     "category": "Jogos",
     "platform": "Android",
     "size": "74.0 MB",
-    "sizeBytes": 77559464,
+    "sizeBytes": 530289621,
     "author": "Cyletix",
     "stars": 3525,
     "featured": false,
@@ -3509,7 +3642,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/Cyletix/CyIME/HEAD/docs/images/alipay.jpg",
       "https://raw.githubusercontent.com/Cyletix/CyIME/HEAD/docs/images/wechat-zanshang.png"
-    ]
+    ],
+    "downloadCount": 9192
   },
   {
     "id": "gh_1456823826",
@@ -3535,7 +3669,8 @@
       "https://raw.githubusercontent.com/ybblab/Jiumi/HEAD/docs/images/monitor-week.zh.png",
       "https://raw.githubusercontent.com/ybblab/Jiumi/HEAD/docs/images/by-app.zh.png",
       "https://raw.githubusercontent.com/ybblab/Jiumi/HEAD/docs/images/app-detail.zh.png"
-    ]
+    ],
+    "downloadCount": 39646
   },
   {
     "id": "gh_22558387",
@@ -3544,14 +3679,14 @@
     "icon": "https://raw.githubusercontent.com/PaulWoitaschek/Voice/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "26.12.5-5449966",
     "latestVersion": "26.12.5-5449966",
-    "downloadUrl": "https://github.com/PaulWoitaschek/Voice/releases/download/26.12.5-5449966/voice-foss-release.apk",
+    "downloadUrl": "https://github.com/PaulWoitaschek/Voice/releases/download/26.12.5-5449966/voice-release.apk",
     "repoUrl": "https://github.com/PaulWoitaschek/Voice",
     "githubRepo": "PaulWoitaschek/Voice",
     "packageName": "de.ph1b.audiobook",
     "category": "Música",
     "platform": "Android",
     "size": "11.2 MB",
-    "sizeBytes": 11717467,
+    "sizeBytes": 13709978,
     "author": "PaulWoitaschek",
     "stars": 3438,
     "featured": false,
@@ -3562,7 +3697,8 @@
       "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/3_en-US.png",
       "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/4_en-US.png",
       "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/5_en-US.png"
-    ]
+    ],
+    "downloadCount": 4325
   },
   {
     "id": "gh_228014878",
@@ -3583,23 +3719,24 @@
     "stars": 3414,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 14086
   },
   {
     "id": "gh_1334903895",
     "name": "Echo Music",
     "description": "Um cliente YouTube Music gratuito e de código aberto para Android.",
     "icon": "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "v1.4.12",
-    "latestVersion": "v1.4.12",
-    "downloadUrl": "https://github.com/EchoMusicApp/Echo-Music/releases/download/v1.4.12/EchoMusic.apk",
+    "version": "v1.4.13",
+    "latestVersion": "v1.4.13",
+    "downloadUrl": "https://github.com/EchoMusicApp/Echo-Music/releases/download/v1.4.13/Echo.Music.apk",
     "repoUrl": "https://github.com/EchoMusicApp/Echo-Music",
     "githubRepo": "EchoMusicApp/Echo-Music",
     "packageName": "",
     "category": "Música",
     "platform": "Android",
     "size": "167.0 MB",
-    "sizeBytes": 175106504,
+    "sizeBytes": 176027461,
     "author": "EchoMusicApp",
     "stars": 3396,
     "featured": false,
@@ -3609,7 +3746,8 @@
       "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/HEAD/Screenshots/Material%20you%20music%20page.png",
       "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/HEAD/Screenshots/Apple%20inspired%20music%20page.png",
       "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/HEAD/Screenshots/lyrics.png"
-    ]
+    ],
+    "downloadCount": 46435
   },
   {
     "id": "gh_17017355",
@@ -3632,7 +3770,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/Telegram-FOSS-Team/Telegram-FOSS/HEAD/DigitalResistance.jpg?raw=true"
-    ]
+    ],
+    "downloadCount": 47435
   },
   {
     "id": "gh_74214783",
@@ -3653,7 +3792,8 @@
     "stars": 3274,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 2637309
   },
   {
     "id": "gh_49219232",
@@ -3679,7 +3819,8 @@
       "https://raw.githubusercontent.com/UnevenSoftware/LeafPic/HEAD/screenshots/1.png",
       "https://raw.githubusercontent.com/UnevenSoftware/LeafPic/HEAD/screenshots/2.png",
       "https://raw.githubusercontent.com/UnevenSoftware/LeafPic/HEAD/screenshots/3.png"
-    ]
+    ],
+    "downloadCount": 3929
   },
   {
     "id": "gh_338848755",
@@ -3702,7 +3843,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/patrykandpatrick/vico/HEAD/cover.png"
-    ]
+    ],
+    "downloadCount": 45
   },
   {
     "id": "gh_23427654",
@@ -3711,7 +3853,7 @@
     "icon": "https://raw.githubusercontent.com/spacecowboy/Feeder/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "2.26.0",
     "latestVersion": "2.26.0",
-    "downloadUrl": "https://github.com/spacecowboy/Feeder/releases/download/2.26.0/app-fdroid-release.apk",
+    "downloadUrl": "https://github.com/spacecowboy/Feeder/releases/download/2.26.0/app-play-release.apk",
     "repoUrl": "https://github.com/spacecowboy/Feeder",
     "githubRepo": "spacecowboy/Feeder",
     "packageName": "com.nononsenseapps.feeder",
@@ -3729,7 +3871,8 @@
       "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/2_en-US.png",
       "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/2_en-US_phone_portrait_dark_list.png",
       "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/3_en-US.png"
-    ]
+    ],
+    "downloadCount": 9166
   },
   {
     "id": "gh_597606113",
@@ -3753,7 +3896,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/anandnet/Harmony-Music/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
       "https://raw.githubusercontent.com/anandnet/Harmony-Music/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 295708
   },
   {
     "id": "gh_54820465",
@@ -3779,7 +3923,8 @@
       "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch1.png",
       "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch2.png",
       "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch3.png"
-    ]
+    ],
+    "downloadCount": 18216
   },
   {
     "id": "gh_1467880545",
@@ -3805,7 +3950,8 @@
       "https://raw.githubusercontent.com/Avaneesh-Inamdar/Stream-Tube-Desktop/HEAD/docs/screenshots/live.png",
       "https://raw.githubusercontent.com/Avaneesh-Inamdar/Stream-Tube-Desktop/HEAD/docs/screenshots/search.png",
       "https://raw.githubusercontent.com/Avaneesh-Inamdar/Stream-Tube-Desktop/HEAD/docs/screenshots/settings.png"
-    ]
+    ],
+    "downloadCount": 6012
   },
   {
     "id": "gh_1154162014",
@@ -3830,7 +3976,8 @@
       "https://raw.githubusercontent.com/pass-with-high-score/blockads-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/pass-with-high-score/blockads-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/pass-with-high-score/blockads-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 14072
   },
   {
     "id": "gh_1269979515",
@@ -3856,7 +4003,8 @@
       "https://raw.githubusercontent.com/PimpinPumpkin/Vela/HEAD/docs/not-google-maps.png",
       "https://raw.githubusercontent.com/PimpinPumpkin/Vela/HEAD/docs/screenshots/05-navigation.png",
       "https://raw.githubusercontent.com/PimpinPumpkin/Vela/HEAD/docs/screenshots/01-map.png"
-    ]
+    ],
+    "downloadCount": 17462
   },
   {
     "id": "gh_215154276",
@@ -3880,7 +4028,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"
-    ]
+    ],
+    "downloadCount": 10212
   },
   {
     "id": "gh_13862999",
@@ -3907,7 +4056,8 @@
       "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/3_en-US.png",
       "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/4_en-US.png",
       "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/5_en-US.png"
-    ]
+    ],
+    "downloadCount": 3256
   },
   {
     "id": "gh_982647000",
@@ -3931,7 +4081,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/Apps2Samsung/Apps2Samsung/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
       "https://raw.githubusercontent.com/Apps2Samsung/Apps2Samsung/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 119707
   },
   {
     "id": "gh_1069265309",
@@ -3955,7 +4106,8 @@
     "screenshots": [
       "https://github.com/iisu-network/iiSU/blob/main/.github/assets/SingleScreen_Demo.png?raw=true",
       "https://github.com/iisu-network/iiSU/blob/main/.github/assets/DualScreen_Demo.png?raw=true"
-    ]
+    ],
+    "downloadCount": 419872
   },
   {
     "id": "gh_825005239",
@@ -3979,7 +4131,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/anonfaded/FadCam/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
       "https://raw.githubusercontent.com/anonfaded/FadCam/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 84815
   },
   {
     "id": "gh_52749312",
@@ -4005,7 +4158,8 @@
       "http://i.imgur.com/2bjhFn2.png",
       "http://i.imgur.com/W7496ru.png",
       "http://i.imgur.com/SGhXr0e.png"
-    ]
+    ],
+    "downloadCount": 21831
   },
   {
     "id": "gh_141129812",
@@ -4032,23 +4186,24 @@
       "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 6705
   },
   {
     "id": "gh_199930808",
     "name": "InviZible",
     "description": "Aplicativo Android para privacidade e segurança online",
     "icon": "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/icon_NyYsLPvnyYttdHJWDMJHc-yMI6BqYKlqXKgIPWfVkpA=.png",
-    "version": "v2.7.9-beta",
-    "latestVersion": "v2.7.9-beta",
-    "downloadUrl": "https://github.com/Gedsh/InviZible/releases/download/v2.7.9-beta/Invizible_Pro__beta_ver.2.7.9_arm64.apk",
+    "version": "v2.8.0-beta",
+    "latestVersion": "v2.8.0-beta",
+    "downloadUrl": "https://github.com/Gedsh/InviZible/releases/download/v2.8.0-beta/Invizible_Pro__beta_ver.2.8.0_arm64.apk",
     "repoUrl": "https://github.com/Gedsh/InviZible",
     "githubRepo": "Gedsh/InviZible",
     "packageName": "pan.alexander.tordnscrypt.stable",
     "category": "Privacidade",
     "platform": "Android",
     "size": "45.6 MB",
-    "sizeBytes": 47857317,
+    "sizeBytes": 47891430,
     "author": "Gedsh",
     "stars": 2942,
     "featured": false,
@@ -4058,7 +4213,8 @@
       "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/4.png"
-    ]
+    ],
+    "downloadCount": 1422
   },
   {
     "id": "gh_1428369484",
@@ -4085,7 +4241,8 @@
       "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 138474
   },
   {
     "id": "gh_1088320038",
@@ -4112,7 +4269,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/app.marlboroadvance.mpvex/en-US/phoneScreenshots/folderscreen.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/app.marlboroadvance.mpvex/en-US/phoneScreenshots/framenavigation.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/app.marlboroadvance.mpvex/en-US/phoneScreenshots/pip.png"
-    ]
+    ],
+    "downloadCount": 44945
   },
   {
     "id": "gh_1430208916",
@@ -4138,7 +4296,8 @@
       "https://raw.githubusercontent.com/man15h/tellyscope/HEAD/docs/screenshots/tv-page.png",
       "https://raw.githubusercontent.com/man15h/tellyscope/HEAD/docs/screenshots/debloat.png",
       "https://raw.githubusercontent.com/man15h/tellyscope/HEAD/docs/screenshots/now-playing.png"
-    ]
+    ],
+    "downloadCount": 12173
   },
   {
     "id": "gh_46907841",
@@ -4164,7 +4323,8 @@
       "https://raw.githubusercontent.com/wangchenyan/ponymusic/master/art/video_cover.jpg",
       "https://raw.githubusercontent.com/wangchenyan/ponymusic/master/art/screenshot.jpg",
       "https://raw.githubusercontent.com/wangchenyan/ponymusic/master/art/app_widget.png"
-    ]
+    ],
+    "downloadCount": 1632
   },
   {
     "id": "gh_57459873",
@@ -4185,7 +4345,8 @@
     "stars": 2849,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 3105
   },
   {
     "id": "gh_747412989",
@@ -4194,14 +4355,14 @@
     "icon": "https://f-droid.org/repo/in.hridayan.ashell/en-US/icon_2SxCr_DxKj163Hyln2cNnEohMnPpisaF4erg_MZrWOw=.png",
     "version": "v8.1.1",
     "latestVersion": "v8.1.1",
-    "downloadUrl": "https://github.com/DP-Hridayan/aShellYou/releases/download/v8.1.1/aShellYou-v8.1.1-fdroid-release.apk",
+    "downloadUrl": "https://github.com/DP-Hridayan/aShellYou/releases/download/v8.1.1/aShellYou-v8.1.1-github-release.apk",
     "repoUrl": "https://github.com/DP-Hridayan/aShellYou",
     "githubRepo": "DP-Hridayan/aShellYou",
     "packageName": "in.hridayan.ashell",
     "category": "Shizuku",
     "platform": "Android",
     "size": "23.1 MB",
-    "sizeBytes": 24239229,
+    "sizeBytes": 26864639,
     "author": "DP-Hridayan",
     "stars": 2841,
     "featured": false,
@@ -4212,7 +4373,8 @@
       "https://f-droid.org/repo/in.hridayan.ashell/en-US/phoneScreenshots/03.jpeg",
       "https://f-droid.org/repo/in.hridayan.ashell/en-US/phoneScreenshots/04.jpeg",
       "https://f-droid.org/repo/in.hridayan.ashell/en-US/phoneScreenshots/05.jpeg"
-    ]
+    ],
+    "downloadCount": 38981
   },
   {
     "id": "gh_182704531",
@@ -4235,7 +4397,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/nekomangaorg/Neko/HEAD/.github/assets/logo.png"
-    ]
+    ],
+    "downloadCount": 12786
   },
   {
     "id": "gh_203756716",
@@ -4262,7 +4425,8 @@
       "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 710
   },
   {
     "id": "gh_9219388",
@@ -4283,7 +4447,8 @@
     "stars": 2768,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 12841
   },
   {
     "id": "gh_476558243",
@@ -4309,7 +4474,8 @@
       "https://raw.githubusercontent.com/prateek-chaubey/YTPro/main/.github/img/nightlyapk.png",
       "https://raw.githubusercontent.com/prateek-chaubey/YTPro/main/.github/img/ss1.png",
       "https://raw.githubusercontent.com/prateek-chaubey/YTPro/main/.github/img/ss5.png"
-    ]
+    ],
+    "downloadCount": 10418
   },
   {
     "id": "gh_709033991",
@@ -4330,7 +4496,8 @@
     "stars": 2751,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 227277
   },
   {
     "id": "gh_487507014",
@@ -4357,7 +4524,8 @@
       "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/3.jpg",
       "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/4.jpg",
       "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/5.jpg"
-    ]
+    ],
+    "downloadCount": 5309
   },
   {
     "id": "gh_272470848",
@@ -4366,21 +4534,22 @@
     "icon": "",
     "version": "9.7",
     "latestVersion": "9.7",
-    "downloadUrl": "https://github.com/WSTxda/QP-Gallery-Releases/releases/download/9.7/alternative.apk",
+    "downloadUrl": "https://github.com/WSTxda/QP-Gallery-Releases/releases/download/9.7/stable.apk",
     "repoUrl": "https://github.com/WSTxda/QP-Gallery-Releases",
     "githubRepo": "WSTxda/QP-Gallery-Releases",
     "packageName": "",
     "category": "Utilitários",
     "platform": "Android",
     "size": "1.8 MB",
-    "sizeBytes": 1910577,
+    "sizeBytes": 1910620,
     "author": "WSTxda",
     "stars": 2732,
     "featured": false,
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/WSTxda/QP-Gallery-Releases/master/Images/Screenshots.png"
-    ]
+    ],
+    "downloadCount": 87087
   },
   {
     "id": "gh_1440888502",
@@ -4401,7 +4570,8 @@
     "stars": 2686,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 6021
   },
   {
     "id": "gh_1155424764",
@@ -4410,14 +4580,14 @@
     "icon": "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/icon_AKrvpKWNplSeVs7SougqO5wcjuaQ1ZpdnPkc4DCvDAM=.png",
     "version": "v1.0.12",
     "latestVersion": "v1.0.12",
-    "downloadUrl": "https://github.com/yjeanrenaud/yj_nearbyglasses/releases/download/v1.0.12/yj_nearbyglasses_1.0.12--izziFdroid.apk",
+    "downloadUrl": "https://github.com/yjeanrenaud/yj_nearbyglasses/releases/download/v1.0.12/yj_nearbyglasses_1.0.12-unsigned.apk",
     "repoUrl": "https://github.com/yjeanrenaud/yj_nearbyglasses",
     "githubRepo": "yjeanrenaud/yj_nearbyglasses",
     "packageName": "ch.pocketpc.nearbyglasses",
     "category": "Privacidade",
     "platform": "Android",
     "size": "1.5 MB",
-    "sizeBytes": 1579581,
+    "sizeBytes": 6505435,
     "author": "yjeanrenaud",
     "stars": 2673,
     "featured": false,
@@ -4428,7 +4598,8 @@
       "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 1000
   },
   {
     "id": "gh_1035165731",
@@ -4437,14 +4608,14 @@
     "icon": "https://raw.githubusercontent.com/cogwheel0/conduit/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "v4.3.5",
     "latestVersion": "v4.3.5",
-    "downloadUrl": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/app-arm64-v8a-foss-release.apk",
+    "downloadUrl": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/app-arm64-v8a-release.apk",
     "repoUrl": "https://github.com/cogwheel0/conduit",
     "githubRepo": "cogwheel0/conduit",
     "packageName": "com.gwitko.conduit",
     "category": "Privacidade",
     "platform": "Android",
     "size": "130.7 MB",
-    "sizeBytes": 137011376,
+    "sizeBytes": 137673029,
     "author": "cogwheel0",
     "stars": 2670,
     "featured": false,
@@ -4454,7 +4625,8 @@
       "https://raw.githubusercontent.com/cogwheel0/conduit/HEAD/docs/screenshots/chat-reply.webp",
       "https://raw.githubusercontent.com/cogwheel0/conduit/HEAD/docs/screenshots/connect.webp",
       "https://raw.githubusercontent.com/cogwheel0/conduit/HEAD/docs/screenshots/chat-list.webp"
-    ]
+    ],
+    "downloadCount": 1562
   },
   {
     "id": "gh_111811015",
@@ -4463,37 +4635,38 @@
     "icon": "https://raw.githubusercontent.com/Kyson/AndroidGodEye/HEAD/ART/android_god_eye_logo.png",
     "version": "3.4.3",
     "latestVersion": "3.4.3",
-    "downloadUrl": "https://github.com/Kyson/AndroidGodEye/releases/download/3.4.3/android-godeye-sample-debug.apk",
+    "downloadUrl": "https://github.com/Kyson/AndroidGodEye/releases/download/3.4.3/android-godeye-sample-release.apk",
     "repoUrl": "https://github.com/Kyson/AndroidGodEye",
     "githubRepo": "Kyson/AndroidGodEye",
     "packageName": "",
     "category": "Privacidade",
     "platform": "Android",
     "size": "10.9 MB",
-    "sizeBytes": 11473310,
+    "sizeBytes": 2498161,
     "author": "Kyson",
     "stars": 2632,
     "featured": false,
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/Kyson/AndroidGodEye/HEAD/ART/android_god_eye_connect.jpg"
-    ]
+    ],
+    "downloadCount": 2187
   },
   {
     "id": "gh_304453048",
     "name": "VpnHood",
     "description": "Uma VPN de código aberto, do mecanismo aos aplicativos e ao servidor, escrita em C# no .NET. Resiste à inspeção profunda de pacotes: parece uma navegação normal, para maior privacidade.",
     "icon": "https://packages.codeberg.org/~izzy/fdroid/repo/com.vpnhood.client.android.web/en-US/icon.png",
-    "version": "v9.1.908",
-    "latestVersion": "v9.1.908",
-    "downloadUrl": "https://github.com/vpnhood/VpnHood/releases/download/v9.1.908/VpnHoodClient-android-fdroid-arm64.apk",
+    "version": "v9.1.909",
+    "latestVersion": "v9.1.909",
+    "downloadUrl": "https://github.com/vpnhood/VpnHood/releases/download/v9.1.909/VpnHoodClient-android-web-arm64.apk",
     "repoUrl": "https://github.com/vpnhood/VpnHood",
     "githubRepo": "vpnhood/VpnHood",
     "packageName": "com.vpnhood.client.android.web",
     "category": "Mídia",
     "platform": "Android",
     "size": "60.0 MB",
-    "sizeBytes": 62884654,
+    "sizeBytes": 62933806,
     "author": "vpnhood",
     "stars": 2604,
     "featured": false,
@@ -4504,7 +4677,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.vpnhood.client.android.web/pt-BR/phoneScreenshots/3.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.vpnhood.client.android.web/pt-BR/phoneScreenshots/4.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.vpnhood.client.android.web/pt-BR/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 4179
   },
   {
     "id": "gh_1418930230",
@@ -4530,7 +4704,8 @@
       "https://raw.githubusercontent.com/kota-zo/Orpheon/HEAD/docs/screenshots/immersive-player.jpg",
       "https://raw.githubusercontent.com/kota-zo/Orpheon/HEAD/docs/screenshots/home.jpg",
       "https://raw.githubusercontent.com/kota-zo/Orpheon/HEAD/docs/screenshots/player.jpg"
-    ]
+    ],
+    "downloadCount": 95423
   },
   {
     "id": "gh_676949780",
@@ -4556,7 +4731,8 @@
       "https://raw.githubusercontent.com/dstark5/Openlib/HEAD/github_releases.png",
       "https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png",
       "https://raw.githubusercontent.com/dstark5/Openlib/HEAD/screenshots/Screenshot_1.png"
-    ]
+    ],
+    "downloadCount": 12581
   },
   {
     "id": "gh_76187413",
@@ -4581,7 +4757,8 @@
       "https://raw.githubusercontent.com/yeriomin/YalpStore/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/updates.png",
       "https://raw.githubusercontent.com/yeriomin/YalpStore/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/details.png",
       "https://raw.githubusercontent.com/yeriomin/YalpStore/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/search.png"
-    ]
+    ],
+    "downloadCount": 614891
   },
   {
     "id": "gh_561890229",
@@ -4602,7 +4779,8 @@
     "stars": 2553,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 37253
   },
   {
     "id": "gh_761046569",
@@ -4629,7 +4807,8 @@
       "https://f-droid.org/repo/com.rk.xededitor/en-US/phoneScreenshots/02.jpg",
       "https://f-droid.org/repo/com.rk.xededitor/en-US/phoneScreenshots/02.png",
       "https://f-droid.org/repo/com.rk.xededitor/en-US/phoneScreenshots/03.jpg"
-    ]
+    ],
+    "downloadCount": 16751
   },
   {
     "id": "gh_264447168",
@@ -4650,7 +4829,8 @@
     "stars": 2499,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 64902
   },
   {
     "id": "gh_954009150",
@@ -4671,7 +4851,8 @@
     "stars": 2489,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 150094
   },
   {
     "id": "gh_119366440",
@@ -4697,7 +4878,8 @@
       "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_1.png",
       "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_2.png",
       "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_3.png"
-    ]
+    ],
+    "downloadCount": 1129
   },
   {
     "id": "gh_673692665",
@@ -4724,7 +4906,8 @@
       "https://f-droid.org/repo/org.akanework.gramophone/en-US/phoneScreenshots/screenshot_3.jpg",
       "https://f-droid.org/repo/org.akanework.gramophone/en-US/phoneScreenshots/screenshot_4.jpg",
       "https://f-droid.org/repo/org.akanework.gramophone/en-US/phoneScreenshots/screenshot_5.jpg"
-    ]
+    ],
+    "downloadCount": 10475
   },
   {
     "id": "gh_637782909",
@@ -4749,7 +4932,8 @@
       "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light1.png",
       "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light2.png",
       "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light3.png"
-    ]
+    ],
+    "downloadCount": 25137
   },
   {
     "id": "gh_1239154363",
@@ -4774,7 +4958,8 @@
       "https://f-droid.org/repo/com.kitsumed.shizucallrecorder/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/com.kitsumed.shizucallrecorder/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.kitsumed.shizucallrecorder/en-US/phoneScreenshots/3.png"
-    ]
+    ],
+    "downloadCount": 6888
   },
   {
     "id": "gh_14798941",
@@ -4795,7 +4980,8 @@
     "stars": 2413,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 406
   },
   {
     "id": "gh_438517305",
@@ -4821,23 +5007,24 @@
       "https://raw.githubusercontent.com/accrescent/accrescent/HEAD/.screenshots/app-details.jpeg",
       "https://raw.githubusercontent.com/accrescent/accrescent/HEAD/.screenshots/settings.jpeg",
       "https://raw.githubusercontent.com/accrescent/accrescent/HEAD/.screenshots/settings-material-you.jpeg"
-    ]
+    ],
+    "downloadCount": 13566
   },
   {
     "id": "gh_728572979",
     "name": "BloomeeTunes",
     "description": "🌸Bloomee é um aplicativo de música multiplataforma projetado para oferecer músicas sem anúncios de várias fontes. 🌼🎵",
     "icon": "https://packages.codeberg.org/~izzy/fdroid/repo/ls.bloomee.musicplayer/en-US/icon.png",
-    "version": "v3.1.2+208",
-    "latestVersion": "v3.1.2+208",
-    "downloadUrl": "https://github.com/HemantKArya/BloomeeTunes/releases/download/v3.1.2%2B208/bloomee_tunes_android_v3.1.2%2B208_arm64-v8a.apk",
+    "version": "v3.2.0+210",
+    "latestVersion": "v3.2.0+210",
+    "downloadUrl": "https://github.com/HemantKArya/BloomeeTunes/releases/download/v3.2.0%2B210/bloomee_tunes_android_v3.2.0%2B210_arm64-v8a.apk",
     "repoUrl": "https://github.com/HemantKArya/BloomeeTunes",
     "githubRepo": "HemantKArya/BloomeeTunes",
     "packageName": "ls.bloomee.musicplayer",
     "category": "Música",
     "platform": "Android",
     "size": "24.0 MB",
-    "sizeBytes": 25140234,
+    "sizeBytes": 25143494,
     "author": "HemantKArya",
     "stars": 2371,
     "featured": false,
@@ -4848,7 +5035,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/ls.bloomee.musicplayer/en-US/phoneScreenshots/03.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/ls.bloomee.musicplayer/en-US/phoneScreenshots/04.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/ls.bloomee.musicplayer/en-US/phoneScreenshots/05.jpg"
-    ]
+    ],
+    "downloadCount": 1181
   },
   {
     "id": "gh_485426757",
@@ -4875,7 +5063,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.dergoogler.mmrl/en-US/phoneScreenshots/3.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.dergoogler.mmrl/en-US/phoneScreenshots/4.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.dergoogler.mmrl/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 8438
   },
   {
     "id": "gh_952563885",
@@ -4902,7 +5091,8 @@
       "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_3.jpg",
       "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_4.jpg",
       "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_5.jpg"
-    ]
+    ],
+    "downloadCount": 13585
   },
   {
     "id": "gh_491202920",
@@ -4926,7 +5116,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/mhss1/MyBrain/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
       "https://raw.githubusercontent.com/mhss1/MyBrain/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
-    ]
+    ],
+    "downloadCount": 1866
   },
   {
     "id": "gh_1165355092",
@@ -4947,7 +5138,8 @@
     "stars": 2268,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 77140
   },
   {
     "id": "gh_262751629",
@@ -4974,7 +5166,8 @@
       "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/5.png"
-    ]
+    ],
+    "downloadCount": 5756
   },
   {
     "id": "gh_604752123",
@@ -5001,7 +5194,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/fe.linksheet/en-US/phoneScreenshots/screenshot3.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/fe.linksheet/en-US/phoneScreenshots/screenshot4.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/fe.linksheet/en-US/phoneScreenshots/screenshot5.jpg"
-    ]
+    ],
+    "downloadCount": 31263
   },
   {
     "id": "gh_355232441",
@@ -5026,7 +5220,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/net.kaaass.zerotierfix/en-US/phoneScreenshots/01_main.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/net.kaaass.zerotierfix/en-US/phoneScreenshots/02_peers.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/net.kaaass.zerotierfix/en-US/phoneScreenshots/03_moons.jpg"
-    ]
+    ],
+    "downloadCount": 25915
   },
   {
     "id": "gh_423607805",
@@ -5053,7 +5248,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/app.lawnchair.lawnicons/en-US/phoneScreenshots/03.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/app.lawnchair.lawnicons/en-US/phoneScreenshots/04.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/app.lawnchair.lawnicons/en-US/phoneScreenshots/05.png"
-    ]
+    ],
+    "downloadCount": 30158
   },
   {
     "id": "gh_188356313",
@@ -5079,7 +5275,8 @@
       "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页.PNG",
       "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页1.PNG",
       "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/搜索结果List.PNG"
-    ]
+    ],
+    "downloadCount": 1228
   },
   {
     "id": "gh_299392589",
@@ -5106,7 +5303,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.trianguloy.urlchecker/en-US/phoneScreenshots/3-dialog.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.trianguloy.urlchecker/en-US/phoneScreenshots/4-modules.png",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.trianguloy.urlchecker/en-US/phoneScreenshots/5-modules.png"
-    ]
+    ],
+    "downloadCount": 24232
   },
   {
     "id": "gh_16923112",
@@ -5127,7 +5325,8 @@
     "stars": 2193,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 26758
   },
   {
     "id": "gh_20982177",
@@ -5154,7 +5353,8 @@
       "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/03.png",
       "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/04.png",
       "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/05.png"
-    ]
+    ],
+    "downloadCount": 2087
   },
   {
     "id": "gh_275966393",
@@ -5181,7 +5381,8 @@
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.saggitt.omega/en-US/phoneScreenshots/3.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.saggitt.omega/en-US/phoneScreenshots/4.jpg",
       "https://packages.codeberg.org/~izzy/fdroid/repo/com.saggitt.omega/en-US/phoneScreenshots/5.jpg"
-    ]
+    ],
+    "downloadCount": 96654
   },
   {
     "id": "gh_1990682",
@@ -5204,7 +5405,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/UweTrottmann/SeriesGuide/HEAD/screenshots/phone.png"
-    ]
+    ],
+    "downloadCount": 1307
   },
   {
     "id": "gh_1294990410",
@@ -5229,7 +5431,8 @@
       "https://raw.githubusercontent.com/Jasonzhu1207/ZenConverter/HEAD/docs/assets/get-it-on-github.png",
       "https://raw.githubusercontent.com/Jasonzhu1207/ZenConverter/HEAD/docs/assets/zenconverter-cover.png",
       "https://raw.githubusercontent.com/Jasonzhu1207/ZenConverter/HEAD/docs/assets/ZenConverter-poster.png"
-    ]
+    ],
+    "downloadCount": 6853
   },
   {
     "id": "gh_323279421",
@@ -5256,7 +5459,8 @@
       "https://f-droid.org/repo/dev.linwood.butterfly/en-US/phoneScreenshots/3-templates.png",
       "https://f-droid.org/repo/dev.linwood.butterfly/en-US/phoneScreenshots/4-properties.png",
       "https://f-droid.org/repo/dev.linwood.butterfly/en-US/phoneScreenshots/5-tools.png"
-    ]
+    ],
+    "downloadCount": 1107
   },
   {
     "id": "gh_846895415",
@@ -5282,23 +5486,24 @@
       "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/2-editor.png",
       "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/3-insight.png",
       "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/4-chat.png"
-    ]
+    ],
+    "downloadCount": 1083
   },
   {
     "id": "gh_253150295",
     "name": "Einkbro",
     "description": "Um navegador pequeno e rápido baseado no Android WebView. É adaptado para dispositivos E-Ink, mas também funciona muito bem em dispositivos Android normais.",
     "icon": "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/icon_pjRPJTAjJQ84nl_NQRXsZemWQT1Xx8VrVDZ8XQoBo2I=.png",
-    "version": "v16.7.1",
-    "latestVersion": "v16.7.1",
-    "downloadUrl": "https://github.com/plateaukao/einkbro/releases/download/v16.7.1/app-arm64-v8a-release.apk",
+    "version": "v16.8.0",
+    "latestVersion": "v16.8.0",
+    "downloadUrl": "https://github.com/plateaukao/einkbro/releases/download/v16.8.0/app-arm64-v8a-release.apk",
     "repoUrl": "https://github.com/plateaukao/einkbro",
     "githubRepo": "plateaukao/einkbro",
     "packageName": "info.plateaukao.einkbro",
     "category": "Internet",
     "platform": "Android",
     "size": "3.9 MB",
-    "sizeBytes": 4109883,
+    "sizeBytes": 4115864,
     "author": "plateaukao",
     "stars": 2106,
     "featured": false,
@@ -5309,7 +5514,8 @@
       "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/phoneScreenshots/02_menu_panel.jpg",
       "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/phoneScreenshots/02_menu_panel.png",
       "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/phoneScreenshots/03_translate.jpg"
-    ]
+    ],
+    "downloadCount": 419
   },
   {
     "id": "gh_302216494",
@@ -5330,7 +5536,8 @@
     "stars": 2099,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 170
   },
   {
     "id": "gh_431207905",
@@ -5353,7 +5560,8 @@
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/exteraSquad/exteraGram/HEAD/TMessagesProj/src/main/res-appicons/mipmap-xxxhdpi/ic_launcher.webp"
-    ]
+    ],
+    "downloadCount": 11268
   },
   {
     "id": "gh_134141635",
@@ -5379,7 +5587,8 @@
       "https://f-droid.org/repo/io.github.x0b.rcx/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/io.github.x0b.rcx/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/io.github.x0b.rcx/en-US/phoneScreenshots/4.png"
-    ]
+    ],
+    "downloadCount": 38936
   },
   {
     "id": "gh_1214814133",
@@ -5402,30 +5611,32 @@
     "source": "GitHub",
     "screenshots": [
       "https://img.youtube.com/vi/2Pnv68iHIaQ/maxresdefault.jpg"
-    ]
+    ],
+    "downloadCount": 188240
   },
   {
     "id": "gh_1316755412",
     "name": "Usque App",
     "description": "Cliente não oficial Cloudflare WARP MASQUE para Windows, macOS, Linux e Android: VPN de sistema, SOCKS5 e proxy HTTP sobre MASQUE, com proxy de cadeia e regras de roteamento.",
     "icon": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/HEAD/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "v0.4.0",
-    "latestVersion": "v0.4.0",
-    "downloadUrl": "https://github.com/GeorgeXie2333/usque-app/releases/download/v0.4.0/usque-v0.4.0-android-arm64-v8a.apk",
+    "version": "v0.4.1",
+    "latestVersion": "v0.4.1",
+    "downloadUrl": "https://github.com/GeorgeXie2333/usque-app/releases/download/v0.4.1/usque-v0.4.1-android-arm64-v8a.apk",
     "repoUrl": "https://github.com/GeorgeXie2333/usque-app",
     "githubRepo": "GeorgeXie2333/usque-app",
     "packageName": "",
     "category": "Mídia",
     "platform": "Android",
     "size": "19.1 MB",
-    "sizeBytes": 20018517,
+    "sizeBytes": 20920788,
     "author": "GeorgeXie2333",
     "stars": 2074,
     "featured": false,
     "source": "GitHub",
     "screenshots": [
       "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
-    ]
+    ],
+    "downloadCount": 21167
   },
   {
     "id": "gh_151114212",
@@ -5434,14 +5645,14 @@
     "icon": "https://raw.githubusercontent.com/Dar9586/NClientV2/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "version": "3.0.5",
     "latestVersion": "3.0.5",
-    "downloadUrl": "https://github.com/Dar9586/NClientV2/releases/download/3.0.5/NClientV2.3.0.5.Debug.apk",
+    "downloadUrl": "https://github.com/Dar9586/NClientV2/releases/download/3.0.5/NClientV2.3.0.5.Release.apk",
     "repoUrl": "https://github.com/Dar9586/NClientV2",
     "githubRepo": "Dar9586/NClientV2",
     "packageName": "",
     "category": "Mídia",
     "platform": "Android",
     "size": "7.7 MB",
-    "sizeBytes": 8037665,
+    "sizeBytes": 6270303,
     "author": "Dar9586",
     "stars": 2062,
     "featured": false,
@@ -5449,7 +5660,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/Dar9586/NClientV2/master/fastlane/metadata/android/en-US/images/phoneScreenshots/img1.jpg",
       "https://raw.githubusercontent.com/Dar9586/NClientV2/master/fastlane/metadata/android/en-US/images/phoneScreenshots/img4.jpg"
-    ]
+    ],
+    "downloadCount": 167859
   },
   {
     "id": "gh_1027943375",
@@ -15011,21 +15223,22 @@
     "name": "Trilium",
     "description": "Construa sua base de conhecimento pessoal com Trilium Notes",
     "icon": "",
-    "version": "v0.108.1",
-    "latestVersion": "v0.108.1",
-    "downloadUrl": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-arm64.AppImage",
+    "version": "v0.109.0",
+    "latestVersion": "v0.109.0",
+    "downloadUrl": "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-v0.109.0-android.apk",
     "repoUrl": "https://github.com/TriliumNext/Trilium",
     "githubRepo": "TriliumNext/Trilium",
     "packageName": "",
     "category": "Leitura",
     "platform": "PC",
     "size": "184.8 MB",
-    "sizeBytes": 193735176,
+    "sizeBytes": 66573911,
     "author": "TriliumNext",
     "stars": 39647,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 2778
   },
   {
     "id": "gh_182306991",
@@ -15160,19 +15373,20 @@
     "icon": "",
     "version": "v1.12.0",
     "latestVersion": "v1.12.0",
-    "downloadUrl": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_arm64.dmg",
+    "downloadUrl": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_android_universal.apk",
     "repoUrl": "https://github.com/amir1376/ab-download-manager",
     "githubRepo": "amir1376/ab-download-manager",
     "packageName": "",
     "category": "Internet",
     "platform": "PC",
     "size": "87.2 MB",
-    "sizeBytes": 91482840,
+    "sizeBytes": 14775645,
     "author": "amir1376",
     "stars": 20029,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 141821
   },
   {
     "id": "gh_1449695486",
@@ -15286,19 +15500,20 @@
     "icon": "",
     "version": "v0.9.6",
     "latestVersion": "v0.9.6",
-    "downloadUrl": "https://github.com/NanmiCoder/cc-haha/releases/download/v0.9.6/Claude-Code-Haha-0.9.6-Linux-arm64.AppImage",
+    "downloadUrl": "https://github.com/NanmiCoder/cc-haha/releases/download/v0.9.6/cc-haha-mobile-0.1.11-41e852fe-d775-400a-be74-a9e576484dd3.apk",
     "repoUrl": "https://github.com/NanmiCoder/cc-haha",
     "githubRepo": "NanmiCoder/cc-haha",
     "packageName": "",
     "category": "Internet",
     "platform": "PC",
     "size": "301.9 MB",
-    "sizeBytes": 316601037,
+    "sizeBytes": 187429204,
     "author": "NanmiCoder",
     "stars": 15922,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 41299
   },
   {
     "id": "gh_224362151",
@@ -15473,21 +15688,22 @@
     "name": "Locally Uncensored",
     "description": "O estúdio de IA local completo para seu desktop: chat, geração de imagens e vídeos e um agente de codificação em um aplicativo gratuito e de código aberto. Windows e Linux. Sem Docker, sem terminal, sem necessidade de nuvem.",
     "icon": "",
-    "version": "v3.1.8",
-    "latestVersion": "v3.1.8",
-    "downloadUrl": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v3.1.8/Locally.Uncensored_3.1.8_amd64.AppImage",
+    "version": "v3.1.9",
+    "latestVersion": "v3.1.9",
+    "downloadUrl": "https://github.com/PurpleDoubleD/locally-uncensored/releases/download/v3.1.9/LU-3.1.9-Android.apk",
     "repoUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
     "githubRepo": "PurpleDoubleD/locally-uncensored",
     "packageName": "",
     "category": "Mídia",
     "platform": "PC",
     "size": "128.1 MB",
-    "sizeBytes": 134318584,
+    "sizeBytes": 35669248,
     "author": "PurpleDoubleD",
     "stars": 10154,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 9323
   },
   {
     "id": "gh_375877482",
@@ -15559,19 +15775,20 @@
     "icon": "https://raw.githubusercontent.com/opengeos/GeoLibre/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "v3.15.0",
     "latestVersion": "v3.15.0",
-    "downloadUrl": "https://github.com/opengeos/GeoLibre/releases/download/v3.15.0/geolibre-desktop_windows_arm64.exe",
+    "downloadUrl": "https://github.com/opengeos/GeoLibre/releases/download/v3.15.0/geolibre-android-arm.apk",
     "repoUrl": "https://github.com/opengeos/GeoLibre",
     "githubRepo": "opengeos/GeoLibre",
     "packageName": "",
     "category": "Leitura",
     "platform": "PC",
     "size": "54.3 MB",
-    "sizeBytes": 56916992,
+    "sizeBytes": 57978519,
     "author": "opengeos",
     "stars": 9430,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 2361
   },
   {
     "id": "gh_1184568969",
@@ -15767,21 +15984,22 @@
     "name": "Go Music Dl",
     "description": "Uma ferramenta de busca e download de músicas em toda a web baseada na linguagem Go. Ele suporta linha de comando CLI e modos duplos de serviço da Web, possui mais de 10 plataformas principais integradas, como NetEase Cloud, QQ, Kugou, Bilibili, Soda Music, etc., e suporta pesquisa simultânea de várias fontes e análise de qualidade de som sem perdas. grupo de comunicação music-dl: 1125708443",
     "icon": "",
-    "version": "v1.1.12",
-    "latestVersion": "v1.1.12",
-    "downloadUrl": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.12/go-music-dl_darwin_amd64.dmg",
+    "version": "v1.1.13",
+    "latestVersion": "v1.1.13",
+    "downloadUrl": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl_arm64-v8a.apk",
     "repoUrl": "https://github.com/guohuiyuan/go-music-dl",
     "githubRepo": "guohuiyuan/go-music-dl",
     "packageName": "",
     "category": "Música",
     "platform": "PC",
     "size": "14.7 MB",
-    "sizeBytes": 15412482,
+    "sizeBytes": 47806046,
     "author": "guohuiyuan",
     "stars": 7740,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 851
   },
   {
     "id": "gh_1324717617",
@@ -15865,7 +16083,8 @@
     "stars": 7329,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 7517
   },
   {
     "id": "gh_1396636077",
@@ -16145,16 +16364,16 @@
     "name": "Mail",
     "description": "Construído desde o início para velocidade. O Flectar Mail oferece desempenho nativo, inicialização instantânea e cerca de 20 MB de memória privada em modo inativo.",
     "icon": "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "v0.1.0-beta.1",
-    "latestVersion": "v0.1.0-beta.1",
-    "downloadUrl": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-linux-arm64.AppImage",
+    "version": "v0.1.0-beta.2",
+    "latestVersion": "v0.1.0-beta.2",
+    "downloadUrl": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-android-arm64.apk",
     "repoUrl": "https://github.com/flectar/mail",
     "githubRepo": "flectar/mail",
     "packageName": "de.monocles.mail",
     "category": "Internet",
     "platform": "PC",
     "size": "52.4 MB",
-    "sizeBytes": 54966792,
+    "sizeBytes": 111872976,
     "author": "flectar",
     "stars": 5358,
     "featured": false,
@@ -16165,7 +16384,8 @@
       "https://f-droid.org/repo/de.monocles.mail/en-US/phoneScreenshots/02.png",
       "https://f-droid.org/repo/de.monocles.mail/en-US/phoneScreenshots/03.png",
       "https://f-droid.org/repo/de.monocles.mail/en-US/phoneScreenshots/04.png"
-    ]
+    ],
+    "downloadCount": 2135
   },
   {
     "id": "gh_188391577",
@@ -16573,7 +16793,7 @@
     "icon": "",
     "version": "v1.1.2",
     "latestVersion": "v1.1.2",
-    "downloadUrl": "https://github.com/damontecres/Wholphin/releases/download/v1.1.2/Wholphin-arm64-v8a.apk",
+    "downloadUrl": "https://github.com/damontecres/Wholphin/releases/download/v1.1.2/Wholphin-default-release-1.1.2-0-gc530f5c5-63-arm64-v8a.apk",
     "repoUrl": "https://github.com/damontecres/Wholphin",
     "githubRepo": "damontecres/Wholphin",
     "packageName": "",
@@ -16585,7 +16805,8 @@
     "stars": 3559,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 10373
   },
   {
     "id": "gh_862412685",
@@ -16606,7 +16827,8 @@
     "stars": 3529,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 13944
   },
   {
     "id": "gh_1275436512",
@@ -16678,61 +16900,64 @@
     "icon": "",
     "version": "v3.1.5",
     "latestVersion": "v3.1.5",
-    "downloadUrl": "https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.AppImage",
+    "downloadUrl": "https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.apk",
     "repoUrl": "https://github.com/BlackHatDevX/openspot-music-app",
     "githubRepo": "BlackHatDevX/openspot-music-app",
     "packageName": "",
     "category": "Música",
     "platform": "PC",
     "size": "81.3 MB",
-    "sizeBytes": 85228024,
+    "sizeBytes": 82084070,
     "author": "BlackHatDevX",
     "stars": 3359,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 48337
   },
   {
     "id": "gh_1291896819",
     "name": "Agentero",
     "description": "Espaço de trabalho de pesquisa unificado para humanos e agentes — Perguntas e respostas em PDF com citações, Vault, redação. Um espaço de trabalho de pesquisa científica para colaboração entre humanos e agentes; completando o ponto de ruptura do contexto homem-máquina na era Zotero.",
     "icon": "",
-    "version": "v0.20.5",
-    "latestVersion": "v0.20.5",
-    "downloadUrl": "https://github.com/poco-ai/Agentero/releases/download/v0.20.5/Agentero_0.20.5_aarch64.AppImage",
+    "version": "v0.21.0",
+    "latestVersion": "v0.21.0",
+    "downloadUrl": "https://github.com/poco-ai/Agentero/releases/download/v0.21.0/Agentero_0.21.0_aarch64.apk",
     "repoUrl": "https://github.com/poco-ai/Agentero",
     "githubRepo": "poco-ai/Agentero",
     "packageName": "",
     "category": "Leitura",
     "platform": "PC",
     "size": "209.6 MB",
-    "sizeBytes": 219814408,
+    "sizeBytes": 65193649,
     "author": "poco-ai",
     "stars": 3344,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 149
   },
   {
     "id": "gh_10671623",
     "name": "Treesheets",
     "description": "Planilha hierárquica: um organizador de dados de formato livre que substitui delineadores, mapas mentais e planilhas.",
     "icon": "",
-    "version": "v2.26.4",
-    "latestVersion": "v2.26.4",
-    "downloadUrl": "https://github.com/aardappel/treesheets/releases/download/v2.26.4/TreeSheets-2.26.4-aarch64.AppImage",
+    "version": "v2.27.3",
+    "latestVersion": "v2.27.3",
+    "downloadUrl": "https://github.com/aardappel/treesheets/releases/download/v2.27.3/TreeSheets-2.27.3.apk",
     "repoUrl": "https://github.com/aardappel/treesheets",
     "githubRepo": "aardappel/treesheets",
     "packageName": "",
     "category": "Personalização",
     "platform": "PC",
     "size": "39.6 MB",
-    "sizeBytes": 41564680,
+    "sizeBytes": 57513393,
     "author": "aardappel",
     "stars": 3241,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 48
   },
   {
     "id": "gh_225349535",
@@ -16741,19 +16966,20 @@
     "icon": "",
     "version": "5.1.1",
     "latestVersion": "5.1.1",
-    "downloadUrl": "https://github.com/Pixeval/Pixeval/releases/download/5.1.1/Pixeval-linux-arm64.AppImage",
+    "downloadUrl": "https://github.com/Pixeval/Pixeval/releases/download/5.1.1/Pixeval-5.1.1-android-arm64.apk",
     "repoUrl": "https://github.com/Pixeval/Pixeval",
     "githubRepo": "Pixeval/Pixeval",
     "packageName": "",
     "category": "Utilitários",
     "platform": "PC",
     "size": "51.4 MB",
-    "sizeBytes": 53910024,
+    "sizeBytes": 46860496,
     "author": "Pixeval",
     "stars": 3217,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 20905
   },
   {
     "id": "gh_1176578242",
@@ -17016,21 +17242,22 @@
     "name": "CodeNomad",
     "description": "O cliente Native Rust OpenCode para desenvolvedores",
     "icon": "",
-    "version": "v2.0.7",
-    "latestVersion": "v2.0.7",
-    "downloadUrl": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.0.7/CodeNomad-linux-arm64-2.0.7.AppImage",
+    "version": "v2.1.1",
+    "latestVersion": "v2.1.1",
+    "downloadUrl": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.1/CodeNomad-android-arm64-2.1.1.apk",
     "repoUrl": "https://github.com/NeuralNomadsAI/CodeNomad",
     "githubRepo": "NeuralNomadsAI/CodeNomad",
     "packageName": "",
     "category": "Internet",
     "platform": "PC",
     "size": "69.8 MB",
-    "sizeBytes": 73202184,
+    "sizeBytes": 87076813,
     "author": "NeuralNomadsAI",
     "stars": 2724,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 2712
   },
   {
     "id": "gh_968073441",
@@ -17039,19 +17266,20 @@
     "icon": "",
     "version": "v2.5.1",
     "latestVersion": "v2.5.1",
-    "downloadUrl": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-linux-arm64.deb",
+    "downloadUrl": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-android-arm64-v8a.apk",
     "repoUrl": "https://github.com/Darkatse/TauriTavern",
     "githubRepo": "Darkatse/TauriTavern",
     "packageName": "",
     "category": "Utilitários",
     "platform": "PC",
     "size": "57.6 MB",
-    "sizeBytes": 60378146,
+    "sizeBytes": 62349833,
     "author": "Darkatse",
     "stars": 2711,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 43043
   },
   {
     "id": "gh_260150521",
@@ -17240,7 +17468,8 @@
     "stars": 2425,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 906
   },
   {
     "id": "gh_1302496224",
@@ -17354,19 +17583,20 @@
     "icon": "",
     "version": "v2.0.47",
     "latestVersion": "v2.0.47",
-    "downloadUrl": "https://github.com/Stack-Cairn/LiveAgent/releases/download/v2.0.47/LiveAgent-v2.0.47-Linux-x86_64.AppImage",
+    "downloadUrl": "https://github.com/Stack-Cairn/LiveAgent/releases/download/v2.0.47/LiveAgent-v2.0.47-Android-arm64.apk",
     "repoUrl": "https://github.com/Stack-Cairn/LiveAgent",
     "githubRepo": "Stack-Cairn/LiveAgent",
     "packageName": "",
     "category": "Internet",
     "platform": "PC",
     "size": "175.9 MB",
-    "sizeBytes": 184449528,
+    "sizeBytes": 36813194,
     "author": "Stack-Cairn",
     "stars": 2290,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 25020
   },
   {
     "id": "gh_1175857225",
@@ -17415,21 +17645,22 @@
     "name": "Couch Tv",
     "description": "Sua própria tela inicial de TV - Mais rápida, mais agradável, remove spyware e muitos outros recursos.",
     "icon": "",
-    "version": "v0.13.44",
-    "latestVersion": "v0.13.44",
-    "downloadUrl": "https://github.com/Seagey/couch-tv/releases/download/v0.13.44/couch-tv-home.apk",
+    "version": "v0.13.45",
+    "latestVersion": "v0.13.45",
+    "downloadUrl": "https://github.com/Seagey/couch-tv/releases/download/v0.13.45/couch-tv-home.apk",
     "repoUrl": "https://github.com/Seagey/couch-tv",
     "githubRepo": "Seagey/couch-tv",
     "packageName": "",
     "category": "Mídia",
     "platform": "TV",
     "size": "37.9 MB",
-    "sizeBytes": 39758669,
+    "sizeBytes": 39758953,
     "author": "Seagey",
     "stars": 2167,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 5368
   },
   {
     "id": "gh_1326915228",
@@ -17522,19 +17753,20 @@
     "icon": "",
     "version": "v0.9.5",
     "latestVersion": "v0.9.5",
-    "downloadUrl": "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.5/arcmd-0.9.5-amd64.dmg",
+    "downloadUrl": "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.5/arcmd-0.9.5-android-arm64.apk",
     "repoUrl": "https://github.com/Ciao1019/ArcMD",
     "githubRepo": "Ciao1019/ArcMD",
     "packageName": "",
     "category": "Jogos",
     "platform": "PC",
     "size": "25.5 MB",
-    "sizeBytes": 26768960,
+    "sizeBytes": 63078156,
     "author": "Ciao1019",
     "stars": 2117,
     "featured": false,
     "source": "GitHub",
-    "screenshots": []
+    "screenshots": [],
+    "downloadCount": 23225
   },
   {
     "id": "gh_625710399",
