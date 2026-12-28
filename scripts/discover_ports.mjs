@@ -144,7 +144,7 @@ async function discoverPorts(existing) {
 function repositorySlug(app) {
   if (app.githubRepo) return String(app.githubRepo).replace(/\\.git$/i, '');
   const url = String(app.repoUrl || '');
-  const match = url.match(/github\\.com\\/([^/]+\\/[^/?#]+)/i);
+  const match = url.match(/github\.com\/([^/]+\/[^/?#]+)/i);
   return match ? match[1].replace(/\\.git$/i, '') : '';
 }
 
