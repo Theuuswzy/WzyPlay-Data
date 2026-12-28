@@ -91,7 +91,8 @@ function classifyCategory(repo) {
   if (/magisk|kernelsu|lsposed|zygisk/.test(hay)) return 'Magisk';
   if (/music|spotify|audio|mp3|podcast|radio/.test(hay)) return 'Música';
   if (/video|youtube|stream|player|iptv|anime|movie|cinema|tv/.test(hay)) return 'Mídia';
-  if (/game|emulator|psp|ps1|ps2|nes|snes|gba|nds|retro|minecraft|chess/.test(hay)) return 'Jogos';
+  if (/emulator|emulador|ppsspp|duckstation|dolphin|melonds|melon.?ds|lemuroid|retroarch|mupen|pcsx|vita3k|citra|lime3ds|yuzu/.test(hay)) return 'Emuladores';
+  if (/game|psp|ps1|ps2|nes|snes|gba|nds|retro|minecraft|chess/.test(hay)) return 'Jogos';
   if (/manga|comic|book|epub|pdf|reader|novel|rss/.test(hay)) return 'Leitura';
   if (/launcher|wallpaper|icon|theme|keyboard|widget/.test(hay)) return 'Personalização';
   if (/vpn|privacy|password|2fa|totp|encrypt|firewall|dns|adblock|tor|proxy/.test(hay)) return 'Privacidade';
