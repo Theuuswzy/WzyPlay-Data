@@ -300,8 +300,23 @@ async function main() {
   const translatedNew = await translateBatchPtBr(newFromRepos);
   apps = [...apps, ...newFromRepos];
 
-  // Final audit: zero Orion/RookieEnough
+  // Final audit: exclude legacy branding and remove duplicate app records.
   apps = apps.filter(a => !/orion|rookieenough/i.test(`${a.name} ${a.repoUrl} ${a.author} ${a.id}`));
+  const seenIds = new Set();
+  const seenPackages = new Set();
+  const seenReposFinal = new Set();
+  apps = apps.filter(app => {
+    const id = String(app.id || '').trim().toLowerCase();
+    const pkg = String(app.packageName || '').trim().toLowerCase();
+    const repo = normRepo(app.repoUrl);
+    if (id && seenIds.has(id)) return false;
+    if (pkg && seenPackages.has(pkg)) return false;
+    if (repo && seenReposFinal.has(repo)) return false;
+    if (id) seenIds.add(id);
+    if (pkg) seenPackages.add(pkg);
+    if (repo) seenReposFinal.add(repo);
+    return true;
+  });
 
   const realIcons = apps.filter(a => a.icon && !a.icon.includes('avatars.githubusercontent.com')).length;
   const realShots = apps.filter(a => Array.isArray(a.screenshots) && a.screenshots.length > 0).length;
