@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T20:03:48.637Z",
+  "generatedAt": "2026-12-28T20:26:23.627Z",
   "summary": {
-    "total": 3329,
-    "matched": 3082,
-    "iconsAdded": 3,
-    "screenshotsAdded": 2,
-    "descriptionsTranslated": 436,
-    "descriptionsLocalized": 19,
-    "failedImages": 4537,
-    "averageQuality": 90
+    "total": 2036,
+    "matched": 1783,
+    "iconsAdded": 10,
+    "screenshotsAdded": 10,
+    "descriptionsTranslated": 1,
+    "descriptionsLocalized": 0,
+    "failedImages": 623,
+    "averageQuality": 89
   },
   "appsNeedingAttention": [
     {
@@ -50,8 +50,8 @@
       ]
     },
     {
-      "id": "client_grayjay",
-      "name": "Grayjay",
+      "id": "client_cloudstream",
+      "name": "CloudStream",
       "score": 35,
       "missing": [
         "ícone oficial",
@@ -59,8 +59,17 @@
       ]
     },
     {
-      "id": "pu_installerx",
-      "name": "CloudStream",
+      "id": "client_mihon",
+      "name": "Mihon",
+      "score": 35,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "pu_canta",
+      "name": "Canta",
       "score": 35,
       "missing": [
         "ícone oficial",
@@ -80,6 +89,24 @@
     {
       "id": "morphe-microg",
       "name": "Morphe MicroG",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_godotengine_godot",
+      "name": "Godot Engine 4",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_t895_dnsnet",
+      "name": "DNSNet",
       "score": 45,
       "missing": [
         "ícone oficial",
@@ -257,6 +284,42 @@
       ]
     },
     {
+      "id": "cromite",
+      "name": "Cromite",
+      "score": 50,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "frost-facebook",
+      "name": "Frost para Facebook",
+      "score": 50,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_azahar_emu_azahar",
+      "name": "Spotube",
+      "score": 50,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_futo_org_android_keyboard",
+      "name": "Grayjay",
+      "score": 50,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
       "id": "gh_99113649",
       "name": "GrabRedEnvelope",
       "score": 50,
@@ -305,27 +368,11 @@
       ]
     },
     {
-      "id": "fd_org_woheller69_tlgemma",
-      "name": "TLgemma ",
-      "score": 55,
+      "id": "slimsocial-facebook",
+      "name": "SlimSocial para Facebook",
+      "score": 60,
       "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_woheller69_lavatories",
-      "name": "LavSeeker",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_zoffcc_applications_tofshare",
-      "name": "ToFShare",
-      "score": 55,
-      "missing": [
-        "português"
+        "ícone oficial"
       ]
     },
     {
@@ -419,62 +466,6 @@
     {
       "id": "fd_com_example_quickmdcapture",
       "name": "QuickMDCapture",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_srkovnar_mediadatefix",
-      "name": "MediaDateFix",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_fabienli_dokuwiki",
-      "name": "Dokuwiki Android",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_ahxxm_ic",
-      "name": "Image Compressor",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_lu_knaff_alain_share_to_folder",
-      "name": "Share to folder",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_cena_whyiamhere",
-      "name": "Why am I here?",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_sithakuru_sinhala_keyboard",
-      "name": "Sithakuru",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_androidcrypt",
-      "name": "androidcrypt",
       "score": 60,
       "missing": [
         "português"
@@ -593,107 +584,11 @@
       ]
     },
     {
-      "id": "fd_com_sidhant_bubbleshooter",
-      "name": "Bubble Shooter",
-      "score": 65,
+      "id": "gh_abdurazaaqmohammed_antisplit_m",
+      "name": "PipePipe",
+      "score": 70,
       "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_damschen_swatchit",
-      "name": "SwatchIt",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_srkovnar_mediadatefixlegacy",
-      "name": "MediaDateFix Legacy",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_sidhant_ludo",
-      "name": "Ludo",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_it_danieleverducci_nextcloudmaps",
-      "name": "Nextcloud Maps Geobookmarks",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_mimoguz_tripeaksneue",
-      "name": "TriPeaks NEUE",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_top_kagg886_pmf",
-      "name": "Pixiv-MultiPlatform",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_resurrect_lrc_r",
-      "name": "Lrc-R",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_studio_okcode_open_alert_viewer",
-      "name": "Open Alert Viewer",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aistudio_snoredetector_afkwd",
-      "name": "Snore Detector",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_dumdum",
-      "name": "DumDum",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_kjxbyz_picguard",
-      "name": "PicGuard",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_hassaneltantawy_alazkar",
-      "name": "Al-Azkar",
-      "score": 65,
-      "missing": [
-        "português"
+        "ícone oficial"
       ]
     },
     {
@@ -1057,224 +952,24 @@
       ]
     },
     {
-      "id": "fd_org_kde_kdeconnect_tp",
-      "name": "KDE Connect",
-      "score": 70,
+      "id": "pu_localsend",
+      "name": "LocalSend",
+      "score": 75,
       "missing": [
-        "português"
+        "capturas de tela"
       ]
     },
     {
-      "id": "fd_com_fauxx_full",
-      "name": "Fauxx - Privacy Through Deception",
-      "score": 70,
+      "id": "pu_seal",
+      "name": "Seal",
+      "score": 75,
       "missing": [
-        "português"
+        "ícone oficial"
       ]
     },
     {
-      "id": "fd_com_jsearra_scramblednet",
-      "name": "Scrambled Net",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_carbonpanel",
-      "name": "CarbonPanel",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_xolatgames_dima_defense",
-      "name": "Dima Defense ⚔️",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_github_andreyasadchy_xtra",
-      "name": "Xtra",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_osmtracker",
-      "name": "OSMTracker",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_autopi",
-      "name": "AutoPie",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_passwordstore_agrahn",
-      "name": "Password Store",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_xyz_linerly_nontrinsic",
-      "name": "Nontrinsic",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_singular_crystalball",
-      "name": "Crystal Ball",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_swgross_calorimeter",
-      "name": "Calorimeter",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_varlorg_unote",
-      "name": "uNote | microNote",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aisleron",
-      "name": "Lista de compras Aisleron",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_mlm_yadaw",
-      "name": "yadaw",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_callblocker",
-      "name": "Call Blocker",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_grappim_hateitorrateit_fdroid",
-      "name": "Hate It Or Rate It",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_ibbaa_keepitup",
-      "name": "Keep it up",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_sensors2_osc",
-      "name": "Sensors2OSC",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_y20k_trackbook",
-      "name": "Trackbook - Movement Recorder",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_cos_premy_mines",
-      "name": "Mines3D",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_baly_groceries_tracker_app",
-      "name": "Baly Groceries Tracker",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_mlm_wifi_exporter",
-      "name": "WiFi Exporter",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_exclude0122_xivpn",
-      "name": "XiVPN",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_waist_line",
-      "name": "Waistline",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_art_tessell_editor",
-      "name": "Tessella",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_ltrademark_hourly",
-      "name": "HRLY",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "pu_lspatch",
-      "name": "LSPatch",
+      "id": "pu_netguard",
+      "name": "NetGuard",
       "score": 75,
       "missing": [
         "capturas de tela"
@@ -1291,6 +986,22 @@
     {
       "id": "revanced-gmscore",
       "name": "ReVanced GmsCore",
+      "score": 75,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "rvx-manager",
+      "name": "RVX Manager",
+      "score": 75,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_lnreader_lnreader",
+      "name": "OuterTune",
       "score": 75,
       "missing": [
         "capturas de tela"
@@ -1377,54 +1088,6 @@
       ]
     },
     {
-      "id": "fd_com_bombfork_opensecretsanta",
-      "name": "Open Secret Santa",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_rumcajs_offlinewebsearch",
-      "name": "Offline Web Search",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_fr_pierre_randogpx",
-      "name": "Rando GPX",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_micw_openphotoframe",
-      "name": "OpenPhotoFrame",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_cyberit_wasgeht",
-      "name": "Was geht App?",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "pu_rethinkdns",
-      "name": "Hail",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "gh_510342492",
       "name": "Client",
       "score": 85,
@@ -1465,57 +1128,9 @@
       ]
     },
     {
-      "id": "fd_fr_luteal_app",
-      "name": "Luteal",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_bookorbit",
-      "name": "BookOrbit",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_linwood_flow_nightly",
-      "name": "Linwood Flow Nightly",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_srkovnar_legacyphotoframe",
-      "name": "LegacyPhotoFrame",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_dcmcand_gymlog",
-      "name": "GymLog",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_mostafa_brickblast",
-      "name": "Brick Blast",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vaishnavmandlik_librestatus",
-      "name": "LibreStatus",
-      "score": 85,
+      "id": "pu_rethinkdns",
+      "name": "Hail",
+      "score": 90,
       "missing": [
         "português"
       ]
@@ -1655,198 +1270,6 @@
       "missing": [
         "português"
       ]
-    },
-    {
-      "id": "fd_io_evcc_android",
-      "name": "evcc - smart charging",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_thothterm_debian",
-      "name": "ThothTerm • ThothDock",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_develz_crawl",
-      "name": "Dungeon Crawl Stone Soup",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_kapoue_hestia",
-      "name": "Hestia",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_unprompted_tildefriends_fdroid",
-      "name": "Tilde Friends",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_studio_coldstream_waste_works",
-      "name": "Waste Works",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_boldwallet",
-      "name": "Bold Bitcoin Wallet",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vecturagames_android_app_passwordmaster",
-      "name": "Password Master",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_canapestudio_webmote",
-      "name": "Webmote – Remote for LG TV",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_knotwork_android",
-      "name": "Knotwork: build your agent",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aradar_vibecheck",
-      "name": "Vibecheck: Private Mood Tracker",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_studio4plus_homerplayer2",
-      "name": "Homer Audio Player for Seniors",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_sherpr_app",
-      "name": "Sherpr",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_deskilo_app",
-      "name": "DesKilo",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_quietflare_cycluna",
-      "name": "Cycluna",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_opendataensemble_formulus",
-      "name": "Formulus",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_pritcloud_appstow",
-      "name": "AppStow",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_snood21_workprofilevpnswitcher",
-      "name": "Work Profile VPN Switcher",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_androidlabs_applistbackup",
-      "name": "AppListBackup",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_pinpoint",
-      "name": "Pinpoint - Personal POI Mapping",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_pascalstier_fossyprotokoll",
-      "name": "Fossy Protokoll",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_goushik_upiwallet",
-      "name": "UPI Expense Tracker",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vadimfrolov_duorem",
-      "name": "Duorem",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_mohasi_glucoglance",
-      "name": "Gluco Glance",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
     }
   ],
   "brokenMedia": [
@@ -1863,166 +1286,100 @@
       "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
     },
     {
-      "id": "client_libretube",
+      "id": "pu_ytdlnis",
+      "name": "YTDLnis",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.deniscerri.ytdl/en-US/icon_6XMWnTCSfwIxAmHfnKuwS_0TitJcuAmuMNl8_Hxu4KA=.png"
+    },
+    {
+      "id": "pu_netguard",
+      "name": "NetGuard",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/eu.faircode.netguard/en-US/icon_oXzrL0L5zkVjbKLZLGDbHB9sH6lNsk4aOIE0yapHbTU=.png"
+    },
+    {
+      "id": "gh_anyproto_anytype_kotlin",
+      "name": "SimpMusic",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.maxrave.simpmusic/en-US/phoneScreenshots/1.jpg"
+    },
+    {
+      "id": "gh_anyproto_anytype_kotlin",
+      "name": "SimpMusic",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.maxrave.simpmusic/en-US/phoneScreenshots/12.jpg"
+    },
+    {
+      "id": "port_ppsspp",
+      "name": "PPSSPP",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/hrydgard/ppsspp/master/android/res/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+      "id": "client_spotube",
+      "name": "NewPipe",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-1.jpg"
+    },
+    {
+      "id": "client_spotube",
+      "name": "NewPipe",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-2.jpg"
+    },
+    {
+      "id": "client_spotube",
+      "name": "NewPipe",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-3.jpg"
+    },
+    {
+      "id": "client_spotube",
+      "name": "NewPipe",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-4.jpg"
+    },
+    {
+      "id": "gh_muntashirakon_appmanager",
       "name": "LibreTube",
       "field": "icon",
       "url": "https://f-droid.org/repo/com.github.libretube/en-US/icon_p6_cfoYk-2IlerJpH4rKIQmkI76zXtS3R9-RZp-3Ggk=.png"
     },
     {
       "id": "pu_adaway",
-      "name": "AdAway",
+      "name": "InstallerX Revived",
       "field": "icon",
       "url": "https://f-droid.org/repo/org.adaway/en-US/icon_tKwcVT8aMbx2qao_fv-a4V5Epua_g0FOYWilovP7yjk=.png"
     },
     {
-      "id": "slimsocial-facebook",
-      "name": "SlimSocial para Facebook",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/icons/it.rignanese.leo.slimfacebook.140.png"
-    },
-    {
-      "id": "client_simpmusic",
-      "name": "SimpMusic",
+      "id": "pu_rethinkdns",
+      "name": "Hail",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.maxrave.simpmusic/en-US/phoneScreenshots/10.jpg"
+      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "pu_hail",
-      "name": "Mihon",
+      "id": "pu_rethinkdns",
+      "name": "Hail",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/2.png"
     },
     {
-      "id": "pu_hail",
-      "name": "Mihon",
+      "id": "pu_rethinkdns",
+      "name": "Hail",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/phoneScreenshots/2.png"
+      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/3.png"
     },
     {
-      "id": "pu_hail",
-      "name": "Mihon",
+      "id": "pu_rethinkdns",
+      "name": "Hail",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/phoneScreenshots/3.png"
+      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/4.png"
     },
     {
-      "id": "pu_hail",
-      "name": "Mihon",
+      "id": "pu_rethinkdns",
+      "name": "Hail",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "pu_sdmaidse",
-      "name": "SD Maid SE",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.darken.sdmse/pt-BR/phoneScreenshots/1.png"
-    },
-    {
-      "id": "pu_sdmaidse",
-      "name": "SD Maid SE",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.darken.sdmse/pt-BR/phoneScreenshots/2.png"
-    },
-    {
-      "id": "pu_sdmaidse",
-      "name": "SD Maid SE",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.darken.sdmse/pt-BR/phoneScreenshots/3.png"
-    },
-    {
-      "id": "pu_sdmaidse",
-      "name": "SD Maid SE",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.darken.sdmse/pt-BR/phoneScreenshots/4.png"
-    },
-    {
-      "id": "pu_sdmaidse",
-      "name": "SD Maid SE",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.darken.sdmse/pt-BR/phoneScreenshots/5.png"
-    },
-    {
-      "id": "rvx-manager",
-      "name": "LocalSend",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/1.png"
-    },
-    {
-      "id": "rvx-manager",
-      "name": "LocalSend",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/3.png"
-    },
-    {
-      "id": "client_cloudstream",
-      "name": "YTDLnis",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "client_cloudstream",
-      "name": "YTDLnis",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/05.png"
-    },
-    {
-      "id": "client_mihon",
-      "name": "Spotube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-1.jpg"
-    },
-    {
-      "id": "client_mihon",
-      "name": "Spotube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-2.jpg"
-    },
-    {
-      "id": "client_mihon",
-      "name": "Spotube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-3.jpg"
-    },
-    {
-      "id": "client_mihon",
-      "name": "Spotube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/oss.krtirtho.spotube/en-US/phoneScreenshots/android-4.jpg"
-    },
-    {
-      "id": "client_tubular",
-      "name": "NetGuard",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/eu.faircode.netguard/en-US/icon_oXzrL0L5zkVjbKLZLGDbHB9sH6lNsk4aOIE0yapHbTU=.png"
-    },
-    {
-      "id": "client_libretube",
-      "name": "LibreTube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.libretube/en-US/phoneScreenshots/Screenshot_1.jpg"
-    },
-    {
-      "id": "client_libretube",
-      "name": "LibreTube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.libretube/en-US/phoneScreenshots/Screenshot_1.png"
-    },
-    {
-      "id": "pu_adaway",
-      "name": "AdAway",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot1.png"
-    },
-    {
-      "id": "pu_adaway",
-      "name": "AdAway",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot3.png"
-    },
-    {
-      "id": "slimsocial-facebook",
-      "name": "SlimSocial para Facebook",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/it.rignanese.leo.slimfacebook/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/5.png"
     },
     {
       "id": "slimsocial-facebook",
@@ -2034,121 +1391,55 @@
       "id": "slimsocial-facebook",
       "name": "SlimSocial para Facebook",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/it.rignanese.leo.slimfacebook/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "slimsocial-facebook",
-      "name": "SlimSocial para Facebook",
-      "field": "screenshot",
       "url": "https://f-droid.org/repo/it.rignanese.leo.slimfacebook/en-US/phoneScreenshots/4.png"
     },
     {
-      "id": "pu_aurorastore",
-      "name": "OuterTune",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.dd3boh.outertune/en-US/icon_xmBCZ14vkWqwszDSjRRTL2uEfQ65ZvfNHYG_47m2Yr0=.png"
-    },
-    {
-      "id": "pu_seal",
-      "name": "AppManager",
+      "id": "port_unciv",
+      "name": "Unciv",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.muntashirakon.AppManager/en-US/phoneScreenshots/13.png"
+      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/01-WorldScreen.jpg"
     },
     {
-      "id": "pu_appmanager",
-      "name": "NewPipe",
+      "id": "port_unciv",
+      "name": "Unciv",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.schabi.newpipe/en-US/phoneScreenshots/01.png"
+      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/02-CityScreen.jpg"
     },
     {
-      "id": "port_ppsspp",
-      "name": "PPSSPP",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/hrydgard/ppsspp/master/android/res/mipmap-xxxhdpi/ic_launcher.png"
-    },
-    {
-      "id": "pu_canta",
-      "name": "Breezy Weather",
+      "id": "port_unciv",
+      "name": "Unciv",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.breezyweather/en-US/phoneScreenshots/01-main-header-1.png"
+      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/03-NationPicker.jpg"
     },
     {
-      "id": "pu_canta",
-      "name": "Breezy Weather",
+      "id": "port_shattered_pd",
+      "name": "Shattered Pixel Dungeon",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.breezyweather/en-US/phoneScreenshots/02-main-header-2.png"
+      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "pu_canta",
-      "name": "Breezy Weather",
+      "id": "port_shattered_pd",
+      "name": "Shattered Pixel Dungeon",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.breezyweather/en-US/phoneScreenshots/02-main-header-dark.png"
+      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/2.png"
     },
     {
-      "id": "pu_canta",
-      "name": "Breezy Weather",
+      "id": "port_shattered_pd",
+      "name": "Shattered Pixel Dungeon",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.breezyweather/en-US/phoneScreenshots/03-main-blocks-1.png"
+      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/3.png"
     },
     {
-      "id": "client_tubular",
-      "name": "NetGuard",
+      "id": "port_shattered_pd",
+      "name": "Shattered Pixel Dungeon",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.faircode.netguard/en-US/phoneScreenshots/1.jpg"
+      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/4.png"
     },
     {
-      "id": "client_tubular",
-      "name": "NetGuard",
+      "id": "port_shattered_pd",
+      "name": "Shattered Pixel Dungeon",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.faircode.netguard/en-US/phoneScreenshots/2.jpg"
-    },
-    {
-      "id": "client_tubular",
-      "name": "NetGuard",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.faircode.netguard/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "client_tubular",
-      "name": "NetGuard",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/eu.faircode.netguard/en-US/phoneScreenshots/4.jpg"
-    },
-    {
-      "id": "client_outertune",
-      "name": "RethinkDNS",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "client_outertune",
-      "name": "RethinkDNS",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "client_outertune",
-      "name": "RethinkDNS",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "client_outertune",
-      "name": "RethinkDNS",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "client_outertune",
-      "name": "RethinkDNS",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.celzero.bravedns/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "pu_termux",
-      "name": "InstallerX Revived",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.termux/en-US/icon_7jMZ7XD80oeucmGEaTwktIRZexLtGWvJfKdVD6Wu2SI=.png"
+      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/5.png"
     },
     {
       "id": "gh_73614722",
@@ -2175,88 +1466,10 @@
       "url": "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
     },
     {
-      "id": "port_unciv",
-      "name": "Unciv",
+      "id": "port_mindustry",
+      "name": "Mindustry",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/01-WorldScreen.jpg"
-    },
-    {
-      "id": "port_unciv",
-      "name": "Unciv",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/02-CityScreen.jpg"
-    },
-    {
-      "id": "port_unciv",
-      "name": "Unciv",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/03-NationPicker.jpg"
-    },
-    {
-      "id": "port_unciv",
-      "name": "Unciv",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/04-PolicyScreen.jpg"
-    },
-    {
-      "id": "port_unciv",
-      "name": "Unciv",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.unciv.app/en-US/phoneScreenshots/05-TechTree.jpg"
-    },
-    {
-      "id": "port_shattered_pd",
-      "name": "Shattered Pixel Dungeon",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "port_shattered_pd",
-      "name": "Shattered Pixel Dungeon",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "port_shattered_pd",
-      "name": "Shattered Pixel Dungeon",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "port_shattered_pd",
-      "name": "Shattered Pixel Dungeon",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "pu_aurorastore",
-      "name": "OuterTune",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.dd3boh.outertune/en-US/phoneScreenshots/01.jpg"
-    },
-    {
-      "id": "pu_aurorastore",
-      "name": "OuterTune",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.dd3boh.outertune/en-US/phoneScreenshots/02.jpg"
-    },
-    {
-      "id": "pu_aurorastore",
-      "name": "OuterTune",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.dd3boh.outertune/en-US/phoneScreenshots/04.jpg"
-    },
-    {
-      "id": "pu_rethinkdns",
-      "name": "Hail",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "pu_rethinkdns",
-      "name": "Hail",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aistra.hail/en-US/phoneScreenshots/4.png"
+      "url": "https://f-droid.org/repo/io.anuke.mindustry/en-US/phoneScreenshots/1.png"
     },
     {
       "id": "port_mindustry",
@@ -2274,7 +1487,25 @@
       "id": "port_mindustry",
       "name": "Mindustry",
       "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.anuke.mindustry/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "port_mindustry",
+      "name": "Mindustry",
+      "field": "screenshot",
       "url": "https://f-droid.org/repo/io.anuke.mindustry/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "pc-rustdesk",
+      "name": "RustDesk",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "pc-rustdesk",
+      "name": "RustDesk",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/2.png"
     },
     {
       "id": "pc-rustdesk",
@@ -2283,22 +1514,34 @@
       "url": "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/3.png"
     },
     {
-      "id": "gh_1101281251",
-      "name": "Komi Store",
+      "id": "pc-rustdesk",
+      "name": "RustDesk",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/details.png"
+      "url": "https://f-droid.org/repo/com.carriez.flutter_hbb/en-US/phoneScreenshots/4.png"
     },
     {
-      "id": "bitwarden",
-      "name": "SmartTube",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/app.smarttube.fdroid/en-US/icon_KnwIO7D77ElCWoxdIRGY0Z7FNkWDZWDXc_gIIgIBVGA=.png"
+      "id": "fossify-music",
+      "name": "LSPatch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/1.png"
     },
     {
-      "id": "gh_26357991",
-      "name": "Uhabits",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/icon_dhJtIjNYdwt-e9Ky5Xm91xiWo0HtQPSEiEHTCAigQeQ=.png"
+      "id": "fossify-music",
+      "name": "LSPatch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/2.png"
+    },
+    {
+      "id": "fossify-music",
+      "name": "LSPatch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/3.png"
+    },
+    {
+      "id": "fossify-music",
+      "name": "LSPatch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.localsend.localsend_app/pt-BR/phoneScreenshots/4.png"
     },
     {
       "id": "material-files",
@@ -2307,34 +1550,28 @@
       "url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/icon.png"
     },
     {
-      "id": "kotatsu",
-      "name": "Kotatsu",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/org.koitharu.kotatsu/en-US/icon.png"
-    },
-    {
-      "id": "antennapod",
-      "name": "AntennaPod",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/icon.png"
-    },
-    {
-      "id": "gh_510342492",
-      "name": "Client",
+      "id": "gh_muntashirakon_appmanager",
+      "name": "LibreTube",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.looker.droidify/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/com.github.libretube/en-US/phoneScreenshots/Screenshot_1.png"
     },
     {
-      "id": "gh_510342492",
-      "name": "Client",
+      "id": "gh_muntashirakon_appmanager",
+      "name": "LibreTube",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.looker.droidify/en-US/phoneScreenshots/4.png"
+      "url": "https://f-droid.org/repo/com.github.libretube/en-US/phoneScreenshots/Screenshot_12.jpg"
     },
     {
-      "id": "ente-auth",
-      "name": "Ente Auth",
+      "id": "pu_adaway",
+      "name": "InstallerX Revived",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.ente.auth/en-US/phoneScreenshots/1.jpg"
+      "url": "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot2.png"
+    },
+    {
+      "id": "pu_adaway",
+      "name": "InstallerX Revived",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.adaway/en-US/phoneScreenshots/screenshot3.png"
     },
     {
       "id": "gh_60561834",
@@ -2343,220 +1580,16 @@
       "url": "https://github.com/user-attachments/assets/713d71c5-3dec-4ec4-a3f2-8d28d025a9c6"
     },
     {
-      "id": "gh_12989790",
-      "name": "Moonlight Android",
+      "id": "ente-auth",
+      "name": "Ente Auth",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.limelight/en-US/phoneScreenshots/1-pc.png"
+      "url": "https://f-droid.org/repo/io.ente.auth/en-US/phoneScreenshots/1.jpg"
     },
     {
-      "id": "gh_12989790",
-      "name": "Moonlight Android",
+      "id": "ente-auth",
+      "name": "Ente Auth",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.limelight/en-US/phoneScreenshots/2-settings.png"
-    },
-    {
-      "id": "gh_239663876",
-      "name": "InnerTune",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/01.png"
-    },
-    {
-      "id": "gh_239663876",
-      "name": "InnerTune",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/02.jpg"
-    },
-    {
-      "id": "gh_239663876",
-      "name": "InnerTune",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "gh_516598834",
-      "name": "Saber",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/saber-notes/saber/HEAD/metadata/en-US/images/icon.png"
-    },
-    {
-      "id": "gh_633432671",
-      "name": "Miru App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_633432671",
-      "name": "Miru App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_633432671",
-      "name": "Miru App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_633432671",
-      "name": "Miru App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "bitwarden",
-      "name": "SmartTube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.smarttube.fdroid/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "gh_26357991",
-      "name": "Uhabits",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_26357991",
-      "name": "Uhabits",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_26357991",
-      "name": "Uhabits",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_26357991",
-      "name": "Uhabits",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_26357991",
-      "name": "Uhabits",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "material-files",
-      "name": "Material Files",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "material-files",
-      "name": "Material Files",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "material-files",
-      "name": "Material Files",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "kotatsu",
-      "name": "Kotatsu",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.koitharu.kotatsu/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "antennapod",
-      "name": "AntennaPod",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/00.png"
-    },
-    {
-      "id": "antennapod",
-      "name": "AntennaPod",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/01.png"
-    },
-    {
-      "id": "antennapod",
-      "name": "AntennaPod",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "antennapod",
-      "name": "AntennaPod",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/03.png"
-    },
-    {
-      "id": "antennapod",
-      "name": "AntennaPod",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/04.png"
-    },
-    {
-      "id": "gh_1109834595",
-      "name": "Essentials",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/1402a374-3881-4afc-aff0-269517d0e28f"
-    },
-    {
-      "id": "gh_1109834595",
-      "name": "Essentials",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/b7bf634a-6ea4-4b22-8ccf-09593bf7bbed"
-    },
-    {
-      "id": "gh_1109834595",
-      "name": "Essentials",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/b14e1067-a414-42fd-80c5-6d1f6086ab38"
-    },
-    {
-      "id": "gh_1109834595",
-      "name": "Essentials",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/a5197458-d64a-4c6a-a6a3-9e1f36030205"
-    },
-    {
-      "id": "gh_407972408",
-      "name": "Kvaesitso",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot01.jpg"
-    },
-    {
-      "id": "gh_407972408",
-      "name": "Kvaesitso",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot02.jpg"
-    },
-    {
-      "id": "gh_407972408",
-      "name": "Kvaesitso",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot03.jpg"
-    },
-    {
-      "id": "gh_407972408",
-      "name": "Kvaesitso",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot04.jpg"
-    },
-    {
-      "id": "gh_407972408",
-      "name": "Kvaesitso",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.mm20.launcher2.release/en-US/phoneScreenshots/screenshot05.jpg"
-    },
-    {
-      "id": "pu_nextplayer",
-      "name": "Next Player",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/de.westnordost.streetcomplete/en/icon_c5kyb3mNYbAXLMH-TgXBTgn2BigTsobs06_a41nQuWQ=.png"
-    },
-    {
-      "id": "gh_1355349898",
-      "name": "Mail",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.monocles.mail/en-US/phoneScreenshots/00.png"
+      "url": "https://f-droid.org/repo/io.ente.auth/en-US/phoneScreenshots/2.jpg"
     },
     {
       "id": "gh_1355349898",
@@ -2585,6 +1618,42 @@
     {
       "id": "gh_516598834",
       "name": "Saber",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/saber-notes/saber/HEAD/metadata/en-US/images/icon.png"
+    },
+    {
+      "id": "gh_1101281251",
+      "name": "Komi Store",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/details.png"
+    },
+    {
+      "id": "gh_1101281251",
+      "name": "Komi Store",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/home.png"
+    },
+    {
+      "id": "gh_1101281251",
+      "name": "Komi Store",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/search.png"
+    },
+    {
+      "id": "gh_1101281251",
+      "name": "Komi Store",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/zed.rainxch.githubstore/en-US/phoneScreenshots/settings.png"
+    },
+    {
+      "id": "bitwarden",
+      "name": "SmartTube",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/app.smarttube.fdroid/en-US/icon_KnwIO7D77ElCWoxdIRGY0Z7FNkWDZWDXc_gIIgIBVGA=.png"
+    },
+    {
+      "id": "gh_516598834",
+      "name": "Saber",
       "field": "screenshot",
       "url": "https://f-droid.org/repo/com.adilhanney.saber/pt-BR/phoneScreenshots/1_home.png"
     },
@@ -2607,82 +1676,76 @@
       "url": "https://f-droid.org/repo/com.adilhanney.saber/pt-BR/phoneScreenshots/4_settings.png"
     },
     {
-      "id": "gh_561396202",
-      "name": "EhViewer",
-      "field": "screenshot",
-      "url": "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-01.webp"
-    },
-    {
-      "id": "gh_561396202",
-      "name": "EhViewer",
-      "field": "screenshot",
-      "url": "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-02.webp"
-    },
-    {
-      "id": "gh_288218307",
-      "name": "Auxio",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.oxycblt.auxio/en-US/phoneScreenshots/shot2.png"
-    },
-    {
-      "id": "gh_435123691",
-      "name": "Musify",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/01.jpg"
-    },
-    {
-      "id": "gh_435123691",
-      "name": "Musify",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/02.jpg"
-    },
-    {
-      "id": "gh_435123691",
-      "name": "Musify",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/03.jpg"
-    },
-    {
-      "id": "gh_536800727",
-      "name": "Tts Server Android",
-      "field": "screenshot",
-      "url": "https://raw.githubusercontent.com/jing332/tts-server-android/HEAD/images/3.jpg"
-    },
-    {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
+      "id": "gh_26357991",
+      "name": "Uhabits",
       "field": "icon",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
+      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/icon_dhJtIjNYdwt-e9Ky5Xm91xiWo0HtQPSEiEHTCAigQeQ=.png"
     },
     {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
-      "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
+      "id": "kotatsu",
+      "name": "Kotatsu",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/org.koitharu.kotatsu/en-US/icon.png"
     },
     {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
+      "id": "material-files",
+      "name": "Material Files",
       "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch1.png"
+      "url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
+      "id": "material-files",
+      "name": "Material Files",
       "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch2.png"
+      "url": "https://f-droid.org/repo/me.zhanghai.android.files/en-US/phoneScreenshots/2.png"
     },
     {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
+      "id": "kotatsu",
+      "name": "Kotatsu",
       "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch3.png"
+      "url": "https://f-droid.org/repo/org.koitharu.kotatsu/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "gh_227615179",
-      "name": "Android App",
+      "id": "kotatsu",
+      "name": "Kotatsu",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/ch.protonvpn.android/en-US/phoneScreenshots/3.jpg"
+      "url": "https://f-droid.org/repo/org.koitharu.kotatsu/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "kotatsu",
+      "name": "Kotatsu",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.koitharu.kotatsu/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_1109834595",
+      "name": "Essentials",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/1402a374-3881-4afc-aff0-269517d0e28f"
+    },
+    {
+      "id": "gh_1109834595",
+      "name": "Essentials",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/b7bf634a-6ea4-4b22-8ccf-09593bf7bbed"
+    },
+    {
+      "id": "gh_1109834595",
+      "name": "Essentials",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/b14e1067-a414-42fd-80c5-6d1f6086ab38"
+    },
+    {
+      "id": "gh_1109834595",
+      "name": "Essentials",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/a5197458-d64a-4c6a-a6a3-9e1f36030205"
+    },
+    {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/icon.png"
     },
     {
       "id": "gh_371924281",
@@ -2715,6 +1778,204 @@
       "url": "https://f-droid.org/repo/dev.jdtech.jellyfin/en-US/phoneScreenshots/5_en-US.png"
     },
     {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/00.png"
+    },
+    {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/01.png"
+    },
+    {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/02.png"
+    },
+    {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.danoeh.antennapod/en-US/phoneScreenshots/04.png"
+    },
+    {
+      "id": "gh_561396202",
+      "name": "EhViewer",
+      "field": "screenshot",
+      "url": "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-01.webp"
+    },
+    {
+      "id": "gh_561396202",
+      "name": "EhViewer",
+      "field": "screenshot",
+      "url": "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-02.webp"
+    },
+    {
+      "id": "syncthing-fork",
+      "name": "Syncthing-Fork",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/icon.png"
+    },
+    {
+      "id": "kiss",
+      "name": "KISS Launcher",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/icon.png"
+    },
+    {
+      "id": "syncthing-fork",
+      "name": "Syncthing-Fork",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "syncthing-fork",
+      "name": "Syncthing-Fork",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "syncthing-fork",
+      "name": "Syncthing-Fork",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_239663876",
+      "name": "InnerTune",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/01.jpg"
+    },
+    {
+      "id": "gh_239663876",
+      "name": "InnerTune",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/01.png"
+    },
+    {
+      "id": "gh_239663876",
+      "name": "InnerTune",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/02.jpg"
+    },
+    {
+      "id": "gh_239663876",
+      "name": "InnerTune",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_239663876",
+      "name": "InnerTune",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.zionhuang.music/en-US/phoneScreenshots/03.jpg"
+    },
+    {
+      "id": "kiss",
+      "name": "KISS Launcher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "kiss",
+      "name": "KISS Launcher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_633432671",
+      "name": "Miru App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_633432671",
+      "name": "Miru App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_633432671",
+      "name": "Miru App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_633432671",
+      "name": "Miru App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/miru.miaomint/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_22558387",
+      "name": "Voice",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/2_en-US.png"
+    },
+    {
+      "id": "gh_22558387",
+      "name": "Voice",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/4_en-US.png"
+    },
+    {
+      "id": "gh_22558387",
+      "name": "Voice",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/5_en-US.png"
+    },
+    {
+      "id": "gh_54820465",
+      "name": "AndroidTVLauncher",
+      "field": "icon",
+      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
+    },
+    {
+      "id": "gh_54820465",
+      "name": "AndroidTVLauncher",
+      "field": "screenshot",
+      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
+    },
+    {
+      "id": "gh_54820465",
+      "name": "AndroidTVLauncher",
+      "field": "screenshot",
+      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch1.png"
+    },
+    {
+      "id": "gh_54820465",
+      "name": "AndroidTVLauncher",
+      "field": "screenshot",
+      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch2.png"
+    },
+    {
+      "id": "gh_54820465",
+      "name": "AndroidTVLauncher",
+      "field": "screenshot",
+      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch3.png"
+    },
+    {
+      "id": "gh_704955726",
+      "name": "Pile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/es.pile/en-US/phoneScreenshots/2_detail.png"
+    },
+    {
+      "id": "gh_199930808",
+      "name": "InviZible",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_1428369484",
+      "name": "Cleanyourtv App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/1.png"
+    },
+    {
       "id": "pu_nextplayer",
       "name": "Next Player",
       "field": "screenshot",
@@ -2745,196 +2006,82 @@
       "url": "https://f-droid.org/repo/de.westnordost.streetcomplete/pt-BR/phoneScreenshots/screenshot5.png"
     },
     {
-      "id": "fossify-gallery",
-      "name": "Fossify Gallery",
+      "id": "gh_487507014",
+      "name": "Mobile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/1.jpg"
+    },
+    {
+      "id": "gh_487507014",
+      "name": "Mobile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/4.jpg"
+    },
+    {
+      "id": "gh_487507014",
+      "name": "Mobile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/5.jpg"
+    },
+    {
+      "id": "gh_1155424764",
+      "name": "Yj Nearbyglasses",
       "field": "icon",
-      "url": "https://f-droid.org/repo/org.fossify.gallery/en-US/icon.png"
+      "url": "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/icon_AKrvpKWNplSeVs7SougqO5wcjuaQ1ZpdnPkc4DCvDAM=.png"
     },
     {
-      "id": "gh_278638069",
-      "name": "Olauncher",
+      "id": "gh_288218307",
+      "name": "Auxio",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/01.jpg"
+      "url": "https://f-droid.org/repo/org.oxycblt.auxio/en-US/phoneScreenshots/shot3.png"
     },
     {
-      "id": "gh_278638069",
-      "name": "Olauncher",
+      "id": "gh_435123691",
+      "name": "Musify",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/02.jpg"
+      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/01.jpg"
     },
     {
-      "id": "gh_278638069",
-      "name": "Olauncher",
+      "id": "gh_435123691",
+      "name": "Musify",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/03.jpg"
+      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/02.jpg"
     },
     {
-      "id": "gh_278638069",
-      "name": "Olauncher",
+      "id": "gh_435123691",
+      "name": "Musify",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/04.jpg"
+      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/03.jpg"
     },
     {
-      "id": "gh_278638069",
-      "name": "Olauncher",
+      "id": "gh_435123691",
+      "name": "Musify",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/05.jpg"
+      "url": "https://f-droid.org/repo/com.gokadzev.musify.fdroid/en-US/phoneScreenshots/04.jpg"
     },
     {
-      "id": "syncthing-fork",
-      "name": "Syncthing-Fork",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/icon.png"
-    },
-    {
-      "id": "kiss",
-      "name": "KISS Launcher",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/icon.png"
-    },
-    {
-      "id": "gh_22558387",
-      "name": "Voice",
+      "id": "gh_26357991",
+      "name": "Uhabits",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/1_en-US.png"
+      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "gh_22558387",
-      "name": "Voice",
+      "id": "gh_26357991",
+      "name": "Uhabits",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/2_en-US.png"
+      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/2.png"
     },
     {
-      "id": "gh_22558387",
-      "name": "Voice",
+      "id": "gh_26357991",
+      "name": "Uhabits",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/3_en-US.png"
+      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/3.png"
     },
     {
-      "id": "gh_22558387",
-      "name": "Voice",
+      "id": "gh_26357991",
+      "name": "Uhabits",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/4_en-US.png"
-    },
-    {
-      "id": "gh_22558387",
-      "name": "Voice",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/de.ph1b.audiobook/en-US/phoneScreenshots/5_en-US.png"
-    },
-    {
-      "id": "gh_23427654",
-      "name": "Feeder",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/1_en-US.png"
-    },
-    {
-      "id": "gh_23427654",
-      "name": "Feeder",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/1_en-US_phone_portrait_light_list.png"
-    },
-    {
-      "id": "gh_23427654",
-      "name": "Feeder",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/2_en-US.png"
-    },
-    {
-      "id": "gh_23427654",
-      "name": "Feeder",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/2_en-US_phone_portrait_dark_list.png"
-    },
-    {
-      "id": "gh_23427654",
-      "name": "Feeder",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/3_en-US.png"
-    },
-    {
-      "id": "gh_704955726",
-      "name": "Pile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/es.pile/en-US/phoneScreenshots/1_home.png"
-    },
-    {
-      "id": "gh_704955726",
-      "name": "Pile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/es.pile/en-US/phoneScreenshots/2_detail.png"
-    },
-    {
-      "id": "gh_704955726",
-      "name": "Pile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/es.pile/en-US/phoneScreenshots/3_edit.png"
-    },
-    {
-      "id": "gh_13862999",
-      "name": "Apps Android Wikipedia",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/1_en-US.png"
-    },
-    {
-      "id": "gh_13862999",
-      "name": "Apps Android Wikipedia",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/2_en-US.png"
-    },
-    {
-      "id": "gh_13862999",
-      "name": "Apps Android Wikipedia",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/3_en-US.png"
-    },
-    {
-      "id": "gh_13862999",
-      "name": "Apps Android Wikipedia",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/4_en-US.png"
-    },
-    {
-      "id": "gh_13862999",
-      "name": "Apps Android Wikipedia",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/5_en-US.png"
-    },
-    {
-      "id": "gh_141129812",
-      "name": "KeyMapper",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/icon_mCmax5NgCl_d3RGUbzy9is4BgNEB_8c4F3kgUy6tQp0=.png"
-    },
-    {
-      "id": "gh_199930808",
-      "name": "InviZible",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/icon_NyYsLPvnyYttdHJWDMJHc-yMI6BqYKlqXKgIPWfVkpA=.png"
-    },
-    {
-      "id": "gh_1428369484",
-      "name": "Cleanyourtv App",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/icon_tovMCLi1nJWkOZFEISLqY5TYCcJgSqHddjtWoPYFleI=.png"
-    },
-    {
-      "id": "gh_141129812",
-      "name": "KeyMapper",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_141129812",
-      "name": "KeyMapper",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_141129812",
-      "name": "KeyMapper",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/org.isoron.uhabits/en-US/phoneScreenshots/5.png"
     },
     {
       "id": "gh_119366440",
@@ -2961,154 +2108,10 @@
       "url": "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_3.png"
     },
     {
-      "id": "syncthing-fork",
-      "name": "Syncthing-Fork",
+      "id": "gh_761046569",
+      "name": "Xed Editor",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "syncthing-fork",
-      "name": "Syncthing-Fork",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "syncthing-fork",
-      "name": "Syncthing-Fork",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.catfriend1.syncthingandroid/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "kiss",
-      "name": "KISS Launcher",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "kiss",
-      "name": "KISS Launcher",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "kiss",
-      "name": "KISS Launcher",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/fr.neamar.kiss/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_1239154363",
-      "name": "ShizuCallRecorder",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.kitsumed.shizucallrecorder/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_203756716",
-      "name": "Authpass",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/icon_NBrKjuJEJGgSjFE5H0G1UyKLnubxl6SZtLROZ5l2oDQ=.png"
-    },
-    {
-      "id": "gh_747412989",
-      "name": "AShellYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/in.hridayan.ashell/en-US/phoneScreenshots/03.jpeg"
-    },
-    {
-      "id": "gh_262751629",
-      "name": "Notally",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/icon_IFXaz8dy-Vo9RHOuCuPSvslGZGerMdK6vLai6gC3GqA=.png"
-    },
-    {
-      "id": "gh_487507014",
-      "name": "Mobile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/1.jpg"
-    },
-    {
-      "id": "gh_487507014",
-      "name": "Mobile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.lichess.mobileV2/en-US/phoneScreenshots/5.jpg"
-    },
-    {
-      "id": "gh_1155424764",
-      "name": "Yj Nearbyglasses",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/icon_AKrvpKWNplSeVs7SougqO5wcjuaQ1ZpdnPkc4DCvDAM=.png"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/thanks.png"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页.PNG"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页1.PNG"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/搜索结果List.PNG"
-    },
-    {
-      "id": "gh_199930808",
-      "name": "InviZible",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_199930808",
-      "name": "InviZible",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_199930808",
-      "name": "InviZible",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/pan.alexander.tordnscrypt.stable/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_1428369484",
-      "name": "Cleanyourtv App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_1428369484",
-      "name": "Cleanyourtv App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_1428369484",
-      "name": "Cleanyourtv App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_1428369484",
-      "name": "Cleanyourtv App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_1428369484",
-      "name": "Cleanyourtv App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/tv.cleanyour.app/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/com.rk.xededitor/en-US/phoneScreenshots/01.jpg"
     },
     {
       "id": "gh_761046569",
@@ -3133,6 +2136,12 @@
       "name": "Xed Editor",
       "field": "screenshot",
       "url": "https://f-droid.org/repo/com.rk.xededitor/en-US/phoneScreenshots/03.jpg"
+    },
+    {
+      "id": "gh_637782909",
+      "name": "LightNovelReader",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/icon_tyxxRhTyQ5wz7aulHntDBv06GUWklOU_n0t9PmcNkQo=.png"
     },
     {
       "id": "gh_673692665",
@@ -3165,76 +2174,112 @@
       "url": "https://f-droid.org/repo/org.akanework.gramophone/en-US/phoneScreenshots/screenshot_5.jpg"
     },
     {
-      "id": "gh_637782909",
-      "name": "LightNovelReader",
+      "id": "gh_278638069",
+      "name": "Olauncher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.olauncher/en-US/phoneScreenshots/04.jpg"
+    },
+    {
+      "id": "gh_1239154363",
+      "name": "ShizuCallRecorder",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.kitsumed.shizucallrecorder/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_23427654",
+      "name": "Feeder",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/1_en-US.png"
+    },
+    {
+      "id": "gh_23427654",
+      "name": "Feeder",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.nononsenseapps.feeder/en-US/phoneScreenshots/2_en-US_phone_portrait_dark_list.png"
+    },
+    {
+      "id": "gh_13862999",
+      "name": "Apps Android Wikipedia",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/1_en-US.png"
+    },
+    {
+      "id": "gh_13862999",
+      "name": "Apps Android Wikipedia",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/2_en-US.png"
+    },
+    {
+      "id": "gh_13862999",
+      "name": "Apps Android Wikipedia",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/3_en-US.png"
+    },
+    {
+      "id": "gh_13862999",
+      "name": "Apps Android Wikipedia",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/4_en-US.png"
+    },
+    {
+      "id": "gh_13862999",
+      "name": "Apps Android Wikipedia",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.wikipedia/en-US/phoneScreenshots/5_en-US.png"
+    },
+    {
+      "id": "gh_188356313",
+      "name": "GZXTaoBaoAppFlutter",
+      "field": "screenshot",
+      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/thanks.png"
+    },
+    {
+      "id": "gh_188356313",
+      "name": "GZXTaoBaoAppFlutter",
+      "field": "screenshot",
+      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页.PNG"
+    },
+    {
+      "id": "gh_188356313",
+      "name": "GZXTaoBaoAppFlutter",
+      "field": "screenshot",
+      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页1.PNG"
+    },
+    {
+      "id": "gh_188356313",
+      "name": "GZXTaoBaoAppFlutter",
+      "field": "screenshot",
+      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/搜索结果List.PNG"
+    },
+    {
+      "id": "gh_141129812",
+      "name": "KeyMapper",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_141129812",
+      "name": "KeyMapper",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.github.sds100.keymapper/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_747412989",
+      "name": "AShellYou",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/in.hridayan.ashell/en-US/phoneScreenshots/02.jpeg"
+    },
+    {
+      "id": "gh_747412989",
+      "name": "AShellYou",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/in.hridayan.ashell/en-US/phoneScreenshots/03.jpeg"
+    },
+    {
+      "id": "gh_203756716",
+      "name": "Authpass",
       "field": "icon",
-      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/icon_tyxxRhTyQ5wz7aulHntDBv06GUWklOU_n0t9PmcNkQo=.png"
-    },
-    {
-      "id": "gh_203756716",
-      "name": "Authpass",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_203756716",
-      "name": "Authpass",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_203756716",
-      "name": "Authpass",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_203756716",
-      "name": "Authpass",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_203756716",
-      "name": "Authpass",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_952563885",
-      "name": "TorrentSearch",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/icon_4RqzvYAIc6G_PNhwBIHh1-PVLGXZ8dPmK1Uk1l3ta9A=.png"
-    },
-    {
-      "id": "gh_262751629",
-      "name": "Notally",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_262751629",
-      "name": "Notally",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_262751629",
-      "name": "Notally",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_262751629",
-      "name": "Notally",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_262751629",
-      "name": "Notally",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/icon_NBrKjuJEJGgSjFE5H0G1UyKLnubxl6SZtLROZ5l2oDQ=.png"
     },
     {
       "id": "gh_1155424764",
@@ -3267,22 +2312,112 @@
       "url": "https://f-droid.org/repo/ch.pocketpc.nearbyglasses/en-US/phoneScreenshots/5.png"
     },
     {
+      "id": "gh_637782909",
+      "name": "LightNovelReader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light2.png"
+    },
+    {
+      "id": "gh_637782909",
+      "name": "LightNovelReader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light3.png"
+    },
+    {
+      "id": "gh_235221262",
+      "name": "Meshtastic Android",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/icon_AhSLBP-BpnF4pxZQPMFA2gYp_-8aok2v6pATmWiaDfM=.png"
+    },
+    {
+      "id": "gh_952563885",
+      "name": "TorrentSearch",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/icon_4RqzvYAIc6G_PNhwBIHh1-PVLGXZ8dPmK1Uk1l3ta9A=.png"
+    },
+    {
+      "id": "gh_952563885",
+      "name": "TorrentSearch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_2.jpg"
+    },
+    {
+      "id": "gh_952563885",
+      "name": "TorrentSearch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_3.jpg"
+    },
+    {
+      "id": "gh_952563885",
+      "name": "TorrentSearch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_4.jpg"
+    },
+    {
+      "id": "gh_262751629",
+      "name": "Notally",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_262751629",
+      "name": "Notally",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_262751629",
+      "name": "Notally",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_262751629",
+      "name": "Notally",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_262751629",
+      "name": "Notally",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.omgodse.notally/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_62486091",
+      "name": "Deltachat Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_62486091",
+      "name": "Deltachat Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/phoneScreenshots/5.png"
+    },
+    {
       "id": "gh_20982177",
       "name": "LinuxCommandLibrary",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/03.png"
+      "url": "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/01.png"
+    },
+    {
+      "id": "gh_20982177",
+      "name": "LinuxCommandLibrary",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_20982177",
+      "name": "LinuxCommandLibrary",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/04.png"
     },
     {
       "id": "gh_20982177",
       "name": "LinuxCommandLibrary",
       "field": "screenshot",
       "url": "https://f-droid.org/repo/com.inspiredandroid.linuxcommandbibliotheca/en-US/phoneScreenshots/05.png"
-    },
-    {
-      "id": "gh_846895415",
-      "name": "Moodiary",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/icon_2Xn3yF5heCCbqaysjSMtvUUI8uWvKynjJ5pM7WXtYpI=.png"
     },
     {
       "id": "gh_323279421",
@@ -3315,16 +2450,16 @@
       "url": "https://f-droid.org/repo/dev.linwood.butterfly/en-US/phoneScreenshots/5-tools.png"
     },
     {
-      "id": "gh_134141635",
-      "name": "Rcx",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/icons/io.github.x0b.rcx.220.png"
+      "id": "gh_846895415",
+      "name": "Moodiary",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/2-editor.png"
     },
     {
-      "id": "gh_253150295",
-      "name": "Einkbro",
+      "id": "gh_846895415",
+      "name": "Moodiary",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/phoneScreenshots/01_main_browsing.jpg"
+      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/4-chat.png"
     },
     {
       "id": "gh_253150295",
@@ -3336,199 +2471,13 @@
       "id": "gh_253150295",
       "name": "Einkbro",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/phoneScreenshots/02_menu_panel.jpg"
-    },
-    {
-      "id": "gh_253150295",
-      "name": "Einkbro",
-      "field": "screenshot",
       "url": "https://f-droid.org/repo/info.plateaukao.einkbro/en-US/phoneScreenshots/02_menu_panel.png"
     },
     {
-      "id": "gh_637782909",
-      "name": "LightNovelReader",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light1.png"
-    },
-    {
-      "id": "gh_637782909",
-      "name": "LightNovelReader",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light2.png"
-    },
-    {
-      "id": "gh_637782909",
-      "name": "LightNovelReader",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/indi.dmzz_yyhyy.lightnovelreader/en-US/phoneScreenshots/light3.png"
-    },
-    {
-      "id": "gh_1027943375",
-      "name": "Universal Installer",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.pwhs.universalinstaller/en-US/phoneScreenshots/2.jpg"
-    },
-    {
-      "id": "gh_1027943375",
-      "name": "Universal Installer",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.pwhs.universalinstaller/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "gh_1027943375",
-      "name": "Universal Installer",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.pwhs.universalinstaller/en-US/phoneScreenshots/4.jpg"
-    },
-    {
-      "id": "gh_952563885",
-      "name": "TorrentSearch",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_1.jpg"
-    },
-    {
-      "id": "gh_952563885",
-      "name": "TorrentSearch",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_2.jpg"
-    },
-    {
-      "id": "gh_952563885",
-      "name": "TorrentSearch",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_3.jpg"
-    },
-    {
-      "id": "gh_952563885",
-      "name": "TorrentSearch",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_4.jpg"
-    },
-    {
-      "id": "gh_952563885",
-      "name": "TorrentSearch",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.prajwalch.torrentsearch/en-US/phoneScreenshots/screenshot_5.jpg"
-    },
-    {
-      "id": "gh_345422733",
-      "name": "Inure",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/01.png"
-    },
-    {
-      "id": "gh_345422733",
-      "name": "Inure",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "gh_345422733",
-      "name": "Inure",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/03.png"
-    },
-    {
-      "id": "gh_345422733",
-      "name": "Inure",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/04.png"
-    },
-    {
-      "id": "gh_345422733",
-      "name": "Inure",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/05.png"
-    },
-    {
-      "id": "gh_235221262",
-      "name": "Meshtastic Android",
+      "id": "gh_549732978",
+      "name": "Symphony",
       "field": "icon",
-      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/icon_AhSLBP-BpnF4pxZQPMFA2gYp_-8aok2v6pATmWiaDfM=.png"
-    },
-    {
-      "id": "gh_496918131",
-      "name": "File Manager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.fossify.filemanager/en-US/phoneScreenshots/1_en-US.png"
-    },
-    {
-      "id": "gh_496918131",
-      "name": "File Manager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.fossify.filemanager/en-US/phoneScreenshots/3_en-US.png"
-    },
-    {
-      "id": "gh_846895415",
-      "name": "Moodiary",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/1-home.png"
-    },
-    {
-      "id": "gh_846895415",
-      "name": "Moodiary",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/2-editor.png"
-    },
-    {
-      "id": "gh_846895415",
-      "name": "Moodiary",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/3-insight.png"
-    },
-    {
-      "id": "gh_846895415",
-      "name": "Moodiary",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/cn.yooss.moodiary/en-US/phoneScreenshots/4-chat.png"
-    },
-    {
-      "id": "gh_62486091",
-      "name": "Deltachat Android",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/icon_ZflLc7eMvI3Iy6M0mjNBv-jvbkqH3f_rfAUvsMXPNAs=.png"
-    },
-    {
-      "id": "gh_134141635",
-      "name": "Rcx",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.x0b.rcx/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_134141635",
-      "name": "Rcx",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.x0b.rcx/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_652400579",
-      "name": "Voyager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_652400579",
-      "name": "Voyager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_652400579",
-      "name": "Voyager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_652400579",
-      "name": "Voyager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_652400579",
-      "name": "Voyager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/io.github.zyrouge.symphony/en-US/icon_LwoOuJC27OJnFAI3E0L41MQ4jdmPLnXqgtvnb_lVBGQ=.png"
     },
     {
       "id": "gh_673775957",
@@ -3541,36 +2490,6 @@
       "name": "Alibi",
       "field": "screenshot",
       "url": "https://f-droid.org/repo/app.myzel394.alibi/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "gh_673775957",
-      "name": "Alibi",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.myzel394.alibi/en-US/phoneScreenshots/03.png"
-    },
-    {
-      "id": "gh_673775957",
-      "name": "Alibi",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/app.myzel394.alibi/en-US/phoneScreenshots/04.png"
-    },
-    {
-      "id": "gh_370467085",
-      "name": "AndroidMic",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.teamclouday.AndroidMic/en-US/phoneScreenshots/android_screenshot_main_dark.png"
-    },
-    {
-      "id": "gh_370467085",
-      "name": "AndroidMic",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.teamclouday.AndroidMic/en-US/phoneScreenshots/android_screenshot_settings_dark.png"
-    },
-    {
-      "id": "gh_549732978",
-      "name": "Symphony",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.zyrouge.symphony/en-US/phoneScreenshots/screenshot-album-artists.png"
     },
     {
       "id": "gh_549732978",
@@ -3597,112 +2516,64 @@
       "url": "https://f-droid.org/repo/io.github.zyrouge.symphony/en-US/phoneScreenshots/screenshot-now-playing.png"
     },
     {
-      "id": "gh_515283840",
-      "name": "OpenCalc",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.darkempire78.opencalculator/en-US/icon_dbIkMwJcZPVKJE9anaEnXM4UfhracHYNVoP3aqMP54Q=.png"
-    },
-    {
-      "id": "gh_1006312036",
-      "name": "NouTube",
+      "id": "gh_203756716",
+      "name": "Authpass",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.noutube/en-US/phoneScreenshots/1.jpg"
+      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "gh_1006312036",
-      "name": "NouTube",
+      "id": "gh_203756716",
+      "name": "Authpass",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.noutube/en-US/phoneScreenshots/2.jpg"
+      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/2.png"
     },
     {
-      "id": "gh_1006312036",
-      "name": "NouTube",
+      "id": "gh_203756716",
+      "name": "Authpass",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.noutube/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "gh_1006312036",
-      "name": "NouTube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.noutube/en-US/phoneScreenshots/4.jpg"
-    },
-    {
-      "id": "gh_1006312036",
-      "name": "NouTube",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.noutube/en-US/phoneScreenshots/5.jpg"
-    },
-    {
-      "id": "gh_554870897",
-      "name": "WallYou",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.bnyro.wallpaper/en-US/icon_97yBF2Li_9M0Vj0XOCTi9A1DRSyaASTaDRS4zKwblCs=.png"
-    },
-    {
-      "id": "gh_235221262",
-      "name": "Meshtastic Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1.jpg"
-    },
-    {
-      "id": "gh_235221262",
-      "name": "Meshtastic Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_235221262",
-      "name": "Meshtastic Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1_en-US.png"
-    },
-    {
-      "id": "gh_235221262",
-      "name": "Meshtastic Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1_messages.png"
-    },
-    {
-      "id": "gh_235221262",
-      "name": "Meshtastic Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/2.jpg"
+      "url": "https://f-droid.org/repo/design.codeux.authpass.fdroid/en-US/phoneScreenshots/5.png"
     },
     {
       "id": "gh_306617971",
       "name": "Arcticons",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.donnnno.arcticons/en-US/icon_JihEdjaYKIdDjLJ8bn2d_NecBrI7KmFuhrhCdF1gEgw=.png"
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.donnnno.arcticons/en-US/phoneScreenshots/01.jpg"
     },
     {
-      "id": "gh_62486091",
-      "name": "Deltachat Android",
+      "id": "gh_306617971",
+      "name": "Arcticons",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/phoneScreenshots/2.png"
+      "url": "https://f-droid.org/repo/com.donnnno.arcticons/en-US/phoneScreenshots/02.jpg"
     },
     {
-      "id": "gh_62486091",
-      "name": "Deltachat Android",
+      "id": "gh_306617971",
+      "name": "Arcticons",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/phoneScreenshots/4.png"
+      "url": "https://f-droid.org/repo/com.donnnno.arcticons/en-US/phoneScreenshots/03.jpg"
     },
     {
-      "id": "gh_62486091",
-      "name": "Deltachat Android",
+      "id": "gh_306617971",
+      "name": "Arcticons",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.b44t.messenger/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/com.donnnno.arcticons/en-US/phoneScreenshots/04.jpg"
+    },
+    {
+      "id": "gh_134141635",
+      "name": "Rcx",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.github.x0b.rcx/en-US/phoneScreenshots/2.png"
     },
     {
       "id": "gh_1165671069",
       "name": "Episteme",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.aryan.reader.oss/en-US/phoneScreenshots/4.png"
+      "url": "https://f-droid.org/repo/com.aryan.reader.oss/en-US/phoneScreenshots/3.png"
     },
     {
-      "id": "gh_555295333",
-      "name": "Flashdim",
+      "id": "gh_535721285",
+      "name": "TranslateYou",
       "field": "icon",
-      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/icon_bOxRRYJkVIA5i6JYAMjMoPq2SpN5BSHVO2Ope5z2E40=.png"
+      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/icon_mA91OnK9FkxitUEdPKRcNBTZcy8LHK0UL9MBzmt_02s=.png"
     },
     {
       "id": "gh_441600120",
@@ -3714,7 +2585,19 @@
       "id": "gh_441600120",
       "name": "Hacki",
       "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.jiaqifeng.hacki/en-US/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_441600120",
+      "name": "Hacki",
+      "field": "screenshot",
       "url": "https://f-droid.org/repo/com.jiaqifeng.hacki/en-US/phoneScreenshots/03.png"
+    },
+    {
+      "id": "gh_441600120",
+      "name": "Hacki",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.jiaqifeng.hacki/en-US/phoneScreenshots/04.png"
     },
     {
       "id": "gh_441600120",
@@ -3723,40 +2606,10 @@
       "url": "https://f-droid.org/repo/com.jiaqifeng.hacki/en-US/phoneScreenshots/05.png"
     },
     {
-      "id": "gh_1010952567",
-      "name": "Tomato",
+      "id": "gh_515283840",
+      "name": "OpenCalc",
       "field": "icon",
-      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/icon_RlPZe1wP_lpVnsPcQIiV968PQApxY_6-OPPeHeV0HwY=.png"
-    },
-    {
-      "id": "gh_535721285",
-      "name": "TranslateYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/1-translate.png"
-    },
-    {
-      "id": "gh_535721285",
-      "name": "TranslateYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/2-translate.png"
-    },
-    {
-      "id": "gh_535721285",
-      "name": "TranslateYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/3-details.png"
-    },
-    {
-      "id": "gh_535721285",
-      "name": "TranslateYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/4-settings.png"
-    },
-    {
-      "id": "gh_535721285",
-      "name": "TranslateYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/5-history.png"
+      "url": "https://f-droid.org/repo/com.darkempire78.opencalculator/en-US/icon_dbIkMwJcZPVKJE9anaEnXM4UfhracHYNVoP3aqMP54Q=.png"
     },
     {
       "id": "gh_515283840",
@@ -3798,37 +2651,7 @@
       "id": "gh_554870897",
       "name": "WallYou",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.wallpaper/en-US/phoneScreenshots/2-filter.png"
-    },
-    {
-      "id": "gh_554870897",
-      "name": "WallYou",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.bnyro.wallpaper/en-US/phoneScreenshots/3-option.png"
-    },
-    {
-      "id": "gh_554870897",
-      "name": "WallYou",
-      "field": "screenshot",
       "url": "https://f-droid.org/repo/com.bnyro.wallpaper/en-US/phoneScreenshots/4-about.png"
-    },
-    {
-      "id": "gh_568700970",
-      "name": "Myne",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_568700970",
-      "name": "Myne",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "gh_737122445",
-      "name": "Book Story",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/ua.acclorite.book_story/en-US/icon_osNOP4jv17I_SUbTO5EimaBl53dZMwDenH2lFKsnN78=.png"
     },
     {
       "id": "gh_1194657986",
@@ -3855,40 +2678,22 @@
       "url": "https://f-droid.org/repo/com.kingzcheung.xime/en-US/phoneScreenshots/3.jpg"
     },
     {
-      "id": "gh_306617971",
-      "name": "Arcticons",
+      "id": "gh_568700970",
+      "name": "Myne",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.donnnno.arcticons/en-US/phoneScreenshots/04.jpg"
+      "url": "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/1.jpg"
     },
     {
-      "id": "gh_555295333",
-      "name": "Flashdim",
+      "id": "gh_568700970",
+      "name": "Myne",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/2.jpg"
     },
     {
-      "id": "gh_555295333",
-      "name": "Flashdim",
+      "id": "gh_568700970",
+      "name": "Myne",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_555295333",
-      "name": "Flashdim",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_555295333",
-      "name": "Flashdim",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_555295333",
-      "name": "Flashdim",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/2.png"
     },
     {
       "id": "gh_610083236",
@@ -3921,154 +2726,58 @@
       "url": "https://f-droid.org/repo/com.capyreader.app/en-US/phoneScreenshots/light_article.png"
     },
     {
-      "id": "gh_596072364",
-      "name": "Audile",
+      "id": "gh_345422733",
+      "name": "Inure",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/phoneScreenshots/00.png"
+      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/01.png"
     },
     {
-      "id": "gh_596072364",
-      "name": "Audile",
+      "id": "gh_345422733",
+      "name": "Inure",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/phoneScreenshots/01.png"
+      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/02.png"
     },
     {
-      "id": "gh_596072364",
-      "name": "Audile",
+      "id": "gh_345422733",
+      "name": "Inure",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/phoneScreenshots/02.png"
+      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/03.png"
     },
     {
-      "id": "gh_596072364",
-      "name": "Audile",
+      "id": "gh_345422733",
+      "name": "Inure",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/phoneScreenshots/04.png"
+      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/04.png"
     },
     {
-      "id": "gh_1010952567",
-      "name": "Tomato",
+      "id": "gh_345422733",
+      "name": "Inure",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/app.simple.inure/en-US/phoneScreenshots/05.png"
     },
     {
-      "id": "gh_1010952567",
-      "name": "Tomato",
+      "id": "gh_235221262",
+      "name": "Meshtastic Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/2.png"
+      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1.jpg"
     },
     {
-      "id": "gh_1010952567",
-      "name": "Tomato",
+      "id": "gh_235221262",
+      "name": "Meshtastic Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/3.png"
+      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1_en-US.png"
     },
     {
-      "id": "gh_1010952567",
-      "name": "Tomato",
+      "id": "gh_235221262",
+      "name": "Meshtastic Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/4.png"
+      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/1_messages.png"
     },
     {
-      "id": "gh_1010952567",
-      "name": "Tomato",
+      "id": "gh_235221262",
+      "name": "Meshtastic Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_258191576",
-      "name": "Smooth App",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/icon_DVFribg22A_2eYOMpe26RWx4rgZiSarnidXdjfQB76Y=.png"
-    },
-    {
-      "id": "gh_258191576",
-      "name": "Smooth App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_258191576",
-      "name": "Smooth App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_258191576",
-      "name": "Smooth App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_258191576",
-      "name": "Smooth App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_258191576",
-      "name": "Smooth App",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_317484009",
-      "name": "RSSAid",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/icon_YylCh1Iawa9uO5Zu3xbMmAPFkZqcqAAFkHSqMydH8A4=.png"
-    },
-    {
-      "id": "gh_278636044",
-      "name": "ActivityManager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/1_apps_list.png"
-    },
-    {
-      "id": "gh_278636044",
-      "name": "ActivityManager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/2_activities_list.png"
-    },
-    {
-      "id": "gh_278636044",
-      "name": "ActivityManager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/3_create_shortcut.png"
-    },
-    {
-      "id": "gh_278636044",
-      "name": "ActivityManager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/4_pick_shortcut_icon.png"
-    },
-    {
-      "id": "gh_278636044",
-      "name": "ActivityManager",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/5_intent_builder.png"
-    },
-    {
-      "id": "gh_317484009",
-      "name": "RSSAid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/phoneScreenshots/2_en_US.png"
-    },
-    {
-      "id": "gh_317484009",
-      "name": "RSSAid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/phoneScreenshots/3_en_US.png"
-    },
-    {
-      "id": "gh_1133357548",
-      "name": "RepoStore",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.samyak.repostore/en-US/icon_aRuZj8B9vq4Go2IIEON6-k4cHhmtqXC6rrKyN86HJF4=.png"
-    },
-    {
-      "id": "gh_737122445",
-      "name": "Book Story",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/ua.acclorite.book_story/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/com.geeksville.mesh/en-US/phoneScreenshots/2.jpg"
     },
     {
       "id": "gh_737122445",
@@ -4095,616 +2804,88 @@
       "url": "https://f-droid.org/repo/ua.acclorite.book_story/en-US/phoneScreenshots/5.png"
     },
     {
-      "id": "gh_443636619",
-      "name": "Jerboa",
+      "id": "gh_652400579",
+      "name": "Voyager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_652400579",
+      "name": "Voyager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_652400579",
+      "name": "Voyager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_652400579",
+      "name": "Voyager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_652400579",
+      "name": "Voyager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.vger.voyager/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_370467085",
+      "name": "AndroidMic",
       "field": "icon",
-      "url": "https://f-droid.org/repo/com.jerboa/en-US/icon_Vluy54tdCZu3zaVXlM9pL-v82PCu8PGzQM3Na3okZMA=.png"
+      "url": "https://f-droid.org/repo/io.github.teamclouday.AndroidMic/en-US/icon_mm-h1mqYe-WgPjuBUxqXgMzGkeOWOPEBs9CiVTDu5f0=.png"
     },
     {
-      "id": "gh_1133357548",
-      "name": "RepoStore",
+      "id": "gh_1010952567",
+      "name": "Tomato",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.samyak.repostore/en-US/phoneScreenshots/1.png"
+      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/1.png"
     },
     {
-      "id": "gh_1133357548",
-      "name": "RepoStore",
+      "id": "gh_1010952567",
+      "name": "Tomato",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.samyak.repostore/en-US/phoneScreenshots/5.png"
+      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/3.png"
     },
     {
-      "id": "gh_443636619",
-      "name": "Jerboa",
+      "id": "gh_1010952567",
+      "name": "Tomato",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/01.jpg"
+      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/4.png"
     },
     {
-      "id": "gh_443636619",
-      "name": "Jerboa",
+      "id": "gh_1010952567",
+      "name": "Tomato",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/01.png"
+      "url": "https://f-droid.org/repo/org.nsh07.pomodoro/en-US/phoneScreenshots/5.png"
     },
     {
-      "id": "gh_443636619",
-      "name": "Jerboa",
+      "id": "gh_535721285",
+      "name": "TranslateYou",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/02.jpg"
+      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/1-translate.png"
     },
     {
-      "id": "gh_443636619",
-      "name": "Jerboa",
+      "id": "gh_535721285",
+      "name": "TranslateYou",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/02.png"
+      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/3-details.png"
     },
     {
-      "id": "gh_609573797",
-      "name": "SDAI KMP",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/icon_2TlnxfYjiNtn0_ToQohFu8YFbtlOIFZKcMXv1e_HwQk=.png"
-    },
-    {
-      "id": "gh_609573797",
-      "name": "SDAI KMP",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_609573797",
-      "name": "SDAI KMP",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_609573797",
-      "name": "SDAI KMP",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_609573797",
-      "name": "SDAI KMP",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_609573797",
-      "name": "SDAI KMP",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_1327506365",
-      "name": "OneBox",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/01.jpg"
-    },
-    {
-      "id": "gh_1327506365",
-      "name": "OneBox",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/02.jpg"
-    },
-    {
-      "id": "gh_1327506365",
-      "name": "OneBox",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/03.jpg"
-    },
-    {
-      "id": "gh_1327506365",
-      "name": "OneBox",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/04.jpg"
-    },
-    {
-      "id": "gh_1327506365",
-      "name": "OneBox",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/05.jpg"
-    },
-    {
-      "id": "gh_754217830",
-      "name": "PodAura",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/icon_UvpjQOSRfJtNXoXQeJw-VJml93j2oE2D0PLoqVI4_io=.png"
-    },
-    {
-      "id": "gh_610300171",
-      "name": "Gpt Mobile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.chungjungsoo.gptmobile/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_610300171",
-      "name": "Gpt Mobile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.chungjungsoo.gptmobile/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_610300171",
-      "name": "Gpt Mobile",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.chungjungsoo.gptmobile/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_1262952417",
-      "name": "Streak",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_1262952417",
-      "name": "Streak",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_1262952417",
-      "name": "Streak",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_1262952417",
-      "name": "Streak",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_1262952417",
-      "name": "Streak",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_754217830",
-      "name": "PodAura",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/1.jpg"
-    },
-    {
-      "id": "gh_754217830",
-      "name": "PodAura",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/10.jpg"
-    },
-    {
-      "id": "gh_754217830",
-      "name": "PodAura",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/11.jpg"
-    },
-    {
-      "id": "gh_754217830",
-      "name": "PodAura",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/2.jpg"
-    },
-    {
-      "id": "gh_754217830",
-      "name": "PodAura",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "gh_550325731",
-      "name": "MoeMemosAndroid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.mudkip.moememos/en-US/phoneScreenshots/drawer.png"
-    },
-    {
-      "id": "gh_550325731",
-      "name": "MoeMemosAndroid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.mudkip.moememos/en-US/phoneScreenshots/drawer_dark.png"
-    },
-    {
-      "id": "gh_550325731",
-      "name": "MoeMemosAndroid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.mudkip.moememos/en-US/phoneScreenshots/edit.png"
-    },
-    {
-      "id": "gh_550325731",
-      "name": "MoeMemosAndroid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.mudkip.moememos/en-US/phoneScreenshots/edit_dark.png"
-    },
-    {
-      "id": "gh_550325731",
-      "name": "MoeMemosAndroid",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.mudkip.moememos/en-US/phoneScreenshots/memos.png"
-    },
-    {
-      "id": "gh_260652021",
-      "name": "Android SimpleTimeTracker",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_260652021",
-      "name": "Android SimpleTimeTracker",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_260652021",
-      "name": "Android SimpleTimeTracker",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_260652021",
-      "name": "Android SimpleTimeTracker",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_260652021",
-      "name": "Android SimpleTimeTracker",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_241443229",
-      "name": "Sharik",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.marchello.sharik/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_241443229",
-      "name": "Sharik",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.marchello.sharik/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_241443229",
-      "name": "Sharik",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.marchello.sharik/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_768431601",
-      "name": "Materialious",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/feed-preview.png"
-    },
-    {
-      "id": "gh_768431601",
-      "name": "Materialious",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/search-preview.png"
-    },
-    {
-      "id": "gh_768431601",
-      "name": "Materialious",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/watch-preview.png"
-    },
-    {
-      "id": "gh_811353065",
-      "name": "Grit",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_811353065",
-      "name": "Grit",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_811353065",
-      "name": "Grit",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_1022457744",
-      "name": "Nora",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.nora/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_1022457744",
-      "name": "Nora",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.nora/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_1022457744",
-      "name": "Nora",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/jp.nonbili.nora/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "gh_985191632",
-      "name": "Rhythm",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/icon_HopHKQGn7kjBHvf9xc9qdp3u6UrDq6leZ08fwHkpKWc=.png"
-    },
-    {
-      "id": "gh_253206895",
-      "name": "Birday",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.minar.birday/en-US/phoneScreenshots/01.png"
-    },
-    {
-      "id": "gh_253206895",
-      "name": "Birday",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.minar.birday/en-US/phoneScreenshots/02.png"
-    },
-    {
-      "id": "gh_253206895",
-      "name": "Birday",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.minar.birday/en-US/phoneScreenshots/03.png"
-    },
-    {
-      "id": "gh_253206895",
-      "name": "Birday",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.minar.birday/en-US/phoneScreenshots/04.png"
-    },
-    {
-      "id": "gh_253206895",
-      "name": "Birday",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.minar.birday/en-US/phoneScreenshots/05.png"
-    },
-    {
-      "id": "gh_909717778",
-      "name": "Kai",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/01.png"
-    },
-    {
-      "id": "gh_909717778",
-      "name": "Kai",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/02.png"
-    },
-    {
-      "id": "gh_909717778",
-      "name": "Kai",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/03.png"
-    },
-    {
-      "id": "gh_909717778",
-      "name": "Kai",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/04.png"
-    },
-    {
-      "id": "gh_909717778",
-      "name": "Kai",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/05.png"
-    },
-    {
-      "id": "gh_985191632",
-      "name": "Rhythm",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/phoneScreenshots/Screenshot_1.png"
-    },
-    {
-      "id": "gh_985191632",
-      "name": "Rhythm",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/phoneScreenshots/Screenshot_2.png"
-    },
-    {
-      "id": "gh_985191632",
-      "name": "Rhythm",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/phoneScreenshots/Screenshot_20251011-211239.png"
-    },
-    {
-      "id": "gh_985191632",
-      "name": "Rhythm",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/phoneScreenshots/Screenshot_3.png"
-    },
-    {
-      "id": "gh_985191632",
-      "name": "Rhythm",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/chromahub.rhythm.app/en-US/phoneScreenshots/Screenshot_4.png"
-    },
-    {
-      "id": "gh_253602846",
-      "name": "Grocy Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/1_en-US.jpg"
-    },
-    {
-      "id": "gh_253602846",
-      "name": "Grocy Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/1_en-US.png"
-    },
-    {
-      "id": "gh_253602846",
-      "name": "Grocy Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/2_en-US.jpg"
-    },
-    {
-      "id": "gh_253602846",
-      "name": "Grocy Android",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/2_en-US.png"
-    },
-    {
-      "id": "gh_785416690",
-      "name": "Chocola",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.sosauce.cutemusic/en-US/icon_ZQAWoX_Qglc6u8fQXCAunEe8oOqKY8QTQPbXl_vw96U=.png"
-    },
-    {
-      "id": "gh_642901352",
-      "name": "Plant It",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/icon_TyC71K75WyX05eCW8V4_VrlFWlSpM8NHK-s2ybd20Ns=.png"
-    },
-    {
-      "id": "gh_334583299",
-      "name": "Avnc",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.gaurav.avnc/en-US/phoneScreenshots/4.jpg"
-    },
-    {
-      "id": "gh_861783902",
-      "name": "Kreate",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_861783902",
-      "name": "Kreate",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_861783902",
-      "name": "Kreate",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_861783902",
-      "name": "Kreate",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_861783902",
-      "name": "Kreate",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_785416690",
-      "name": "Chocola",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.sosauce.cutemusic/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_785416690",
-      "name": "Chocola",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.sosauce.cutemusic/en-US/phoneScreenshots/2.png"
-    },
-    {
-      "id": "gh_785416690",
-      "name": "Chocola",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.sosauce.cutemusic/en-US/phoneScreenshots/3.png"
-    },
-    {
-      "id": "gh_785416690",
-      "name": "Chocola",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.sosauce.cutemusic/en-US/phoneScreenshots/4.png"
-    },
-    {
-      "id": "gh_785416690",
-      "name": "Chocola",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.sosauce.cutemusic/en-US/phoneScreenshots/5.png"
-    },
-    {
-      "id": "gh_642901352",
-      "name": "Plant It",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/10_en-US.png"
-    },
-    {
-      "id": "gh_642901352",
-      "name": "Plant It",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/1_en-US.png"
-    },
-    {
-      "id": "gh_642901352",
-      "name": "Plant It",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/2_en-US.png"
-    },
-    {
-      "id": "gh_642901352",
-      "name": "Plant It",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/3_en-US.png"
-    },
-    {
-      "id": "gh_642901352",
-      "name": "Plant It",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/4_en-US.png"
-    },
-    {
-      "id": "gh_604045886",
-      "name": "IdeaMemo",
-      "field": "screenshot",
-      "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/home.png"
-    },
-    {
-      "id": "gh_604045886",
-      "name": "IdeaMemo",
-      "field": "screenshot",
-      "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/gallery.png"
-    },
-    {
-      "id": "gh_604045886",
-      "name": "IdeaMemo",
-      "field": "screenshot",
-      "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/detail.png"
-    },
-    {
-      "id": "gh_957470692",
-      "name": "FairScan",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.fairscan.app/en-US/phoneScreenshots/2.jpg"
-    },
-    {
-      "id": "gh_957470692",
-      "name": "FairScan",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.fairscan.app/en-US/phoneScreenshots/3.jpg"
-    },
-    {
-      "id": "gh_957470692",
-      "name": "FairScan",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/org.fairscan.app/en-US/phoneScreenshots/4.jpg"
-    },
-    {
-      "id": "gh_1329789617",
-      "name": "Wmkeyboard",
-      "field": "icon",
-      "url": "https://f-droid.org/repo/com.wasimaster.wmkeyboard/en-US/icon_cJ2X_VyhTia9OidsZwowEXQxdvziL36yea8412S-TAc=.png"
-    },
-    {
-      "id": "gh_523795182",
-      "name": "Ffshare",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_523795182",
-      "name": "Ffshare",
+      "id": "gh_535721285",
+      "name": "TranslateYou",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/2.png"
+      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/4-settings.png"
     },
     {
-      "id": "gh_523795182",
-      "name": "Ffshare",
+      "id": "gh_535721285",
+      "name": "TranslateYou",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/3.png"
+      "url": "https://f-droid.org/repo/com.bnyro.translate/en-US/phoneScreenshots/5-history.png"
     },
     {
       "id": "gh_306645388",
@@ -4737,10 +2918,370 @@
       "url": "https://f-droid.org/repo/com.dede.android_eggs/en-US/phoneScreenshots/5.png"
     },
     {
-      "id": "gh_1427489759",
-      "name": "Torrentplayer",
+      "id": "gh_1329789617",
+      "name": "Wmkeyboard",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/webtor.app/en-US/phoneScreenshots/4.png"
+      "url": "https://f-droid.org/repo/com.wasimaster.wmkeyboard/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_317484009",
+      "name": "RSSAid",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/icon_YylCh1Iawa9uO5Zu3xbMmAPFkZqcqAAFkHSqMydH8A4=.png"
+    },
+    {
+      "id": "gh_555295333",
+      "name": "Flashdim",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_555295333",
+      "name": "Flashdim",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_555295333",
+      "name": "Flashdim",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_555295333",
+      "name": "Flashdim",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_555295333",
+      "name": "Flashdim",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.cyb3rko.flashdim/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_317484009",
+      "name": "RSSAid",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/phoneScreenshots/1_en_US.png"
+    },
+    {
+      "id": "gh_317484009",
+      "name": "RSSAid",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/phoneScreenshots/2_en_US.png"
+    },
+    {
+      "id": "gh_317484009",
+      "name": "RSSAid",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.gmail.cn.leetao94.rssaid/en-US/phoneScreenshots/3_en_US.png"
+    },
+    {
+      "id": "gh_596072364",
+      "name": "Audile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/phoneScreenshots/01.png"
+    },
+    {
+      "id": "gh_596072364",
+      "name": "Audile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.mrsep.musicrecognizer/en-US/phoneScreenshots/04.png"
+    },
+    {
+      "id": "gh_258191576",
+      "name": "Smooth App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_258191576",
+      "name": "Smooth App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_258191576",
+      "name": "Smooth App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_258191576",
+      "name": "Smooth App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_258191576",
+      "name": "Smooth App",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_443636619",
+      "name": "Jerboa",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.jerboa/en-US/icon_Vluy54tdCZu3zaVXlM9pL-v82PCu8PGzQM3Na3okZMA=.png"
+    },
+    {
+      "id": "gh_278636044",
+      "name": "ActivityManager",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/icon_L4mZGIs6T8XSw_YBg-yj9F8GCtPT-EPg72RWrKGJESs=.png"
+    },
+    {
+      "id": "gh_646227237",
+      "name": "Paperize",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.anthonyla.paperize/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_646227237",
+      "name": "Paperize",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.anthonyla.paperize/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_646227237",
+      "name": "Paperize",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.anthonyla.paperize/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_1133357548",
+      "name": "RepoStore",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.samyak.repostore/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_1133357548",
+      "name": "RepoStore",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.samyak.repostore/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_1133357548",
+      "name": "RepoStore",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.samyak.repostore/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_278636044",
+      "name": "ActivityManager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/1_apps_list.png"
+    },
+    {
+      "id": "gh_278636044",
+      "name": "ActivityManager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/2_activities_list.png"
+    },
+    {
+      "id": "gh_278636044",
+      "name": "ActivityManager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/3_create_shortcut.png"
+    },
+    {
+      "id": "gh_278636044",
+      "name": "ActivityManager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/4_pick_shortcut_icon.png"
+    },
+    {
+      "id": "gh_278636044",
+      "name": "ActivityManager",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.activitymanager/en-US/phoneScreenshots/5_intent_builder.png"
+    },
+    {
+      "id": "gh_610300171",
+      "name": "Gpt Mobile",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/dev.chungjungsoo.gptmobile/en-US/icon_xC52Uy3HV9fWm-FjuFMNMpF4B6LlcSTPbWSZJDZxeoU=.png"
+    },
+    {
+      "id": "gh_1327506365",
+      "name": "OneBox",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/01.jpg"
+    },
+    {
+      "id": "gh_1327506365",
+      "name": "OneBox",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/02.jpg"
+    },
+    {
+      "id": "gh_1327506365",
+      "name": "OneBox",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/03.jpg"
+    },
+    {
+      "id": "gh_1327506365",
+      "name": "OneBox",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/04.jpg"
+    },
+    {
+      "id": "gh_1327506365",
+      "name": "OneBox",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifenmiao.app/pt-BR/phoneScreenshots/05.jpg"
+    },
+    {
+      "id": "gh_1262952417",
+      "name": "Streak",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_1262952417",
+      "name": "Streak",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_1262952417",
+      "name": "Streak",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.streak.app/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_241443229",
+      "name": "Sharik",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/dev.marchello.sharik/en-US/icon_-fyeSikrlauwCMa58EZOdePOzd66LhwMc9pOj0Qu-Js=.png"
+    },
+    {
+      "id": "gh_260652021",
+      "name": "Android SimpleTimeTracker",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_260652021",
+      "name": "Android SimpleTimeTracker",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_260652021",
+      "name": "Android SimpleTimeTracker",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_260652021",
+      "name": "Android SimpleTimeTracker",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_260652021",
+      "name": "Android SimpleTimeTracker",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.razeeman.util.simpletimetracker/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_768431601",
+      "name": "Materialious",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/us.materialio.app/en-US/icon_quZ7RZQvMLI9N63aMc-9T-o7xp0QTQUUw8mYE21KXe4=.png"
+    },
+    {
+      "id": "gh_909717778",
+      "name": "Kai",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/01.png"
+    },
+    {
+      "id": "gh_909717778",
+      "name": "Kai",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_909717778",
+      "name": "Kai",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/03.png"
+    },
+    {
+      "id": "gh_909717778",
+      "name": "Kai",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/04.png"
+    },
+    {
+      "id": "gh_909717778",
+      "name": "Kai",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.inspiredandroid.kai/pt-BR/phoneScreenshots/05.png"
+    },
+    {
+      "id": "gh_811353065",
+      "name": "Grit",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_811353065",
+      "name": "Grit",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/11.png"
+    },
+    {
+      "id": "gh_811353065",
+      "name": "Grit",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_811353065",
+      "name": "Grit",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shub39.grit/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_642901352",
+      "name": "Plant It",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/1_en-US.png"
+    },
+    {
+      "id": "gh_642901352",
+      "name": "Plant It",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/2_en-US.png"
+    },
+    {
+      "id": "gh_642901352",
+      "name": "Plant It",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/3_en-US.png"
+    },
+    {
+      "id": "gh_642901352",
+      "name": "Plant It",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.mdeluise.plantit/en-US/phoneScreenshots/4_en-US.png"
+    },
+    {
+      "id": "gh_450825576",
+      "name": "Clock",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.best.deskclock/en-US/phoneScreenshots/01.jpg"
+    },
+    {
+      "id": "gh_450825576",
+      "name": "Clock",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.best.deskclock/en-US/phoneScreenshots/02.jpg"
     },
     {
       "id": "gh_182194761",
@@ -4764,7 +3305,163 @@
       "id": "gh_182194761",
       "name": "UpgradeAll",
       "field": "screenshot",
+      "url": "https://f-droid.org/repo/net.xzos.upgradeall/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_182194761",
+      "name": "UpgradeAll",
+      "field": "screenshot",
       "url": "https://f-droid.org/repo/net.xzos.upgradeall/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_253206895",
+      "name": "Birday",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.minar.birday/en-US/icon_FoghVVSSOC5spNtuzrOMCA7RvoljGFo9SCR7UfwxWYI=.png"
+    },
+    {
+      "id": "gh_609573797",
+      "name": "SDAI KMP",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_609573797",
+      "name": "SDAI KMP",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_609573797",
+      "name": "SDAI KMP",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_443636619",
+      "name": "Jerboa",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/01.jpg"
+    },
+    {
+      "id": "gh_443636619",
+      "name": "Jerboa",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/01.png"
+    },
+    {
+      "id": "gh_443636619",
+      "name": "Jerboa",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/02.jpg"
+    },
+    {
+      "id": "gh_443636619",
+      "name": "Jerboa",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.jerboa/en-US/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_1022457744",
+      "name": "Nora",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/jp.nonbili.nora/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_1022457744",
+      "name": "Nora",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/jp.nonbili.nora/en-US/phoneScreenshots/2.jpg"
+    },
+    {
+      "id": "gh_1022457744",
+      "name": "Nora",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/jp.nonbili.nora/en-US/phoneScreenshots/3.jpg"
+    },
+    {
+      "id": "gh_768431601",
+      "name": "Materialious",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/feed-preview.png"
+    },
+    {
+      "id": "gh_768431601",
+      "name": "Materialious",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/mobile-preview.png"
+    },
+    {
+      "id": "gh_768431601",
+      "name": "Materialious",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/search-preview.png"
+    },
+    {
+      "id": "gh_768431601",
+      "name": "Materialious",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/us.materialio.app/en-US/phoneScreenshots/watch-preview.png"
+    },
+    {
+      "id": "gh_241443229",
+      "name": "Sharik",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/dev.marchello.sharik/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_241443229",
+      "name": "Sharik",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/dev.marchello.sharik/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_610300171",
+      "name": "Gpt Mobile",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/dev.chungjungsoo.gptmobile/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_754217830",
+      "name": "PodAura",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/10.jpg"
+    },
+    {
+      "id": "gh_754217830",
+      "name": "PodAura",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/11.jpg"
+    },
+    {
+      "id": "gh_754217830",
+      "name": "PodAura",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/2.jpg"
+    },
+    {
+      "id": "gh_754217830",
+      "name": "PodAura",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.skyd.anivu/en-US/phoneScreenshots/3.jpg"
+    },
+    {
+      "id": "gh_604045886",
+      "name": "IdeaMemo",
+      "field": "screenshot",
+      "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/home.png"
+    },
+    {
+      "id": "gh_604045886",
+      "name": "IdeaMemo",
+      "field": "screenshot",
+      "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/gallery.png"
+    },
+    {
+      "id": "gh_604045886",
+      "name": "IdeaMemo",
+      "field": "screenshot",
+      "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/detail.png"
     },
     {
       "id": "gh_3669866",
@@ -4773,22 +3470,166 @@
       "url": "https://f-droid.org/repo/com.byagowi.persiancalendar/en-US/icon_bGKS6n2hgnUpePqVHSD2QSmZsfIrPcdlVETgM4U8fgA=.png"
     },
     {
-      "id": "gh_287088448",
-      "name": "Photok",
+      "id": "gh_253602846",
+      "name": "Grocy Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.leonlatsch.photok/en-US/phoneScreenshots/1.jpg"
+      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/1_en-US.jpg"
     },
     {
-      "id": "gh_287088448",
-      "name": "Photok",
+      "id": "gh_253602846",
+      "name": "Grocy Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.leonlatsch.photok/en-US/phoneScreenshots/2.jpg"
+      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/1_en-US.png"
     },
     {
-      "id": "gh_287088448",
-      "name": "Photok",
+      "id": "gh_253602846",
+      "name": "Grocy Android",
       "field": "screenshot",
-      "url": "https://f-droid.org/repo/dev.leonlatsch.photok/en-US/phoneScreenshots/5.jpg"
+      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/2_en-US.jpg"
+    },
+    {
+      "id": "gh_253602846",
+      "name": "Grocy Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/2_en-US.png"
+    },
+    {
+      "id": "gh_253602846",
+      "name": "Grocy Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/xyz.zedler.patrick.grocy/en-US/phoneScreenshots/3_en-US.jpg"
+    },
+    {
+      "id": "gh_861783902",
+      "name": "Kreate",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_861783902",
+      "name": "Kreate",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_861783902",
+      "name": "Kreate",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_861783902",
+      "name": "Kreate",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_861783902",
+      "name": "Kreate",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/me.knighthat.kreate/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_523795182",
+      "name": "Ffshare",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_523795182",
+      "name": "Ffshare",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_523795182",
+      "name": "Ffshare",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_523795182",
+      "name": "Ffshare",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.caydey.ffshare/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_1085229493",
+      "name": "Traffic Light",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.leekleak.trafficlight/en-US/phoneScreenshots/screenshot01.png"
+    },
+    {
+      "id": "gh_1085229493",
+      "name": "Traffic Light",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.leekleak.trafficlight/en-US/phoneScreenshots/screenshot02.png"
+    },
+    {
+      "id": "gh_1085229493",
+      "name": "Traffic Light",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.leekleak.trafficlight/en-US/phoneScreenshots/screenshot03.png"
+    },
+    {
+      "id": "gh_1085229493",
+      "name": "Traffic Light",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.leekleak.trafficlight/en-US/phoneScreenshots/screenshot04.png"
+    },
+    {
+      "id": "gh_648784316",
+      "name": "Linkora",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.sakethh.linkora/en-US/icon_OSuFIQpltdjDLo803DuSEeM7-snUxkTpZFSHwi042i0=.png"
+    },
+    {
+      "id": "gh_692981831",
+      "name": "Otphelper",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.github.jd1378.otphelper/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_692981831",
+      "name": "Otphelper",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.github.jd1378.otphelper/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_692981831",
+      "name": "Otphelper",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/io.github.jd1378.otphelper/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_1427489759",
+      "name": "Torrentplayer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/webtor.app/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_1427489759",
+      "name": "Torrentplayer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/webtor.app/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_1427489759",
+      "name": "Torrentplayer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/webtor.app/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_843422414",
+      "name": "Super Video Downloader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.myAllVideoBrowser/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_843422414",
+      "name": "Super Video Downloader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.myAllVideoBrowser/en-US/phoneScreenshots/2.png"
     },
     {
       "id": "gh_3669866",
@@ -4821,16 +3662,34 @@
       "url": "https://f-droid.org/repo/com.byagowi.persiancalendar/en-US/phoneScreenshots/05 Widgets.png"
     },
     {
-      "id": "gh_1085229493",
-      "name": "Traffic Light",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/com.leekleak.trafficlight/en-US/phoneScreenshots/screenshot03.png"
+      "id": "gh_271136908",
+      "name": "QrAndBarcodeScanner",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.example.barcodescanner/en-US/icon_gbgkQIJl8HO1zAqDFiUxTHRnzIJbzYBAYFsmrtwC0Us=.png"
     },
     {
-      "id": "gh_692981831",
-      "name": "Otphelper",
-      "field": "screenshot",
-      "url": "https://f-droid.org/repo/io.github.jd1378.otphelper/en-US/phoneScreenshots/1.png"
+      "id": "gh_511295751",
+      "name": "Buckwheat",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.danilkinkin.buckwheat/en-US/icon_u6dctGK8oc8lOsNhj5xLeiIXBaUl7W3PZICfLspb__E=.png"
+    },
+    {
+      "id": "gh_135081469",
+      "name": "ChangeDetection",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/icons/com.bernaferrari.changedetection.48.png"
+    },
+    {
+      "id": "gh_865195414",
+      "name": "WikiReader",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/org.nsh07.wikireader/en-US/icon_28emT186AiYV5Cq4wVi_WbY1OBj8zwdvne4jcSUbiHQ=.png"
+    },
+    {
+      "id": "gh_1418828130",
+      "name": "Supernova",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.supernova.launcher/en-US/icon_SJ1fCXBtv6RQcRyUm7kCSxW0mGdJk8MdXOvbJT8kTYE=.png"
     },
     {
       "id": "gh_648784316",
@@ -4849,6 +3708,570 @@
       "name": "Linkora",
       "field": "screenshot",
       "url": "https://f-droid.org/repo/com.sakethh.linkora/en-US/phoneScreenshots/10.png"
+    },
+    {
+      "id": "gh_648784316",
+      "name": "Linkora",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.sakethh.linkora/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_506658223",
+      "name": "Tarnhelm",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/cn.ac.lz233.tarnhelm/en-US/icon_dEuuwnUWhHGf_5It--IV0cotycwOzfUvhSVGi9FQAdw=.png"
+    },
+    {
+      "id": "gh_500278038",
+      "name": "GreenStash",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.starry.greenstash/en-US/icon_H96n0hoCvG_GiV8wpjIZ_0s1ZBF5pgNvf-L6rFoiNcY=.png"
+    },
+    {
+      "id": "gh_334702754",
+      "name": "KeyPass",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.yogeshpaliyal.keypass/en-US/icon_8fkMVfXDvZO5nJYBk_ZnNVD1488EoE-1pJ6Kuj4TMgQ=.png"
+    },
+    {
+      "id": "gh_423857149",
+      "name": "DataMonitor",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.drnoob.datamonitor/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_423857149",
+      "name": "DataMonitor",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.drnoob.datamonitor/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_423857149",
+      "name": "DataMonitor",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.drnoob.datamonitor/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_423857149",
+      "name": "DataMonitor",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.drnoob.datamonitor/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_423857149",
+      "name": "DataMonitor",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.drnoob.datamonitor/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_271136908",
+      "name": "QrAndBarcodeScanner",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.example.barcodescanner/en-US/phoneScreenshots/1_scan.png"
+    },
+    {
+      "id": "gh_271136908",
+      "name": "QrAndBarcodeScanner",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.example.barcodescanner/en-US/phoneScreenshots/2_scan_from_file.png"
+    },
+    {
+      "id": "gh_271136908",
+      "name": "QrAndBarcodeScanner",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.example.barcodescanner/en-US/phoneScreenshots/4_result_dark_theme.png"
+    },
+    {
+      "id": "gh_271136908",
+      "name": "QrAndBarcodeScanner",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.example.barcodescanner/en-US/phoneScreenshots/5_create.png"
+    },
+    {
+      "id": "gh_511295751",
+      "name": "Buckwheat",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.danilkinkin.buckwheat/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_511295751",
+      "name": "Buckwheat",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.danilkinkin.buckwheat/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_511295751",
+      "name": "Buckwheat",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.danilkinkin.buckwheat/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_511295751",
+      "name": "Buckwheat",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.danilkinkin.buckwheat/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_511295751",
+      "name": "Buckwheat",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.danilkinkin.buckwheat/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_439552706",
+      "name": "Cosmic IDE",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.cosmicide/en-US/phoneScreenshots/10.png"
+    },
+    {
+      "id": "gh_439552706",
+      "name": "Cosmic IDE",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.cosmicide/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_439552706",
+      "name": "Cosmic IDE",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.cosmicide/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_439552706",
+      "name": "Cosmic IDE",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.cosmicide/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_865195414",
+      "name": "WikiReader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.nsh07.wikireader/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_865195414",
+      "name": "WikiReader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.nsh07.wikireader/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_865195414",
+      "name": "WikiReader",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.nsh07.wikireader/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_1418828130",
+      "name": "Supernova",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.supernova.launcher/en-US/phoneScreenshots/1.jpg"
+    },
+    {
+      "id": "gh_948390891",
+      "name": "Athena",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.kin.athena/en-US/icon_wwkFMd7TrtQ-iV2dT8C0CA0MvXDWaLuMCIPVBAjzguM=.png"
+    },
+    {
+      "id": "gh_506658223",
+      "name": "Tarnhelm",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/cn.ac.lz233.tarnhelm/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_506658223",
+      "name": "Tarnhelm",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/cn.ac.lz233.tarnhelm/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_500278038",
+      "name": "GreenStash",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.starry.greenstash/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_334702754",
+      "name": "KeyPass",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.yogeshpaliyal.keypass/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_334702754",
+      "name": "KeyPass",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.yogeshpaliyal.keypass/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_334702754",
+      "name": "KeyPass",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.yogeshpaliyal.keypass/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_334702754",
+      "name": "KeyPass",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.yogeshpaliyal.keypass/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_334702754",
+      "name": "KeyPass",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.yogeshpaliyal.keypass/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_192032349",
+      "name": "Flutter Movie",
+      "field": "screenshot",
+      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios1.jpeg"
+    },
+    {
+      "id": "gh_192032349",
+      "name": "Flutter Movie",
+      "field": "screenshot",
+      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios2.jpeg"
+    },
+    {
+      "id": "gh_192032349",
+      "name": "Flutter Movie",
+      "field": "screenshot",
+      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios3.jpeg"
+    },
+    {
+      "id": "gh_192032349",
+      "name": "Flutter Movie",
+      "field": "screenshot",
+      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios4.jpeg"
+    },
+    {
+      "id": "gh_206478384",
+      "name": "WanAndroid",
+      "field": "screenshot",
+      "url": "https://upload-images.jianshu.io/upload_images/9305757-a915f9e674931aa7.png?imageMogr2/auto-orient/strip|imageView2/2/w/500/format/webp"
+    },
+    {
+      "id": "gh_206478384",
+      "name": "WanAndroid",
+      "field": "screenshot",
+      "url": "https://upload-images.jianshu.io/upload_images/9305757-cfe71359e8b28283.png?imageMogr2/auto-orient/strip|imageView2/2/w/986/format/webp"
+    },
+    {
+      "id": "gh_206478384",
+      "name": "WanAndroid",
+      "field": "screenshot",
+      "url": "https://upload-images.jianshu.io/upload_images/9305757-1e7f1d3b963681ce.png?imageMogr2/auto-orient/strip|imageView2/2/w/987/format/webp"
+    },
+    {
+      "id": "gh_206478384",
+      "name": "WanAndroid",
+      "field": "screenshot",
+      "url": "https://upload-images.jianshu.io/upload_images/9305757-29f7facf2c51304f.png?imageMogr2/auto-orient/strip|imageView2/2/w/980/format/webp"
+    },
+    {
+      "id": "gh_1122601977",
+      "name": "Pdf Tools",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.yourname.pdftoolkit/en-US/icon_QI4Z7FM8IEyNUkuH-h6RQ5cb87PYc-mH-bmbJpKzhZg=.png"
+    },
+    {
+      "id": "gh_1122601977",
+      "name": "Pdf Tools",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.yourname.pdftoolkit/en-US/phoneScreenshots/pdf-toolkit-playstore-mobile-05.png"
+    },
+    {
+      "id": "gh_667998169",
+      "name": "Peristyle",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.simple.peri/en-US/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_667998169",
+      "name": "Peristyle",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.simple.peri/en-US/phoneScreenshots/04.png"
+    },
+    {
+      "id": "gh_667998169",
+      "name": "Peristyle",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/app.simple.peri/en-US/phoneScreenshots/05.png"
+    },
+    {
+      "id": "gh_642519377",
+      "name": "Launcher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.fossify.home/en-US/phoneScreenshots/2_en-US.png"
+    },
+    {
+      "id": "gh_642519377",
+      "name": "Launcher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.fossify.home/en-US/phoneScreenshots/3_en-US.png"
+    },
+    {
+      "id": "gh_568360961",
+      "name": "LibreSudoku",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/1.jpg"
+    },
+    {
+      "id": "gh_568360961",
+      "name": "LibreSudoku",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/2.jpg"
+    },
+    {
+      "id": "gh_568360961",
+      "name": "LibreSudoku",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/4.jpg"
+    },
+    {
+      "id": "gh_408710882",
+      "name": "Phonograph Plus",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/player.phonograph.plus/en-US/phoneScreenshots/About.jpg"
+    },
+    {
+      "id": "gh_408710882",
+      "name": "Phonograph Plus",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/player.phonograph.plus/en-US/phoneScreenshots/AlbumsPage.jpg"
+    },
+    {
+      "id": "gh_408710882",
+      "name": "Phonograph Plus",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/player.phonograph.plus/en-US/phoneScreenshots/ArtistPage.jpg"
+    },
+    {
+      "id": "gh_609907466",
+      "name": "Waterfly Iii",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.dreautall.waterflyiii/en-US/phoneScreenshots/10.png"
+    },
+    {
+      "id": "gh_609907466",
+      "name": "Waterfly Iii",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.dreautall.waterflyiii/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_609907466",
+      "name": "Waterfly Iii",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.dreautall.waterflyiii/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_609907466",
+      "name": "Waterfly Iii",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.dreautall.waterflyiii/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_592809996",
+      "name": "ConnectYou",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.bnyro.contacts/en-US/phoneScreenshots/1-overview.png"
+    },
+    {
+      "id": "gh_592809996",
+      "name": "ConnectYou",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.bnyro.contacts/en-US/phoneScreenshots/4-editor.png"
+    },
+    {
+      "id": "gh_925948469",
+      "name": "YagniLauncher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.eblan.launcher/en-US/phoneScreenshots/2.jpg"
+    },
+    {
+      "id": "gh_925948469",
+      "name": "YagniLauncher",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.eblan.launcher/en-US/phoneScreenshots/5.jpg"
+    },
+    {
+      "id": "gh_889523395",
+      "name": "Lotus",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.dn0ne.lotus/en-US/icon_vZVDblir3-YHdrSREVJnGvhdz6RfijaguZPKnsc7flg=.png"
+    },
+    {
+      "id": "gh_573334504",
+      "name": "JtxBoard",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/at.techbee.jtx/en-US/icon_O3B-XzqG71sdu4LUGVtD1NnAzieniztN1IFlZU1y3uY=.png"
+    },
+    {
+      "id": "gh_1169297054",
+      "name": "SwiftSlate",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.musheer360.swiftslate/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_638022252",
+      "name": "TimePlanner",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/ru.aleshin.timeplanner/en-US/phoneScreenshots/5.png"
+    },
+    {
+      "id": "gh_590465866",
+      "name": "Wireless Adb Switch",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.smoothie.wirelessDebuggingSwitch/en-US/icon_7lL0FcbvqwAiYS2W1F3Vhyq717zp2rmGHDXPdEw-N0U=.png"
+    },
+    {
+      "id": "gh_745594494",
+      "name": "MedTimer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.futsch1.medtimer/pt-BR/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_745594494",
+      "name": "MedTimer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.futsch1.medtimer/pt-BR/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_842757506",
+      "name": "Ciyue",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.eu.mumulhl.ciyue/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_842757506",
+      "name": "Ciyue",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.eu.mumulhl.ciyue/en-US/phoneScreenshots/4.png"
+    },
+    {
+      "id": "gh_930170342",
+      "name": "Litube",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.hhst.litube/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_930170342",
+      "name": "Litube",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.hhst.litube/en-US/phoneScreenshots/3.jpg"
+    },
+    {
+      "id": "gh_945760388",
+      "name": "Android Ir Blaster",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.nslabs.ir_blaster/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_945760388",
+      "name": "Android Ir Blaster",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.nslabs.ir_blaster/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_889523395",
+      "name": "Lotus",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.dn0ne.lotus/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_967726102",
+      "name": "BoomingMusic",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.mardous.booming/en-US/phoneScreenshots/12.jpg"
+    },
+    {
+      "id": "gh_967726102",
+      "name": "BoomingMusic",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.mardous.booming/en-US/phoneScreenshots/2.jpg"
+    },
+    {
+      "id": "gh_573334504",
+      "name": "JtxBoard",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/at.techbee.jtx/en-US/phoneScreenshots/play_screen_3.jpg"
+    },
+    {
+      "id": "gh_276842917",
+      "name": "Unchained Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.livingwithhippos.unchained/en-US/phoneScreenshots/1.png"
+    },
+    {
+      "id": "gh_276842917",
+      "name": "Unchained Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.livingwithhippos.unchained/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_276842917",
+      "name": "Unchained Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.github.livingwithhippos.unchained/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_590465866",
+      "name": "Wireless Adb Switch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.smoothie.wirelessDebuggingSwitch/pt-BR/phoneScreenshots/02.png"
+    },
+    {
+      "id": "gh_590465866",
+      "name": "Wireless Adb Switch",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.smoothie.wirelessDebuggingSwitch/pt-BR/phoneScreenshots/05.png"
+    },
+    {
+      "id": "gh_18703240",
+      "name": "Openhab Android",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/org.openhab.habdroid/en-US/phoneScreenshots/3.png"
+    },
+    {
+      "id": "gh_639411770",
+      "name": "AniHyou Android",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/com.axiel7.anihyou/en-US/icon_6GZJ21qQfat7t4NRo5CLeZotLvnaCPsyrwiM6Qt_9Ts=.png"
+    },
+    {
+      "id": "gh_569896590",
+      "name": "Little File Explorer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.martinmimigames.simplefileexplorer/en-US/phoneScreenshots/1.jpg"
+    },
+    {
+      "id": "gh_569896590",
+      "name": "Little File Explorer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.martinmimigames.simplefileexplorer/en-US/phoneScreenshots/2.png"
+    },
+    {
+      "id": "gh_569896590",
+      "name": "Little File Explorer",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.martinmimigames.simplefileexplorer/en-US/phoneScreenshots/3.jpg"
+    },
+    {
+      "id": "gh_268309074",
+      "name": "ConverterNOW",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.ferrarid.converterpro/en-US/phoneScreenshots/1.jpeg"
+    },
+    {
+      "id": "gh_268309074",
+      "name": "ConverterNOW",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/com.ferrarid.converterpro/en-US/phoneScreenshots/2.jpg"
+    },
+    {
+      "id": "gh_725184343",
+      "name": "Nym Vpn Client",
+      "field": "screenshot",
+      "url": "https://f-droid.org/repo/net.nymtech.nymvpn/pt-BR/phoneScreenshots/1.png"
     }
   ]
 }
