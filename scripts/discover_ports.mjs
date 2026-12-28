@@ -44,9 +44,8 @@ function androidAsset(assets) {
 function pcAsset(assets) {
   const candidates = (assets || []).filter(a => {
     const name = a.name || '';
-    if (BAD_ASSET.test(name)) return false;
+    if (!/\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(name)) return false;
     if (!/\.(exe|msi|dmg|appimage|deb|rpm|zip|tar\.gz)$/i.test(name)) return false;
-        return true;
   });
   return candidates.find(a => /\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(a.name || '')) || candidates[0] || null;
 }
