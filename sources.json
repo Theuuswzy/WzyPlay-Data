@@ -494,7 +494,7 @@
     "category": "Apps modificados",
     "platform": "Android",
     "featured": true,
-    "description": "Gerenciador oficial para aplicar patches em aplicativos Android a partir de arquivos de origem do próprio usuário."
+    "description": "Gerenciador oficial ReVanced para aplicar patches em aplicativos compatíveis usando os arquivos de instalação do próprio usuário."
   },
   {
     "id": "revanced-gmscore",
@@ -504,7 +504,7 @@
     "category": "Apps modificados",
     "platform": "Android",
     "featured": true,
-    "description": "Camada de compatibilidade usada por aplicativos ReVanced que precisam de serviços Google alternativos."
+    "description": "Implementação alternativa de serviços Google usada por algumas compilações ReVanced. Disponível em variantes publicadas pelo projeto oficial."
   },
   {
     "id": "morphe-manager",
@@ -514,7 +514,7 @@
     "category": "Apps modificados",
     "platform": "Android",
     "featured": true,
-    "description": "Gerenciador open-source para aplicar patches em aplicativos compatíveis, com suporte a fontes, assinaturas e instaladores."
+    "description": "Gerenciador oficial Morphe para aplicar patches em aplicativos compatíveis, com releases APK publicados pelo projeto."
   },
   {
     "id": "slimsocial-facebook",
@@ -545,5 +545,15 @@
     "platform": "Android",
     "featured": false,
     "description": "Emulador de Nintendo 64 para Android com perfis gráficos, controles e suporte a bibliotecas de jogos."
+  },
+  {
+    "id": "morphe-microg",
+    "name": "Morphe MicroG",
+    "githubRepo": "MorpheApp/morphe-microg",
+    "packageName": "app.morphe.microg",
+    "category": "Apps modificados",
+    "platform": "Android",
+    "featured": true,
+    "description": "Serviços de compatibilidade do ecossistema Morphe, com APKs oficiais em variantes ARM64, ARMv7 e universal."
   }
 ]
