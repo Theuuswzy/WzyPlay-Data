@@ -11,8 +11,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: wzyplay-catalog-sync
-  cancel-in-progress: false
+  group: wzyplay-catalog-sync-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   sync:
