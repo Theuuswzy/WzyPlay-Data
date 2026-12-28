@@ -44,10 +44,10 @@ function androidAsset(assets) {
 function pcAsset(assets) {
   const candidates = (assets || []).filter(a => {
     const name = a.name || '';
-    if (!/\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(name)) return false;
-    if (!/\.(exe|msi|dmg|appimage|deb|rpm|zip|tar\.gz)$/i.test(name)) return false;
+    if (BAD_ASSET.test(name)) return false;
+    return /\\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(name);
   });
-  return candidates.find(a => /\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(a.name || '')) || candidates[0] || null;
+  return candidates[0] || null;
 }
 function looksLikePort(repo, readme, release) {
   const hay = [repo.name, repo.description, ...(repo.topics || []), readme.slice(0, 90000), release.body]
