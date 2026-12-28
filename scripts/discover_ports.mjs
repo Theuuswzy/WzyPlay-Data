@@ -11,7 +11,7 @@ const UA = {
   'User-Agent': 'WzyPlay-Port-Curator/1.0',
   Accept: 'application/vnd.github+json',
 };
-const EXTERNAL_DATA = /\bobb\b|obb file|data files|game data|original (?:game )?(?:files|assets)|copy (?:the )?(?:game )?(?:assets|data|files)|requires? (?:the )?(?:original )?(?:game )?(?:data|assets|files)|proprietary assets|commercial game data|legally obtained (?:copy|files)/i;
+const EXTERNAL_DATA = /\\bobb\\b|obb[-_ ]?file|data[-_ ]files|game[-_ ]data|original[-_ ](?:game[-_ ])?(?:files|assets)|copy[-_ ](?:the[-_ ])?(?:game[-_ ])?(?:assets|data|files)|requires?[-_ ](?:the[-_ ])?(?:original[-_ ](?:game[-_ ])?)?(?:data|assets|files)|proprietary[-_ ]assets|commercial[-_ ]game[-_ ]data|legally[-_ ]obtained[-_ ](?:copy|files)/i;
 const EMULATOR = /\bemulator\b|emulador|ppsspp|duckstation|dolphin(?: emulator)?|melon.?ds|lemuroid|retroarch|mupen|pcsx|vita3k|citra|lime3ds|yuzu|gamecube|playstation 1|nintendo ds/i;
 const PORT = /\bport(?:ed|ing)?\b|source port|game engine port|reimplementation|game port/i;
 const BAD_ASSET = /source|symbols?|debug|mapping|checksum|sha\d*|\.asc$|\.sig$|\.idsig$/i;
