@@ -304,20 +304,15 @@ async function main() {
   apps = apps.filter(a => !/orion|rookieenough/i.test(`${a.name} ${a.repoUrl} ${a.author} ${a.id}`));
   const seenIds = new Set();
   const seenPackages = new Set();
-  const seenReposFinal = new Set();
   apps = apps.filter(app => {
     const id = String(app.id || '').trim().toLowerCase();
     const platform = String(app.platform || 'Android').toLowerCase();
     const pkg = String(app.packageName || '').trim().toLowerCase();
     const packagePlatform = pkg ? `${pkg}::${platform}` : '';
-    const repo = normRepo(app.repoUrl);
-    const repoPlatform = repo ? `${repo}::${platform}` : '';
     if (id && seenIds.has(id)) return false;
     if (packagePlatform && seenPackages.has(packagePlatform)) return false;
-    if (repoPlatform && seenReposFinal.has(repoPlatform)) return false;
     if (id) seenIds.add(id);
     if (packagePlatform) seenPackages.add(packagePlatform);
-    if (repoPlatform) seenReposFinal.add(repoPlatform);
     return true;
   });
 
