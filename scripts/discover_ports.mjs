@@ -125,7 +125,7 @@ async function discoverPorts(existing) {
   }
 
   const found = [];
-  const known = new Set(existing.map(app => (app.githubRepo || '').toLowerCase()).filter(Boolean));
+  const known = new Set(existing.filter(app => ['Ports Android', 'Ports PC'].includes(app.category)).map(app => (app.githubRepo || '').toLowerCase()).filter(Boolean));
   await mapLimit([...candidates.values()].slice(0, 100), 8, async ({ repo, platform }) => {
     const slug = repo.full_name.toLowerCase();
     if (known.has(slug)) return;
@@ -182,7 +182,13 @@ async function main() {
   const original = JSON.parse(fs.readFileSync(CATALOG_PATHS[0], 'utf8'));
   const apps = normalizeLegacy(Array.isArray(original) ? original : original.apps || []);
   const ports = await discoverPorts(apps);
-  const merged = [...apps, ...ports];
+  const portsByRepo = new Map(ports.map(port => [String(port.githubRepo || '').toLowerCase(), port]));
+  const existingRepos = new Set(apps.map(app => String(app.githubRepo || '').toLowerCase()).filter(Boolean));
+  const merged = apps.map(app => {
+    const fresh = portsByRepo.get(String(app.githubRepo || '').toLowerCase());
+    return fresh ? { ...app, ...fresh, id: app.id, packageName: app.packageName || fresh.packageName } : app;
+  });
+  merged.push(...ports.filter(port => !existingRepos.has(String(port.githubRepo || '').toLowerCase())));
   for (const file of CATALOG_PATHS) fs.writeFileSync(file, JSON.stringify(merged, null, 2) + '\n', 'utf8');
   const summary = {
     total: merged.length,
