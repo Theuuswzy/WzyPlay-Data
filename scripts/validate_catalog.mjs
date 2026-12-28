@@ -33,6 +33,22 @@ for (const [index, app] of apps.entries()) {
       errors.push(`${label}: ${field} must be an HTTP(S) URL when provided`);
     }
   }
+  const category = String(app.category || '');
+  if (category === 'Ports & Jogos' || category === 'Ports') {
+    errors.push(`${label}: legacy ports category is not allowed`);
+  }
+  if (category === 'Ports Android') {
+    if (platform !== 'android') errors.push(`${label}: Android port must use Android platform`);
+    if (!/\\.apk(?:$|[?#])/i.test(String(app.downloadUrl || ''))) {
+      errors.push(`${label}: Android port requires a public APK download URL`);
+    }
+  }
+  if (category === 'Ports PC') {
+    if (platform !== 'pc') errors.push(`${label}: PC port must use PC platform`);
+    if (!/\\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(String(app.downloadUrl || ''))) {
+      errors.push(`${label}: PC port requires a complete executable or installer asset`);
+    }
+  }
   if (app.screenshots != null && (!Array.isArray(app.screenshots) ||
       app.screenshots.some(url => typeof url !== 'string' || !/^https?:\/\//i.test(url)))) {
     errors.push(`${label}: screenshots must be an array of HTTP(S) URLs`);
