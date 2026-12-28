@@ -8,6 +8,7 @@ if (!Array.isArray(apps)) throw new Error('Catalog must be a JSON array or an ob
 if (apps.length < 100) throw new Error(`Catalog unexpectedly small: ${apps.length} entries (minimum 100).`);
 
 const ids = new Set();
+const packagePlatforms = new Set();
 const errors = [];
 for (const [index, app] of apps.entries()) {
   const label = `apps[${index}]`;
@@ -19,6 +20,13 @@ for (const [index, app] of apps.entries()) {
   else if (ids.has(app.id)) errors.push(`${label}: duplicate id ${app.id}`);
   else ids.add(app.id);
   if (typeof app.name !== 'string' || !app.name.trim()) errors.push(`${label}: missing name`);
+  const packageName = String(app.packageName || '').trim().toLowerCase();
+  const platform = String(app.platform || 'Android').trim().toLowerCase();
+  if (packageName) {
+    const packagePlatform = `${packageName}::${platform}`;
+    if (packagePlatforms.has(packagePlatform)) errors.push(`${label}: duplicate package/platform ${packagePlatform}`);
+    packagePlatforms.add(packagePlatform);
+  }
   for (const field of ['icon', 'downloadUrl', 'repoUrl']) {
     const value = app[field];
     if (value && (typeof value !== 'string' || !/^https?:\/\//i.test(value))) {
