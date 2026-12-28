@@ -307,14 +307,16 @@ async function main() {
   const seenReposFinal = new Set();
   apps = apps.filter(app => {
     const id = String(app.id || '').trim().toLowerCase();
+    const platform = platform;
     const pkg = String(app.packageName || '').trim().toLowerCase();
+    const packagePlatform = pkg ? `${pkg}::${platform}` : '';
     const repo = normRepo(app.repoUrl);
     const repoPlatform = repo ? `${repo}::${String(app.platform || 'Android').toLowerCase()}` : '';
     if (id && seenIds.has(id)) return false;
-    if (pkg && seenPackages.has(pkg)) return false;
+    if (packagePlatform && seenPackages.has(packagePlatform)) return false;
     if (repoPlatform && seenReposFinal.has(repoPlatform)) return false;
     if (id) seenIds.add(id);
-    if (pkg) seenPackages.add(pkg);
+    if (packagePlatform) seenPackages.add(packagePlatform);
     if (repoPlatform) seenReposFinal.add(repoPlatform);
     return true;
   });
