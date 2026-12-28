@@ -46,8 +46,7 @@ function pcAsset(assets) {
     const name = a.name || '';
     if (BAD_ASSET.test(name)) return false;
     if (!/\.(exe|msi|dmg|appimage|deb|rpm|zip|tar\.gz)$/i.test(name)) return false;
-    if (/\.zip$/i.test(name) && !/(portable|windows|win64|linux|macos|osx|x64|amd64|installer|setup)/i.test(name)) return false;
-    return true;
+        return true;
   });
   return candidates.find(a => /\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(a.name || '')) || candidates[0] || null;
 }
@@ -143,7 +142,35 @@ async function discoverPorts(existing) {
   });
   return found.sort((a, b) => b.stars - a.stars);
 }
-function normalizeLegacy(apps) {
+function repositorySlug(app) {
+  if (app.githubRepo) return String(app.githubRepo).replace(/\\.git$/i, '');
+  const url = String(app.repoUrl || '');
+  const match = url.match(/github\\.com\\/([^/]+\\/[^/?#]+)/i);
+  return match ? match[1].replace(/\\.git$/i, '') : '';
+}
+
+async function legacyPortNeedsExternalData(app) {
+  const hay = [app.name, app.githubRepo, app.description].join(' ');
+  if (/devilutionx|openmw|openxcom|xash3d|openrct2|fheroes2|sonic3air/i.test(hay)) return true;
+
+  const slug = repositorySlug(app);
+  if (!slug) return EXTERNAL_DATA.test(app.description || '');
+
+  let readme = await getText('https://raw.githubusercontent.com/' + slug + '/main/README.md');
+  if (!readme) readme = await getText('https://raw.githubusercontent.com/' + slug + '/master/README.md');
+  if (requiresExternalData({ description: app.description || '' }, readme, '')) return true;
+
+  try {
+    const release = await getJson('https://api.github.com/repos/' + slug + '/releases/latest');
+    return (release.assets || []).some(asset =>
+      /\\.obb$|(?:main|patch)[-_ ]?\\d+.*\\.zip$|(?:game|obb)[-_ ]?data/i.test(asset.name || '')
+    );
+  } catch {
+    return false;
+  }
+}
+
+async function normalizeLegacy(apps) {
   const kept = [];
   const seen = new Set();
   for (const app of apps) {
@@ -152,28 +179,31 @@ function normalizeLegacy(apps) {
       ? 'pkg:' + app.packageName.toLowerCase()
       : 'id:' + (app.id || app.name || '').toLowerCase();
     if (key && seen.has(key)) continue;
+
     const oldPort = /^(Ports & Jogos|Ports)$/i.test(app.category || '');
     const hay = [app.name, app.githubRepo, app.description].join(' ');
     if (oldPort) {
       if (EMULATOR.test(hay)) {
         app.category = 'Emuladores';
-      } else if (app.platform === 'PC') {
+      } else if (String(app.platform || 'Android').toUpperCase() === 'PC') {
         const url = app.downloadUrl || '';
-        if (PORT.test(hay) && /\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(url)) {
+        if (PORT.test(hay) && /\\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(url)) {
           app.category = 'Ports PC';
         } else {
           continue;
         }
-      } else {
+      } else if (PORT.test(hay)) {
         const url = app.downloadUrl || '';
-        const knownNeedsData = /devilutionx|openmw|openxcom|xash3d|openrct2|fheroes2|sonic3air/i.test(hay);
-        if (!knownNeedsData && PORT.test(hay) && /\.apk(?:$|[?#])/i.test(url) && !EXTERNAL_DATA.test(app.description || '')) {
-          app.category = 'Ports Android';
-        } else {
-          continue;
-        }
+        if (!/\\.apk(?:$|[?#])/i.test(url) || await legacyPortNeedsExternalData(app)) continue;
+        app.category = 'Ports Android';
+      } else {
+        const downloadable = Boolean(app.downloadUrl || app.packageName || app.githubRepo || app.repoUrl);
+        if (!downloadable) continue;
+        const utility = /fps meter|overlay|tracker|scoreboard|contador|monitor|remote control/i.test(hay);
+        app.category = utility ? 'Utilitários' : 'Jogos';
       }
     }
+
     if (key) seen.add(key);
     kept.push(app);
   }
@@ -181,7 +211,7 @@ function normalizeLegacy(apps) {
 }
 async function main() {
   const original = JSON.parse(fs.readFileSync(CATALOG_PATHS[0], 'utf8'));
-  const apps = normalizeLegacy(Array.isArray(original) ? original : original.apps || []);
+  const apps = await normalizeLegacy(Array.isArray(original) ? original : original.apps || []);
   const ports = await discoverPorts(apps);
   const portsByRepo = new Map(ports.map(port => [String(port.githubRepo || '').toLowerCase(), port]));
   const existingRepos = new Set(apps.map(app => String(app.githubRepo || '').toLowerCase()).filter(Boolean));
