@@ -114,20 +114,18 @@ async function githubMedia(app) {
   ];
   let icon = '';
   if (isGenericIcon(app.icon)) {
-    for (const candidate of candidates) {
-      if (await imageExists(candidate)) { icon = candidate; break; }
-    }
+    const checks = await Promise.all(candidates.map(async candidate => await imageExists(candidate) ? candidate : ''));
+    icon = checks.find(Boolean) || '';
   }
   let screenshots = [];
   if (!Array.isArray(app.screenshots) || app.screenshots.length === 0) {
-    for (const ext of ['png', 'jpg', 'webp']) {
-      for (let n = 1; n <= 8; n++) {
-        const candidate = `https://raw.githubusercontent.com/${slug}/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/${n}.${ext}`;
-        if (await imageExists(candidate)) screenshots.push(candidate);
-        if (screenshots.length >= 8) break;
-      }
-      if (screenshots.length) break;
-    }
+    const screenshotCandidates = [1, 2, 3].map(n =>
+      `https://raw.githubusercontent.com/${slug}/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/${n}.png`,
+    ).concat([1, 2].map(n =>
+      `https://raw.githubusercontent.com/${slug}/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/${n}.webp`,
+    ));
+    const checks = await Promise.all(screenshotCandidates.map(async candidate => await imageExists(candidate) ? candidate : ''));
+    screenshots = checks.filter(Boolean).slice(0, 5);
   }
   return { icon, screenshots };
 }
@@ -155,7 +153,7 @@ async function main() {
   const stats = { total: apps.length, matched: 0, iconsAdded: 0, screenshotsAdded: 0, descriptionsTranslated: 0, descriptionsLocalized: 0, failedImages: 0 };
   const failures = [];
 
-  await mapLimit(apps, 6, async app => {
+  await mapLimit(apps, 10, async app => {
     const match = app.packageName ? metadata.get(String(app.packageName).toLowerCase()) : null;
     if (match) {
       stats.matched++;
@@ -163,8 +161,9 @@ async function main() {
         app.icon = match.icon; stats.iconsAdded++;
       }
       if ((!Array.isArray(app.screenshots) || app.screenshots.length === 0) && match.screenshots.length) {
-        const valid = [];
-        for (const url of match.screenshots) if (await imageExists(url)) valid.push(url);
+        const valid = (await Promise.all(match.screenshots.slice(0, 5).map(async url =>
+          await imageExists(url) ? url : '',
+        ))).filter(Boolean);
         if (valid.length) { app.screenshots = valid; stats.screenshotsAdded++; }
       }
       if ((!app.description || !looksPortuguese(app.description)) && match.description && looksPortuguese(match.description)) {
@@ -179,7 +178,7 @@ async function main() {
 
     if (isGenericIcon(app.icon) || !Array.isArray(app.screenshots) || app.screenshots.length === 0) {
       const found = await githubMedia(app);
-      if (found.icon && await imageExists(found.icon)) { app.icon = found.icon; stats.iconsAdded++; }
+      if (found.icon) { app.icon = found.icon; stats.iconsAdded++; }
       if (found.screenshots?.length) { app.screenshots = found.screenshots; stats.screenshotsAdded++; }
     }
     if (app.description && !looksPortuguese(app.description)) {
@@ -190,9 +189,12 @@ async function main() {
       failures.push({ id: app.id, name: app.name, field: 'icon', url: app.icon });
       stats.failedImages++;
     }
-    for (const url of (Array.isArray(app.screenshots) ? app.screenshots : [])) {
-      if (!(await imageExists(url))) {
-        failures.push({ id: app.id, name: app.name, field: 'screenshot', url });
+    const screenshotChecks = await Promise.all((Array.isArray(app.screenshots) ? app.screenshots : []).slice(0, 5).map(async url => ({
+      url, valid: await imageExists(url),
+    })));
+    for (const check of screenshotChecks) {
+      if (!check.valid) {
+        failures.push({ id: app.id, name: app.name, field: 'screenshot', url: check.url });
         stats.failedImages++;
       }
     }
