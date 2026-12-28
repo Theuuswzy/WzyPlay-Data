@@ -146,6 +146,7 @@ function normalizeLegacy(apps) {
   const kept = [];
   const seen = new Set();
   for (const app of apps) {
+    if (String(app.platform || '').toUpperCase() === 'TV') continue;
     const key = app.packageName
       ? 'pkg:' + app.packageName.toLowerCase()
       : 'id:' + (app.id || app.name || '').toLowerCase();
