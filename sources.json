@@ -128,7 +128,7 @@
     "name": "PPSSPP",
     "githubRepo": "hrydgard/ppsspp",
     "packageName": "org.ppsspp.ppsspp",
-    "category": "Jogos",
+    "category": "Emuladores",
     "platform": "Android",
     "featured": true,
     "description": "Emulador de PSP de alto desempenho com resolução HD, controles personalizáveis e savestates."
@@ -138,7 +138,7 @@
     "name": "DuckStation",
     "githubRepo": "stenzek/duckstation",
     "packageName": "com.github.stenzek.duckstation",
-    "category": "Jogos",
+    "category": "Emuladores",
     "platform": "Android",
     "description": "Emulador de PlayStation 1 focado em velocidade, fidelidade e gráficos aprimorados."
   },
@@ -147,7 +147,7 @@
     "name": "Lemuroid",
     "githubRepo": "Swordfish90/Lemuroid",
     "packageName": "com.swordfish.lemuroid",
-    "category": "Jogos",
+    "category": "Emuladores",
     "platform": "Android",
     "description": "Emulador tudo-em-um para consoles retrô com interface limpa e controle virtual."
   },
@@ -156,7 +156,7 @@
     "name": "Winlator",
     "githubRepo": "brunodev85/winlator",
     "packageName": "com.winlator",
-    "category": "Jogos",
+    "category": "Emuladores",
     "platform": "Android",
     "featured": true,
     "description": "Execute aplicativos e jogos de Windows (x86_64) no Android usando Wine e Box86/Box64."
@@ -563,5 +563,25 @@
     "platform": "Android",
     "featured": false,
     "description": "Cliente leve e open-source que acessa o Facebook pela interface móvel, com foco em simplicidade e menor consumo."
+  },
+  {
+    "id": "retroarch",
+    "name": "RetroArch",
+    "githubRepo": "libretro/RetroArch",
+    "packageName": "com.retroarch",
+    "category": "Emuladores",
+    "platform": "Android",
+    "featured": true,
+    "description": "Frontend de emulação multi-sistema com núcleos, shaders, controles e gerenciamento de bibliotecas."
+  },
+  {
+    "id": "mupen64plus-fz",
+    "name": "M64Plus FZ",
+    "githubRepo": "mupen64plus-ae/mupen64plus-ae",
+    "packageName": "org.mupen64plusae.v3.fzurita",
+    "category": "Emuladores",
+    "platform": "Android",
+    "featured": false,
+    "description": "Emulador de Nintendo 64 para Android com perfis gráficos, controles e suporte a bibliotecas de jogos."
   }
 ]
