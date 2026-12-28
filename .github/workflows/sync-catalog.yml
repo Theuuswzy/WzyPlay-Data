@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "20 5 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
 
@@ -11,8 +13,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: wzyplay-catalog-sync
-  cancel-in-progress: false
+  group: wzyplay-catalog-sync-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   sync:
@@ -21,14 +23,29 @@ jobs:
     steps:
       - name: Checkout WzyPlay-Data
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref || github.ref }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
+      - name: Sync curated official app releases
+        run: node scripts/sync_curated_releases.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
       - name: Build and enrich catalog
         run: node scripts/master_catalog_fix.mjs
+
+      - name: Curate emulators and complete game ports
+        run: node scripts/discover_ports.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Enrich icons, screenshots and Portuguese descriptions
+        run: node scripts/catalog_quality_enrich.mjs
 
       - name: Validate generated catalog
         run: |
@@ -36,14 +53,14 @@ jobs:
           node scripts/validate_catalog.mjs site/data/apps.json
 
       - name: Commit validated catalog
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         run: |
           git config user.name "wzyplay-bot"
           git config user.email "bot@wzyplay.pages.dev"
-          git add apps.json site/data/apps.json
+          git add apps.json site/data/apps.json catalog-quality-report.json ports-curation-report.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(catalog): scheduled validated catalog sync"
-            git push
+            git push origin HEAD:${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}
           else
             echo "No catalog changes."
           fi

@@ -91,7 +91,8 @@ function classifyCategory(repo) {
   if (/magisk|kernelsu|lsposed|zygisk/.test(hay)) return 'Magisk';
   if (/music|spotify|audio|mp3|podcast|radio/.test(hay)) return 'Música';
   if (/video|youtube|stream|player|iptv|anime|movie|cinema|tv/.test(hay)) return 'Mídia';
-  if (/game|emulator|psp|ps1|ps2|nes|snes|gba|nds|retro|minecraft|chess/.test(hay)) return 'Jogos';
+  if (/emulator|emulador|ppsspp|duckstation|dolphin|melonds|melon.?ds|lemuroid|retroarch|mupen|pcsx|vita3k|citra|lime3ds|yuzu/.test(hay)) return 'Emuladores';
+  if (/game|psp|ps1|ps2|nes|snes|gba|nds|retro|minecraft|chess/.test(hay)) return 'Jogos';
   if (/manga|comic|book|epub|pdf|reader|novel|rss/.test(hay)) return 'Leitura';
   if (/launcher|wallpaper|icon|theme|keyboard|widget/.test(hay)) return 'Personalização';
   if (/vpn|privacy|password|2fa|totp|encrypt|firewall|dns|adblock|tor|proxy/.test(hay)) return 'Privacidade';
@@ -175,7 +176,6 @@ const DISCOVERY_QUERIES = [
   { q: 'android camera gallery stars:>150 archived:false fork:false', platform: 'Android', pages: 2 },
   { q: 'android weather calendar stars:>150 archived:false fork:false', platform: 'Android', pages: 2 },
   { q: 'android chat messenger stars:>150 archived:false fork:false', platform: 'Android', pages: 2 },
-  { q: 'topic:android-tv stars:>50 archived:false fork:false', platform: 'TV', pages: 2 },
   { q: 'topic:electron-app stars:>1000 archived:false fork:false', platform: 'PC', pages: 2 },
   { q: 'topic:tauri-app stars:>500 archived:false fork:false', platform: 'PC', pages: 2 },
   { q: 'topic:desktop-app stars:>800 archived:false fork:false', platform: 'PC', pages: 2 },
