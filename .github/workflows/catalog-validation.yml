@@ -18,6 +18,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Normalize ports and emulators before validation
+        run: node scripts/discover_ports.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Validate published catalog files
         run: |
           node scripts/validate_catalog.mjs apps.json
