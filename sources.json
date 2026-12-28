@@ -550,7 +550,7 @@
     "id": "morphe-microg",
     "name": "Morphe MicroG",
     "githubRepo": "MorpheApp/morphe-microg",
-    "packageName": "app.morphe.microg",
+    "packageName": "",
     "category": "Apps modificados",
     "platform": "Android",
     "featured": true,
