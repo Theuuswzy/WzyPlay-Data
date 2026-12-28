@@ -30,6 +30,9 @@ jobs:
       - name: Build and enrich catalog
         run: node scripts/master_catalog_fix.mjs
 
+      - name: Curate emulators and complete game ports
+        run: node scripts/discover_ports.mjs
+
       - name: Enrich icons, screenshots and Portuguese descriptions
         run: node scripts/catalog_quality_enrich.mjs
 
@@ -43,7 +46,7 @@ jobs:
         run: |
           git config user.name "wzyplay-bot"
           git config user.email "bot@wzyplay.pages.dev"
-          git add apps.json site/data/apps.json catalog-quality-report.json
+          git add apps.json site/data/apps.json catalog-quality-report.json ports-curation-report.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(catalog): scheduled validated catalog sync"
             git push
