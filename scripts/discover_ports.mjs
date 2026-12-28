@@ -146,7 +146,9 @@ function normalizeLegacy(apps) {
   const kept = [];
   const seen = new Set();
   for (const app of apps) {
-    const key = (app.githubRepo || app.id || app.name || '').toLowerCase();
+    const key = app.packageName
+      ? 'pkg:' + app.packageName.toLowerCase()
+      : 'id:' + (app.id || app.name || '').toLowerCase();
     if (key && seen.has(key)) continue;
     const oldPort = /^(Ports & Jogos|Ports)$/i.test(app.category || '');
     const hay = [app.name, app.githubRepo, app.description].join(' ');
