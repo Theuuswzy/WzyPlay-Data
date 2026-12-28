@@ -430,44 +430,6 @@
     "description": "Framework modular moderno para personalização avançada do Android."
   },
   {
-    "id": "smarttube",
-    "name": "SmartTube",
-    "githubRepo": "yuliskov/SmartTube",
-    "packageName": "com.teamsmart.videomanager.tv",
-    "category": "Mídia",
-    "platform": "TV",
-    "featured": true,
-    "description": "Cliente de vídeos para Android TV sem anúncios, com SponsorBlock e suporte a 4K/HDR."
-  },
-  {
-    "id": "jellyfin-tv",
-    "name": "Jellyfin TV",
-    "githubRepo": "jellyfin/jellyfin-androidtv",
-    "packageName": "org.jellyfin.androidtv",
-    "category": "Mídia",
-    "platform": "TV",
-    "featured": true,
-    "description": "Assista sua biblioteca própria de filmes e séries na Android TV."
-  },
-  {
-    "id": "nova-tv",
-    "name": "Nova Video Player",
-    "githubRepo": "nova-video-player/aos-AVP",
-    "packageName": "org.courville.nova",
-    "category": "Mídia",
-    "platform": "TV",
-    "description": "Player universal de vídeo para TV com suporte a SMB, FTP e legendas automáticas."
-  },
-  {
-    "id": "just-player",
-    "name": "Just (Video) Player",
-    "githubRepo": "moneytoo/Player",
-    "packageName": "com.brouken.player",
-    "category": "Mídia",
-    "platform": "TV",
-    "description": "Reprodutor leve baseado em ExoPlayer com suporte a HDR e controle remoto."
-  },
-  {
     "id": "pc-localsend",
     "name": "LocalSend Desktop",
     "githubRepo": "localsend/localsend",
