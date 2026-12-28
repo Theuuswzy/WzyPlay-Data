@@ -160,7 +160,7 @@ function normalizeLegacy(apps) {
         if (PORT.test(hay) && /\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(url)) {
           app.category = 'Ports PC';
         } else {
-          app.category = 'Jogos';
+          continue;
         }
       } else {
         const url = app.downloadUrl || '';
@@ -168,7 +168,7 @@ function normalizeLegacy(apps) {
         if (!knownNeedsData && PORT.test(hay) && /\.apk(?:$|[?#])/i.test(url) && !EXTERNAL_DATA.test(app.description || '')) {
           app.category = 'Ports Android';
         } else {
-          app.category = 'Jogos';
+          continue;
         }
       }
     }
