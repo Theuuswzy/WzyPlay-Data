@@ -39,13 +39,13 @@ for (const [index, app] of apps.entries()) {
   }
   if (category === 'Ports Android') {
     if (platform !== 'android') errors.push(`${label}: Android port must use Android platform`);
-    if (!/\\.apk(?:$|[?#])/i.test(String(app.downloadUrl || ''))) {
+    if (!/\.apk(?:$|[?#])/i.test(String(app.downloadUrl || ''))) {
       errors.push(`${label}: Android port requires a public APK download URL`);
     }
   }
   if (category === 'Ports PC') {
     if (platform !== 'pc') errors.push(`${label}: PC port must use PC platform`);
-    if (!/\\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(String(app.downloadUrl || ''))) {
+    if (!/\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(String(app.downloadUrl || ''))) {
       errors.push(`${label}: PC port requires a complete executable or installer asset`);
     }
   }
