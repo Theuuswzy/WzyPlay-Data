@@ -1,14 +1,21 @@
 name: WzyPlay-Data Catalog Sync
 
 on:
+  schedule:
+    - cron: "20 5 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: wzyplay-catalog-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 50
     steps:
       - name: Checkout WzyPlay-Data
         uses: actions/checkout@v4
@@ -18,17 +25,22 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Run WzyPlay master catalog enrichment
-        run: |
-          node scripts/master_catalog_fix.mjs
-          cp apps.json site/data/apps.json
+      - name: Build and enrich catalog
+        run: node scripts/master_catalog_fix.mjs
 
-      - name: Commit updated apps.json
+      - name: Validate generated catalog
+        run: |
+          node scripts/validate_catalog.mjs apps.json
+          node scripts/validate_catalog.mjs site/data/apps.json
+
+      - name: Commit validated catalog
         run: |
           git config user.name "wzyplay-bot"
           git config user.email "bot@wzyplay.pages.dev"
           git add apps.json site/data/apps.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(catalog): WzyPlay catalog sync"
+            git commit -m "chore(catalog): scheduled validated catalog sync"
             git push
+          else
+            echo "No catalog changes."
           fi
