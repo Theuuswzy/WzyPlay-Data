@@ -176,7 +176,6 @@ const DISCOVERY_QUERIES = [
   { q: 'android camera gallery stars:>150 archived:false fork:false', platform: 'Android', pages: 2 },
   { q: 'android weather calendar stars:>150 archived:false fork:false', platform: 'Android', pages: 2 },
   { q: 'android chat messenger stars:>150 archived:false fork:false', platform: 'Android', pages: 2 },
-  { q: 'topic:android-tv stars:>50 archived:false fork:false', platform: 'TV', pages: 2 },
   { q: 'topic:electron-app stars:>1000 archived:false fork:false', platform: 'PC', pages: 2 },
   { q: 'topic:tauri-app stars:>500 archived:false fork:false', platform: 'PC', pages: 2 },
   { q: 'topic:desktop-app stars:>800 archived:false fork:false', platform: 'PC', pages: 2 },
