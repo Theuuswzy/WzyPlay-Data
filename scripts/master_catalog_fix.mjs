@@ -1,10 +1,13 @@
 import fs from 'fs';
-import path from 'path';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = 'C:/Users/Administrador/.gemini/antigravity/scratch/WzyPlay-Data';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPS_PATH = path.join(ROOT, 'apps.json');
-const SITE_APPS_PATH = path.join(ROOT, 'site/data/apps.json');
-const SEED_PATH = 'C:/Users/Administrador/.gemini/antigravity/scratch/wzyplay-native/app/src/main/assets/wzyplay_catalog.json';
+const SITE_APPS_PATH = path.join(ROOT, 'site', 'data', 'apps.json');
+// Optional cross-repository seed output. Configure this only in environments
+// where the Android repository is checked out and writable.
+const SEED_PATH = process.env.WZYPLAY_SEED_PATH || '';
 
 const PT_REGEX = /[áàâãéêíóôõúç]|\b(para|aplicativo|código|aberto|grátis|gratuito|leitor|reprodutor|gerenciador|navegador|ferramenta|privacidade|rápido|simples|seguro|permite|suporte|sem anúncios|oficial|versão|sistema|arquivos|música|vídeo|jogos|portátil)\b/i;
 
@@ -297,8 +300,21 @@ async function main() {
   const translatedNew = await translateBatchPtBr(newFromRepos);
   apps = [...apps, ...newFromRepos];
 
-  // Final audit: zero Orion/RookieEnough
+  // Final audit: exclude legacy branding and remove duplicate app records.
   apps = apps.filter(a => !/orion|rookieenough/i.test(`${a.name} ${a.repoUrl} ${a.author} ${a.id}`));
+  const seenIds = new Set();
+  const seenPackages = new Set();
+  apps = apps.filter(app => {
+    const id = String(app.id || '').trim().toLowerCase();
+    const platform = String(app.platform || 'Android').toLowerCase();
+    const pkg = String(app.packageName || '').trim().toLowerCase();
+    const packagePlatform = pkg ? `${pkg}::${platform}` : '';
+    if (id && seenIds.has(id)) return false;
+    if (packagePlatform && seenPackages.has(packagePlatform)) return false;
+    if (id) seenIds.add(id);
+    if (packagePlatform) seenPackages.add(packagePlatform);
+    return true;
+  });
 
   const realIcons = apps.filter(a => a.icon && !a.icon.includes('avatars.githubusercontent.com')).length;
   const realShots = apps.filter(a => Array.isArray(a.screenshots) && a.screenshots.length > 0).length;
@@ -314,7 +330,11 @@ async function main() {
   );
   const pIds = new Set(priority.map(a => a.id || a.name));
   const rest = apps.filter(a => !pIds.has(a.id || a.name) && a.icon && a.screenshots.length > 0).slice(0, Math.max(0, 400 - priority.length));
-  fs.writeFileSync(SEED_PATH, JSON.stringify([...priority, ...rest]));
+  if (SEED_PATH) {
+    const seedPath = path.resolve(SEED_PATH);
+    fs.mkdirSync(path.dirname(seedPath), { recursive: true });
+    fs.writeFileSync(seedPath, JSON.stringify([...priority, ...rest]));
+  }
 
   console.log(`DONE! TOTAL=${apps.length} NEW_FROM_FDROID_IZZY=${newFromRepos.length} CURATED_ADDED=${curatedAdded} OG_REMOVED=${ogRemoved} ICONS_FIXED=${iconsFixed} SHOTS_FIXED=${shotsFixed} TRANSLATED_NEW=${translatedNew} REAL_ICONS=${realIcons} REAL_SHOTS=${realShots}`);
 }
