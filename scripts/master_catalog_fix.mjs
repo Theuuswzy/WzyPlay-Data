@@ -309,12 +309,13 @@ async function main() {
     const id = String(app.id || '').trim().toLowerCase();
     const pkg = String(app.packageName || '').trim().toLowerCase();
     const repo = normRepo(app.repoUrl);
+    const repoPlatform = repo ? `${repo}::${String(app.platform || 'Android').toLowerCase()}` : '';
     if (id && seenIds.has(id)) return false;
     if (pkg && seenPackages.has(pkg)) return false;
-    if (repo && seenReposFinal.has(repo)) return false;
+    if (repoPlatform && seenReposFinal.has(repoPlatform)) return false;
     if (id) seenIds.add(id);
     if (pkg) seenPackages.add(pkg);
-    if (repo) seenReposFinal.add(repo);
+    if (repoPlatform) seenReposFinal.add(repoPlatform);
     return true;
   });
 
