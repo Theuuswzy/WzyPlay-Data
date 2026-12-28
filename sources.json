@@ -555,5 +555,15 @@
     "platform": "Android",
     "featured": true,
     "description": "Serviços de compatibilidade do ecossistema Morphe, com APKs oficiais em variantes ARM64, ARMv7 e universal."
+  },
+  {
+    "id": "frost-facebook",
+    "name": "Frost para Facebook",
+    "githubRepo": "AllanWang/Frost-for-Facebook",
+    "packageName": "com.pitchedapps.frost",
+    "category": "Redes sociais",
+    "platform": "Android",
+    "featured": false,
+    "description": "Cliente open-source alternativo para Facebook, com interface móvel própria e recursos de privacidade. Não é um APK oficial do Facebook modificado."
   }
 ]
