@@ -134,6 +134,7 @@ async function discoverPorts(existing) {
       if (release.draft || release.prerelease) return;
       const readme = await getText('https://raw.githubusercontent.com/' + repo.full_name + '/' + (repo.default_branch || 'main') + '/README.md');
       if (!looksLikePort(repo, readme, release) || requiresExternalData(repo, readme, release)) return;
+      if (platform === 'Android' && (release.assets || []).some(asset => /\.obb$|(?:main|patch)[-_ ]?\d+.*\.zip$|(?:game|obb)[-_ ]?data/i.test(asset.name || ''))) return;
       const asset = platform === 'Android' ? androidAsset(release.assets) : pcAsset(release.assets);
       if (!asset) return;
       found.push(makeEntry(repo, release, asset, platform));
