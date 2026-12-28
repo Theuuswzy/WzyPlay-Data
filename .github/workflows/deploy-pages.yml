@@ -1,0 +1,46 @@
+name: Deploy WzyPlay Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "config.json"
+      - "apps.json"
+      - "site/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: wzyplay-pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - name: Checkout WzyPlay-Data
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync root data files into site/data
+        run: |
+          mkdir -p site/data
+          cp -f config.json site/data/config.json
+          cp -f apps.json site/data/apps.json
+
+      - name: Validate site/data/apps.json before deploy
+        run: node scripts/validate_catalog.mjs site/data/apps.json
+
+      - name: Deploy site/ to Cloudflare Pages (wzyplay.pages.dev)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site --project-name=wzyplay --branch=main
