@@ -32,6 +32,8 @@ jobs:
 
       - name: Curate emulators and complete game ports
         run: node scripts/discover_ports.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Enrich icons, screenshots and Portuguese descriptions
         run: node scripts/catalog_quality_enrich.mjs
