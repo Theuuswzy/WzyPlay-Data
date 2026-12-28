@@ -565,5 +565,15 @@
     "platform": "Android",
     "featured": false,
     "description": "Cliente open-source alternativo para Facebook, com interface móvel própria e recursos de privacidade. Não é um APK oficial do Facebook modificado."
+  },
+  {
+    "id": "rvx-manager",
+    "name": "RVX Manager",
+    "githubRepo": "inotia00/revanced-manager",
+    "packageName": "app.rvx.manager.flutter",
+    "category": "Apps modificados",
+    "platform": "Android",
+    "featured": true,
+    "description": "Gerenciador alternativo do ecossistema ReVanced Extended (RVX), com patches adicionais e releases APK publicados pelo mantenedor."
   }
 ]
