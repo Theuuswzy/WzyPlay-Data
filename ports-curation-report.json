@@ -1,8 +1,8 @@
 {
-  "total": 2031,
+  "total": 2677,
   "emulators": 3,
   "androidPorts": 21,
   "pcPorts": 0,
-  "discoveredPorts": 21,
+  "discoveredPorts": 0,
   "excludedLegacyPortLabel": 0
 }
