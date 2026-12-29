@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { pathToFileURL } from 'node:url';
 import { isAndroidApkAsset, isAndroidApkUrl, isPcPackageUrl, pcAsset, repositorySlug, requiresExternalData, hasExternalDataAsset } from './port_rules.mjs';
 
 const ROOT = process.cwd();
@@ -13,10 +13,8 @@ const UA = {
   'User-Agent': 'WzyPlay-Port-Curator/1.0',
   Accept: 'application/vnd.github+json',
 };
-const EXTERNAL_DATA = /\\bobb\\b|obb[-_ ]?file|data[-_ ]files|game[-_ ]data|original[-_ ](?:game[-_ ])?(?:files|assets)|copy[-_ ](?:the[-_ ])?(?:game[-_ ])?(?:assets|data|files)|requires?[-_ ](?:the[-_ ])?(?:original[-_ ](?:game[-_ ])?)?(?:data|assets|files)|proprietary[-_ ]assets|commercial[-_ ]game[-_ ]data|legally[-_ ]obtained[-_ ](?:copy|files)/i;
 const EMULATOR = /\bemulator\b|emulador|ppsspp|duckstation|dolphin(?: emulator)?|melon.?ds|lemuroid|retroarch|mupen|pcsx|vita3k|citra|lime3ds|yuzu|gamecube|playstation 1|nintendo ds/i;
 const PORT = /\bport(?:ed|ing)?\b|source port|game engine port|reimplementation|game port/i;
-const BAD_ASSET = /source|symbols?|debug|mapping|checksum|sha\d*|\.asc$|\.sig$|\.idsig$/i;
 
 async function getJson(url) {
   const headers = { ...UA };
@@ -135,7 +133,7 @@ async function legacyPortNeedsExternalData(app) {
   if (/devilutionx|openmw|openxcom|xash3d|openrct2|fheroes2|sonic3air/i.test(hay)) return true;
 
   const slug = repositorySlug(app);
-  if (!slug) return EXTERNAL_DATA.test(app.description || '');
+  if (!slug) return requiresExternalData({ description: app.description || '' });
 
   let readme = await getText('https://raw.githubusercontent.com/' + slug + '/main/README.md');
   if (!readme) readme = await getText('https://raw.githubusercontent.com/' + slug + '/master/README.md');
