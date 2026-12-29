@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { normalizeLegacy } from './discover_ports.mjs';
 import assert from 'node:assert/strict';
 import {
   hasExternalDataAsset,
@@ -47,4 +48,26 @@ test('GitHub repository slugs are normalized', () => {
   assert.equal(repositorySlug({ repoUrl: 'https://github.com/owner/project.git' }), 'owner/project');
   assert.equal(repositorySlug({ repoUrl: 'https://github.com/owner/project?tab=readme' }), 'owner/project');
   assert.equal(repositorySlug({ repoUrl: 'https://example.org/project' }), '');
+});
+
+
+test('legacy catalog migration preserves games and separates emulators and valid ports', async () => {
+  const migrated = await normalizeLegacy([
+    { id: 'emu-1', name: 'PPSSPP', category: 'Ports & Jogos', platform: 'Android', downloadUrl: 'https://example.org/ppsspp.apk' },
+    { id: 'game-1', name: 'Standalone game', category: 'Ports & Jogos', platform: 'Android', downloadUrl: 'https://example.org/game.apk' },
+    { id: 'android-port', name: 'Example source port', category: 'Ports & Jogos', platform: 'Android', downloadUrl: 'https://example.org/port.apk' },
+    { id: 'obb-port', name: 'Example game port', description: 'Requires OBB files.', category: 'Ports & Jogos', platform: 'Android', downloadUrl: 'https://example.org/obb.apk' },
+    { id: 'pc-port', name: 'Example source port', category: 'Ports & Jogos', platform: 'PC', downloadUrl: 'https://example.org/port.exe' },
+    { id: 'pc-source-only', name: 'Example source port', category: 'Ports & Jogos', platform: 'PC', downloadUrl: 'https://example.org/source.zip' },
+    { id: 'tv-entry', name: 'TV app', category: 'Internet', platform: 'TV', downloadUrl: 'https://example.org/tv.apk' },
+  ]);
+
+  const byId = Object.fromEntries(migrated.map(app => [app.id, app]));
+  assert.equal(byId['emu-1'].category, 'Emuladores');
+  assert.equal(byId['game-1'].category, 'Jogos');
+  assert.equal(byId['android-port'].category, 'Ports Android');
+  assert.equal(byId['pc-port'].category, 'Ports PC');
+  assert.equal(byId['obb-port'], undefined);
+  assert.equal(byId['pc-source-only'], undefined);
+  assert.equal(byId['tv-entry'], undefined);
 });
