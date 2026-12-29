@@ -31,6 +31,8 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Test port eligibility rules
+        run: node --test scripts/port_rules.test.mjs
       - name: Sync curated official app releases
         run: node scripts/sync_curated_releases.mjs
         env:
