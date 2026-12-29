@@ -2,11 +2,11 @@
   "appsJsonUrl": "https://wzyplay.pages.dev/data/apps.json",
   "maintenanceMode": false,
   "maintenanceMessage": "",
-  "announcement": "",
+  "announcement": "WzyPlay 1.7.5 disponível: novo motor de recomendações, animações, movimento reduzido e estados vazios expressivos.",
   "minStoreVersion": "1.0.0",
-  "latestStoreVersion": "1.7.4",
-  "latestStoreVersionCode": 11,
-  "storeDownloadUrl": "https://github.com/Theuuswzy/WzyPlay/releases/download/v1.7.4/WzyPlay-v1.7.4-release.apk",
+  "latestStoreVersion": "1.7.5",
+  "latestStoreVersionCode": 12,
+  "storeDownloadUrl": "https://github.com/Theuuswzy/WzyPlay/releases/download/v1.7.5/WzyPlay-1.7.5.apk",
   "supportEmail": "",
   "socials": {
     "website": "https://wzyplay.pages.dev/"
