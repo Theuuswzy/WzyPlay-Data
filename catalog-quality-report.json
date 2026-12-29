@@ -1,76 +1,64 @@
 {
-  "generatedAt": "2026-12-29T13:43:49.791Z",
+  "generatedAt": "2026-12-29T13:52:14.128Z",
   "summary": {
-    "total": 3978,
-    "matched": 3730,
+    "total": 2679,
+    "matched": 2429,
     "iconsAdded": 0,
     "screenshotsAdded": 0,
-    "descriptionsTranslated": 445,
-    "descriptionsLocalized": 22,
-    "failedImages": 74,
-    "averageQuality": 89
+    "descriptionsTranslated": 2,
+    "descriptionsLocalized": 21,
+    "failedImages": 54,
+    "averageQuality": 90
   },
   "appsNeedingAttention": [
     {
-      "id": "port_android_199529853",
-      "name": "Alephone Android",
-      "score": 15,
+      "id": "client_mihon",
+      "name": "Mihon",
+      "score": 35,
       "missing": [
         "ícone oficial",
-        "capturas de tela",
-        "português"
+        "capturas de tela"
       ]
     },
     {
       "id": "port_android_1428877004",
       "name": "DriftWM For Android",
-      "score": 15,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela",
-        "português"
-      ]
-    },
-    {
-      "id": "port_android_1348422669",
-      "name": "KristalLauncher",
-      "score": 25,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "morphe_desktop",
-      "name": "Morphe Desktop",
-      "score": 30,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "client_cloudstream",
-      "name": "CloudStream",
       "score": 35,
       "missing": [
         "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1492078494",
-      "name": "DantesInferno Android",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela",
         "português"
       ]
     },
     {
       "id": "morphe-microg",
       "name": "Morphe MicroG",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_abdurazaaqmohammed_antisplit_m",
+      "name": "AntiSplit-M",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_futo_org_android_keyboard",
+      "name": "FUTO Keyboard",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_anyproto_anytype_kotlin",
+      "name": "Anytype",
       "score": 45,
       "missing": [
         "ícone oficial",
@@ -86,21 +74,11 @@
       ]
     },
     {
-      "id": "port_android_1449548089",
-      "name": "Phonebox",
+      "id": "port_android_199529853",
+      "name": "Alephone Android",
       "score": 45,
       "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1450955622",
-      "name": "Magpie Android",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
+        "português"
       ]
     },
     {
@@ -122,33 +100,6 @@
       ]
     },
     {
-      "id": "port_android_1486261460",
-      "name": "MH4U Project Zax",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1436747260",
-      "name": "Naruto The Broken Bond Android Port",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1449112432",
-      "name": "DefJam FFNY Android",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
       "id": "port_android_62947675",
       "name": "AstroSmash",
       "score": 45,
@@ -158,8 +109,8 @@
       ]
     },
     {
-      "id": "port_android_1384416800",
-      "name": "Alabaster Android",
+      "id": "port_android_1449112432",
+      "name": "DefJam FFNY Android",
       "score": 45,
       "missing": [
         "ícone oficial",
@@ -194,42 +145,6 @@
       ]
     },
     {
-      "id": "port_android_1423562212",
-      "name": "OpenXIII",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1507199961",
-      "name": "Tboidroid Duo",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1445296137",
-      "name": "Thor D2",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_android_1472837087",
-      "name": "Mind Pilot",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
       "id": "port_android_1484146291",
       "name": "Until Then Android",
       "score": 45,
@@ -239,9 +154,9 @@
       ]
     },
     {
-      "id": "cromite",
-      "name": "Cromite",
-      "score": 50,
+      "id": "port_android_1449548089",
+      "name": "Phonebox",
+      "score": 45,
       "missing": [
         "ícone oficial",
         "capturas de tela"
@@ -257,12 +172,28 @@
       ]
     },
     {
-      "id": "frost-facebook",
-      "name": "Frost para Facebook",
+      "id": "cromite",
+      "name": "Cromite",
       "score": 50,
       "missing": [
         "ícone oficial",
         "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_188356313",
+      "name": "GZXTaoBaoAppFlutter",
+      "score": 50,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "morphe_desktop",
+      "name": "Morphe Desktop",
+      "score": 50,
+      "missing": [
+        "ícone oficial"
       ]
     },
     {
@@ -274,8 +205,48 @@
       ]
     },
     {
+      "id": "gh_124832580",
+      "name": "RcloneExplorer",
+      "score": 50,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
       "id": "gh_76187413",
       "name": "YalpStore",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "port_android_1445296137",
+      "name": "Thor D2",
+      "score": 55,
+      "missing": [
+        "ícone oficial"
+      ]
+    },
+    {
+      "id": "port_android_1472837087",
+      "name": "Mind Pilot",
+      "score": 55,
+      "missing": [
+        "ícone oficial"
+      ]
+    },
+    {
+      "id": "fd_razertexz_aninspector",
+      "name": "AnInspector",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_byarchitect_operator",
+      "name": "Operator",
       "score": 55,
       "missing": [
         "português"
@@ -298,80 +269,8 @@
       ]
     },
     {
-      "id": "fd_com_byarchitect_operator",
-      "name": "Operator",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_razertexz_aninspector",
-      "name": "AnInspector",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "fd_org_woheller69_tlgemma",
       "name": "TLgemma ",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_woheller69_lavatories",
-      "name": "LavSeeker",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_zoffcc_applications_tofshare",
-      "name": "ToFShare",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_github_shadowsocks_plugin_v2ray",
-      "name": "V2ray Plugin",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_andicodes_vergissnix",
-      "name": "VergissNix",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_jl_musicalnotes",
-      "name": "Musical Notes",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_audioattack_openlink",
-      "name": "Easy Open Link",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_agrigolo_opendrummer",
-      "name": "OpenDrummer - Drum Loops",
       "score": 55,
       "missing": [
         "português"
@@ -402,14 +301,6 @@
       ]
     },
     {
-      "id": "fd_net_rpdev_opentodolist",
-      "name": "OpenTodoList",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "fd_co_adityarajput_alarmetrics",
       "name": "Alarmetrics",
       "score": 60,
@@ -418,8 +309,16 @@
       ]
     },
     {
-      "id": "fd_com_nicolasbrailo_vlcfreemote",
-      "name": "VlcFreemote",
+      "id": "fd_com_je_fontsmanager_samsung",
+      "name": "Fonts",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_me_ananas_hyperlinkknapsack",
+      "name": "Hyperlink Knapsack",
       "score": 60,
       "missing": [
         "português"
@@ -434,8 +333,16 @@
       ]
     },
     {
-      "id": "fd_com_je_fontsmanager_samsung",
-      "name": "Fonts",
+      "id": "fd_net_rpdev_opentodolist",
+      "name": "OpenTodoList",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_example_quickmdcapture",
+      "name": "QuickMDCapture",
       "score": 60,
       "missing": [
         "português"
@@ -458,16 +365,8 @@
       ]
     },
     {
-      "id": "fd_me_ananas_hyperlinkknapsack",
-      "name": "Hyperlink Knapsack",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_example_quickmdcapture",
-      "name": "QuickMDCapture",
+      "id": "fd_com_nicolasbrailo_vlcfreemote",
+      "name": "VlcFreemote",
       "score": 60,
       "missing": [
         "português"
@@ -498,126 +397,6 @@
       ]
     },
     {
-      "id": "fd_lu_knaff_alain_share_to_folder",
-      "name": "Share to folder",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_cena_whyiamhere",
-      "name": "Why am I here?",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_sithakuru_sinhala_keyboard",
-      "name": "Sithakuru",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_androidcrypt",
-      "name": "androidcrypt",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_shirakumo_ocelot",
-      "name": "Ocelot",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_red_pictionary_generator",
-      "name": "Pictionary Generator",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_informationsanarchistik_teapot_megamichi_duckrun",
-      "name": "DuckRun",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_nodomain_collectthecookies",
-      "name": "Collect the Cookies!",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aidinhut_simpletextcrypt",
-      "name": "Simple Text Crypt",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_markusfisch_android_wavelines",
-      "name": "Wave Lines Live Wallpaper",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_warsmash_phone",
-      "name": "Warsmash",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_kirkezz_rttt",
-      "name": "RTTT",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_djara_wafrn_rn",
-      "name": "WAFRN",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_nekohasekai_sfa",
-      "name": "sing-box",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_tailscale_ipn",
-      "name": "Tailscale",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "gh_350532622",
       "name": "Suwayomi JUI",
       "score": 65,
@@ -626,8 +405,40 @@
       ]
     },
     {
-      "id": "fd_org_nuclearfog_smither",
-      "name": "Smither",
+      "id": "port_android_1450955622",
+      "name": "Magpie Android",
+      "score": 65,
+      "missing": [
+        "ícone oficial"
+      ]
+    },
+    {
+      "id": "port_android_1486261460",
+      "name": "MH4U Project Zax",
+      "score": 65,
+      "missing": [
+        "ícone oficial"
+      ]
+    },
+    {
+      "id": "port_android_1384416800",
+      "name": "Alabaster Android",
+      "score": 65,
+      "missing": [
+        "ícone oficial"
+      ]
+    },
+    {
+      "id": "port_android_1507199961",
+      "name": "Tboidroid Duo",
+      "score": 65,
+      "missing": [
+        "ícone oficial"
+      ]
+    },
+    {
+      "id": "fd_net_helcel_beans",
+      "name": "Beans",
       "score": 65,
       "missing": [
         "português"
@@ -642,40 +453,8 @@
       ]
     },
     {
-      "id": "fd_net_helcel_beans",
-      "name": "Beans",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_scalepractice",
-      "name": "Scale Practice",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "fd_com_bugsdev2_bookaccio",
       "name": "Bookaccio Book Tracker",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_kittoku_osc",
-      "name": "Open SSTP Client",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_github_umercodez_sensorspot",
-      "name": "Sensor Spot",
       "score": 65,
       "missing": [
         "português"
@@ -690,6 +469,46 @@
       ]
     },
     {
+      "id": "fd_dev_medzik_librepass_android",
+      "name": "LibrePass",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_github_umercodez_sensorspot",
+      "name": "Sensor Spot",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_nekohasekai_sfa",
+      "name": "sing-box",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_nuclearfog_smither",
+      "name": "Smither",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_tailscale_ipn",
+      "name": "Tailscale",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
       "id": "fd_dev_trindadedev_tooltelegram",
       "name": "Tool Telegram",
       "score": 65,
@@ -698,8 +517,8 @@
       ]
     },
     {
-      "id": "fd_dev_medzik_librepass_android",
-      "name": "LibrePass",
+      "id": "fd_dev_djara_wafrn_rn",
+      "name": "WAFRN",
       "score": 65,
       "missing": [
         "português"
@@ -754,139 +573,19 @@
       ]
     },
     {
-      "id": "fd_top_kagg886_pmf",
-      "name": "Pixiv-MultiPlatform",
-      "score": 65,
+      "id": "gh_1380117",
+      "name": "Lantern",
+      "score": 70,
       "missing": [
-        "português"
+        "capturas de tela"
       ]
     },
     {
-      "id": "fd_com_resurrect_lrc_r",
-      "name": "Lrc-R",
-      "score": 65,
+      "id": "gh_azahar_emu_azahar",
+      "name": "Azahar",
+      "score": 70,
       "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_studio_okcode_open_alert_viewer",
-      "name": "Open Alert Viewer",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aistudio_snoredetector_afkwd",
-      "name": "Snore Detector",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_dumdum",
-      "name": "DumDum",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_kjxbyz_picguard",
-      "name": "PicGuard",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_hassaneltantawy_alazkar",
-      "name": "Al-Azkar",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_tadris_flang",
-      "name": "Flang",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_asafonov_blockbuster",
-      "name": "Block'Buster",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_yepgoryo_eggreturnshome",
-      "name": "Egg Returns Home",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_futuristicgoo_squealer",
-      "name": "Squealer",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_billthefarmer_crossword",
-      "name": "Crossword",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_sleistikow_roamingborders",
-      "name": "Roaming Borders",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_godau_fynn_moodledirect",
-      "name": "dawdle",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_mlm_games_musicore",
-      "name": "Musicore",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_cat_naval_florae",
-      "name": "Florae",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_at_krixec_ied",
-      "name": "IED",
-      "score": 65,
-      "missing": [
-        "português"
+        "capturas de tela"
       ]
     },
     {
@@ -898,11 +597,51 @@
       ]
     },
     {
+      "id": "gh_561396202",
+      "name": "EhViewer",
+      "score": 70,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_54820465",
+      "name": "AndroidTVLauncher",
+      "score": 70,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_119366440",
+      "name": "AppUpdate",
+      "score": 70,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
       "id": "gh_1204820321",
       "name": "Adns",
       "score": 70,
       "missing": [
         "português"
+      ]
+    },
+    {
+      "id": "gh_653120750",
+      "name": "Multi Calculator Android",
+      "score": 70,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_192032349",
+      "name": "Flutter Movie",
+      "score": 70,
+      "missing": [
+        "capturas de tela"
       ]
     },
     {
@@ -930,11 +669,19 @@
       ]
     },
     {
-      "id": "gh_1110851355",
-      "name": "Florid",
+      "id": "gh_296253606",
+      "name": "JetQuotes",
       "score": 70,
       "missing": [
-        "português"
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "gh_278958324",
+      "name": "NYTimes App",
+      "score": 70,
+      "missing": [
+        "capturas de tela"
       ]
     },
     {
@@ -954,232 +701,16 @@
       ]
     },
     {
-      "id": "fd_camp_werewolf_infraarcana",
-      "name": "Infra Arcana",
+      "id": "port_android_1423562212",
+      "name": "OpenXIII",
       "score": 70,
       "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_brokenpip3_fatto",
-      "name": "Fatto",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_enclavd_app",
-      "name": "Enclavd",
-      "score": 70,
-      "missing": [
-        "português"
+        "capturas de tela"
       ]
     },
     {
       "id": "fd_com_fr3ts0n_ecu_gui_androbd",
       "name": "AndrOBD",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_engender_app",
-      "name": "engender: transition journal",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_forthecommunity_torrentsdigger",
-      "name": "Torrents Digger",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_passwordstore_pando85",
-      "name": "Password Store (Passkey Edition)",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_perol_asdpl_play_pixivez_libre",
-      "name": "Pix-EzViewer",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_yacgroup_yacguide",
-      "name": "YacGuide",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_benibela_videlibri",
-      "name": "Library App VideLibri",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_ojrandom_paiesque",
-      "name": "PAIesque",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_tnmgl_ntodotxt",
-      "name": "ntodotxt",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_projects_medicationtracker",
-      "name": "MediTrak",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_georgsieber_customerdb",
-      "name": "Customer Database",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_maelchiotti_localmaterialnotes",
-      "name": "Material Notes",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_iiordanov_freebvnc",
-      "name": "bVNC Free",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_akylas_documentscanner",
-      "name": "OSS Document Scanner",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_bg_skylib",
-      "name": "Skylib",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_hardbacknutter_nevertoomanybooks",
-      "name": "NeverTooManyBooks",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_destructo_botox",
-      "name": "CleanSlate",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_piwigo_piwigo_ng",
-      "name": "Piwigo NG",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_castlewrath_hexpress",
-      "name": "Hexpress",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_ch_famoser_mensa",
-      "name": "ETH & UZH mensa Zürich",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_in_basulabs_shakealarmclock",
-      "name": "Shake Alarm Clock",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_samueljhuf_upnp_explorer",
-      "name": "UPnP Explorer",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_kaiserdragon_callforwardingstatus",
-      "name": "CallForwardingStatus",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_me_danb_retherm",
-      "name": "Retherm",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_colemakmods_keyboard_companion",
-      "name": "Keyboard Layout Companion",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_flasskamp_compete",
-      "name": "Compete",
       "score": 70,
       "missing": [
         "português"
@@ -1194,8 +725,192 @@
       ]
     },
     {
+      "id": "fd_de_kaiserdragon_callforwardingstatus",
+      "name": "CallForwardingStatus",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_destructo_botox",
+      "name": "CleanSlate",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_georgsieber_customerdb",
+      "name": "Customer Database",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_enclavd_app",
+      "name": "Enclavd",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_engender_app",
+      "name": "engender: transition journal",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_ch_famoser_mensa",
+      "name": "ETH & UZH mensa Zürich",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_brokenpip3_fatto",
+      "name": "Fatto",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_castlewrath_hexpress",
+      "name": "Hexpress",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_drdisagree_iconify_foss",
+      "name": "Iconify",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_camp_werewolf_infraarcana",
+      "name": "Infra Arcana",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_colemakmods_keyboard_companion",
+      "name": "Keyboard Layout Companion",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_benibela_videlibri",
+      "name": "Library App VideLibri",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
       "id": "fd_org_axpos_lovelaceav",
       "name": "LoveLaceAV",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_maelchiotti_localmaterialnotes",
+      "name": "Material Notes",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_projects_medicationtracker",
+      "name": "MediTrak",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_dimrnhhh_moneytopia",
+      "name": "Moneytopia",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_hardbacknutter_nevertoomanybooks",
+      "name": "NeverTooManyBooks",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_tnmgl_ntodotxt",
+      "name": "ntodotxt",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_akylas_documentscanner",
+      "name": "OSS Document Scanner",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_ojrandom_paiesque",
+      "name": "PAIesque",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_passwordstore_pando85",
+      "name": "Password Store (Passkey Edition)",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_piwigo_piwigo_ng",
+      "name": "Piwigo NG",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_perol_asdpl_play_pixivez_libre",
+      "name": "Pix-EzViewer",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_v4lpt_vpt_f012_ryp",
+      "name": "Rate Your Pics",
       "score": 70,
       "missing": [
         "português"
@@ -1218,6 +933,30 @@
       ]
     },
     {
+      "id": "fd_me_danb_retherm",
+      "name": "Retherm",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_in_basulabs_shakealarmclock",
+      "name": "Shake Alarm Clock",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_bg_skylib",
+      "name": "Skylib",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
       "id": "fd_com_github_webierta_tarifa_luz",
       "name": "Tarifa luz",
       "score": 70,
@@ -1226,24 +965,24 @@
       ]
     },
     {
-      "id": "fd_com_drdisagree_iconify_foss",
-      "name": "Iconify",
+      "id": "fd_org_forthecommunity_torrentsdigger",
+      "name": "Torrents Digger",
       "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_dimrnhhh_moneytopia",
-      "name": "Moneytopia",
+      "id": "fd_com_samueljhuf_upnp_explorer",
+      "name": "UPnP Explorer",
       "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_v4lpt_vpt_f012_ryp",
-      "name": "Rate Your Pics",
+      "id": "fd_com_yacgroup_yacguide",
+      "name": "YacGuide",
       "score": 70,
       "missing": [
         "português"
@@ -1330,246 +1069,6 @@
       ]
     },
     {
-      "id": "fd_de_singular_crystalball",
-      "name": "Crystal Ball",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_swgross_calorimeter",
-      "name": "Calorimeter",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_varlorg_unote",
-      "name": "uNote | microNote",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aisleron",
-      "name": "Lista de compras Aisleron",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_mlm_yadaw",
-      "name": "yadaw",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_callblocker",
-      "name": "Call Blocker",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_grappim_hateitorrateit_fdroid",
-      "name": "Hate It Or Rate It",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_ibbaa_keepitup",
-      "name": "Keep it up",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_sensors2_osc",
-      "name": "Sensors2OSC",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_y20k_trackbook",
-      "name": "Trackbook - Movement Recorder",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_cos_premy_mines",
-      "name": "Mines3D",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_baly_groceries_tracker_app",
-      "name": "Baly Groceries Tracker",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_mlm_wifi_exporter",
-      "name": "WiFi Exporter",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_exclude0122_xivpn",
-      "name": "XiVPN",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_waist_line",
-      "name": "Waistline",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_art_tessell_editor",
-      "name": "Tessella",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_ltrademark_hourly",
-      "name": "HRLY",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_gifboard",
-      "name": "GifBoard",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_wordtracer_app",
-      "name": "Word Tracer",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_inbox_pager",
-      "name": "Inbox Pager",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_me_proton_android_lumo",
-      "name": "Lumo",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_runnerup_free",
-      "name": "RunnerUp",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_ua_syt0r_kanji_fdroid",
-      "name": "Kanji Dojo",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_guruswarupa_launchh",
-      "name": "Launch - Minimalist Launcher",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_umerfarooq_littlerelay",
-      "name": "Little Relay",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_duenndns_gmdice",
-      "name": "GameMaster Dice",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_felixwiemuth_simplereminder",
-      "name": "SimpleReminder",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_daih_psychphinder",
-      "name": "psychphinder",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_fedilab_fediplan",
-      "name": "Fediplan",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vonglasow_michael_satstat",
-      "name": "SatStat",
-      "score": 70,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "revanced-manager",
       "name": "ReVanced Manager",
       "score": 75,
@@ -1578,8 +1077,8 @@
       ]
     },
     {
-      "id": "port_dolphin",
-      "name": "Dolphin Emulator",
+      "id": "revanced-gmscore",
+      "name": "ReVanced GmsCore",
       "score": 75,
       "missing": [
         "capturas de tela"
@@ -1588,6 +1087,14 @@
     {
       "id": "port_ppsspp",
       "name": "PPSSPP",
+      "score": 75,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "port_dolphin",
+      "name": "Dolphin Emulator",
       "score": 75,
       "missing": [
         "capturas de tela"
@@ -1604,22 +1111,6 @@
     {
       "id": "fd_com_metapurge_app",
       "name": "MetaPurge",
-      "score": 75,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_cc_calliope_mini",
-      "name": "Calliope mini",
-      "score": 75,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_ulysseszh_sunproxy",
-      "name": "SunProxy",
       "score": 75,
       "missing": [
         "português"
@@ -1644,6 +1135,14 @@
     {
       "id": "gh_231891447",
       "name": "Boundo",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "port_android_1492078494",
+      "name": "DantesInferno Android",
       "score": 80,
       "missing": [
         "português"
@@ -1682,54 +1181,6 @@
       ]
     },
     {
-      "id": "fd_io_github_rumcajs_offlinewebsearch",
-      "name": "Offline Web Search",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_fr_pierre_randogpx",
-      "name": "Rando GPX",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_micw_openphotoframe",
-      "name": "OpenPhotoFrame",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_cyberit_wasgeht",
-      "name": "Was geht App?",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_gurkenwerfer_calyx",
-      "name": "Calyx - Grow Tracker",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aj_wa_contact_adder",
-      "name": "WA Adder",
-      "score": 80,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "pu_hail",
       "name": "Hail",
       "score": 85,
@@ -1754,14 +1205,6 @@
       ]
     },
     {
-      "id": "fd_com_jbselfcompany_tyr",
-      "name": "Tyr - P2P Email",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "fd_com_meenbeese_chronos",
       "name": "Chronos",
       "score": 85,
@@ -1772,6 +1215,14 @@
     {
       "id": "fd_biz_binarysolutions_imageconverter",
       "name": "Image Converter",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_jbselfcompany_tyr",
+      "name": "Tyr - P2P Email",
       "score": 85,
       "missing": [
         "português"
@@ -1802,152 +1253,8 @@
       ]
     },
     {
-      "id": "fd_com_srkovnar_legacyphotoframe",
-      "name": "LegacyPhotoFrame",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_dcmcand_gymlog",
-      "name": "GymLog",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_mostafa_brickblast",
-      "name": "Brick Blast",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vaishnavmandlik_librestatus",
-      "name": "LibreStatus",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_ebraminio_bouncy",
-      "name": "Bouncy",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_mufradat_africaquiz",
-      "name": "Africa Quiz",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vinithreddybanda_whatsapstatus",
-      "name": "Whatsap Status",
-      "score": 85,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aeidolon_vaultexplorer",
-      "name": "Vault Explorer",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_hanan_bhatti_cobalt",
-      "name": "Cobalt",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_jemcik_jemrec",
-      "name": "JemRec",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_money_manager_ex",
-      "name": "Money Manager Ex",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_musivum_notenkladde",
-      "name": "Notenkladde",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_mlm_mages",
-      "name": "Mages",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_run_txtshr_txtshr",
-      "name": "txtshr",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
       "id": "fd_adb_captain",
       "name": "ADB Captain",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_proton_android_authenticator_fdroid",
-      "name": "Proton Authenticator",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_kompact",
-      "name": "Kompact - Image Editor",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_nightcode_luci",
-      "name": "Yet Another LuCI App",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_dev_calyptra_pappus",
-      "name": "Pappus Travel Planner",
       "score": 90,
       "missing": [
         "português"
@@ -1970,8 +1277,24 @@
       ]
     },
     {
-      "id": "fd_io_github_sak_read_it_later",
-      "name": "Read Later",
+      "id": "fd_com_hanan_bhatti_cobalt",
+      "name": "Cobalt",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_jemcik_jemrec",
+      "name": "JemRec",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_kompact",
+      "name": "Kompact - Image Editor",
       "score": 90,
       "missing": [
         "português"
@@ -1986,8 +1309,80 @@
       ]
     },
     {
+      "id": "fd_org_mlm_mages",
+      "name": "Mages",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_money_manager_ex",
+      "name": "Money Manager Ex",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_musivum_notenkladde",
+      "name": "Notenkladde",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_calyptra_pappus",
+      "name": "Pappus Travel Planner",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_proton_android_authenticator_fdroid",
+      "name": "Proton Authenticator",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_sak_read_it_later",
+      "name": "Read Later",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
       "id": "fd_com_signalsense_app",
       "name": "SignalSense – Network Switch Alerts",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_run_txtshr_txtshr",
+      "name": "txtshr",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_aeidolon_vaultexplorer",
+      "name": "Vault Explorer",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_nightcode_luci",
+      "name": "Yet Another LuCI App",
       "score": 90,
       "missing": [
         "português"
@@ -2026,16 +1421,64 @@
       ]
     },
     {
-      "id": "fd_tech_lolli_toolbox",
-      "name": "ServerBox",
+      "id": "fd_com_thothterm_debian",
+      "name": "ThothTerm • ThothDock",
       "score": 90,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_thothterm_debian",
-      "name": "ThothTerm • ThothDock",
+      "id": "fd_org_develz_crawl",
+      "name": "Dungeon Crawl Stone Soup",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_kapoue_hestia",
+      "name": "Hestia",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_unprompted_tildefriends_fdroid",
+      "name": "Tilde Friends",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_studio_coldstream_waste_works",
+      "name": "Waste Works",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vecturagames_android_app_passwordmaster",
+      "name": "Password Master",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_canapestudio_webmote",
+      "name": "Webmote – Remote for LG TV",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_knotwork_android",
+      "name": "Knotwork: build your agent",
       "score": 90,
       "missing": [
         "português"
@@ -2043,12 +1486,6 @@
     }
   ],
   "brokenMedia": [
-    {
-      "id": "revanced-manager",
-      "name": "ReVanced Manager",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
-    },
     {
       "id": "port_ppsspp",
       "name": "PPSSPP",
@@ -2078,6 +1515,18 @@
       "name": "GSYVideoPlayer",
       "field": "screenshot",
       "url": "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
+    },
+    {
+      "id": "revanced-manager",
+      "name": "ReVanced Manager",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
+    },
+    {
+      "id": "revanced-gmscore",
+      "name": "ReVanced GmsCore",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
     },
     {
       "id": "gh_516598834",
@@ -2116,94 +1565,22 @@
       "url": "https://github.com/user-attachments/assets/a5197458-d64a-4c6a-a6a3-9e1f36030205"
     },
     {
-      "id": "gh_561396202",
-      "name": "EhViewer",
-      "field": "screenshot",
-      "url": "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-01.webp"
-    },
-    {
-      "id": "gh_561396202",
-      "name": "EhViewer",
-      "field": "screenshot",
-      "url": "https://github.com/EhViewer-NekoInverter/Arts/blob/main/screenshot-02.webp"
-    },
-    {
       "id": "gh_54820465",
       "name": "AndroidTVLauncher",
       "field": "icon",
       "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
     },
     {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
-      "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
+      "id": "gh_1316755412",
+      "name": "Usque App",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/HEAD/fastlane/metadata/android/en-US/images/icon.png"
     },
     {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
+      "id": "gh_1316755412",
+      "name": "Usque App",
       "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch1.png"
-    },
-    {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
-      "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch2.png"
-    },
-    {
-      "id": "gh_54820465",
-      "name": "AndroidTVLauncher",
-      "field": "screenshot",
-      "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/screenshots/design_sketch3.png"
-    },
-    {
-      "id": "gh_119366440",
-      "name": "AppUpdate",
-      "field": "screenshot",
-      "url": "https://github.com/azhon/AppUpdate/blob/main/img/upgrade_link.png"
-    },
-    {
-      "id": "gh_119366440",
-      "name": "AppUpdate",
-      "field": "screenshot",
-      "url": "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_1.png"
-    },
-    {
-      "id": "gh_119366440",
-      "name": "AppUpdate",
-      "field": "screenshot",
-      "url": "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_2.png"
-    },
-    {
-      "id": "gh_119366440",
-      "name": "AppUpdate",
-      "field": "screenshot",
-      "url": "https://github.com/azhon/AppUpdate/blob/main/img/zh/zh_3.png"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/thanks.png"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页.PNG"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/首页1.PNG"
-    },
-    {
-      "id": "gh_188356313",
-      "name": "GZXTaoBaoAppFlutter",
-      "field": "screenshot",
-      "url": "https://github.com/GanZhiXiong/GZXTaoBaoAppFlutter/blob/master/preview_images/搜索结果List.PNG"
+      "url": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
     },
     {
       "id": "gh_604045886",
@@ -2224,28 +1601,10 @@
       "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/detail.png"
     },
     {
-      "id": "gh_192032349",
-      "name": "Flutter Movie",
+      "id": "gh_1305551246",
+      "name": "Gander",
       "field": "screenshot",
-      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios1.jpeg"
-    },
-    {
-      "id": "gh_192032349",
-      "name": "Flutter Movie",
-      "field": "screenshot",
-      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios2.jpeg"
-    },
-    {
-      "id": "gh_192032349",
-      "name": "Flutter Movie",
-      "field": "screenshot",
-      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios3.jpeg"
-    },
-    {
-      "id": "gh_192032349",
-      "name": "Flutter Movie",
-      "field": "screenshot",
-      "url": "https://github.com/o1298098/Flutter-Movie/blob/master/srceenshot/ios4.jpeg"
+      "url": "https://raw.githubusercontent.com/mokshablr/gander/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
     },
     {
       "id": "gh_206478384",
@@ -2272,16 +1631,10 @@
       "url": "https://upload-images.jianshu.io/upload_images/9305757-29f7facf2c51304f.png?imageMogr2/auto-orient/strip|imageView2/2/w/980/format/webp"
     },
     {
-      "id": "gh_296253606",
-      "name": "JetQuotes",
+      "id": "gh_874367603",
+      "name": "BegzarApp",
       "field": "screenshot",
-      "url": "https://github.com/Spikeysanju/JetQuotes/blob/master/art/jetquotes_preview_card.png"
-    },
-    {
-      "id": "gh_296253606",
-      "name": "JetQuotes",
-      "field": "screenshot",
-      "url": "https://github.com/TheCodeMonks/Notes-App/blob/master/screenshots/ANDROID%20ROOM%20DB%20DIAGRAM.jpg"
+      "url": "https://github.com/user-attachments/assets/1c5c49fa-a98f-458d-bf9b-942a78a2f298"
     },
     {
       "id": "gh_1157865223",
@@ -2306,12 +1659,6 @@
       "name": "Nightmare Mobile",
       "field": "screenshot",
       "url": "https://raw.githubusercontent.com/AbrahamPaulJ/nightmare-mobile/HEAD/media/screens.jpg"
-    },
-    {
-      "id": "gh_278958324",
-      "name": "NYTimes App",
-      "field": "screenshot",
-      "url": "https://github.com/TheCodeMonks/Notes-App/blob/master/screenshots/ANDROID%20ROOM%20DB%20DIAGRAM.jpg"
     },
     {
       "id": "gh_1238646111",
@@ -2410,6 +1757,12 @@
       "url": "https://github.com/user-attachments/assets/868031fc-0ddb-4a21-80c5-867fbd368235"
     },
     {
+      "id": "gh_92960080",
+      "name": "Lunary Ethereum Wallet",
+      "field": "screenshot",
+      "url": "http://rehanced.com/apps/lunary/githubbanner.png"
+    },
+    {
       "id": "gh_216512773",
       "name": "Uniapp Admin",
       "field": "screenshot",
@@ -2426,36 +1779,6 @@
       "name": "Uniapp Admin",
       "field": "screenshot",
       "url": "https://github.com/user-attachments/assets/65369fa3-a51c-4da0-bb1f-167aad91af98"
-    },
-    {
-      "id": "gh_1380117",
-      "name": "Lantern",
-      "field": "screenshot",
-      "url": "https://github.com/getlantern/.github/blob/main/resources/cover_page.png"
-    },
-    {
-      "id": "gh_1316755412",
-      "name": "Usque App",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/HEAD/fastlane/metadata/android/en-US/images/icon.png"
-    },
-    {
-      "id": "gh_1316755412",
-      "name": "Usque App",
-      "field": "screenshot",
-      "url": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
-    },
-    {
-      "id": "gh_874367603",
-      "name": "BegzarApp",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/1c5c49fa-a98f-458d-bf9b-942a78a2f298"
-    },
-    {
-      "id": "gh_92960080",
-      "name": "Lunary Ethereum Wallet",
-      "field": "screenshot",
-      "url": "http://rehanced.com/apps/lunary/githubbanner.png"
     },
     {
       "id": "fd_io_github_giuig_auraninja",
