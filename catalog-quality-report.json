@@ -1,19 +1,37 @@
 {
-  "generatedAt": "2026-12-29T13:52:14.128Z",
+  "generatedAt": "2026-12-29T14:53:24.622Z",
   "summary": {
-    "total": 2679,
-    "matched": 2429,
+    "total": 3327,
+    "matched": 3078,
     "iconsAdded": 0,
     "screenshotsAdded": 0,
-    "descriptionsTranslated": 2,
-    "descriptionsLocalized": 21,
-    "failedImages": 54,
+    "descriptionsTranslated": 0,
+    "descriptionsLocalized": 15,
+    "failedImages": 53,
     "averageQuality": 90
   },
   "appsNeedingAttention": [
     {
-      "id": "client_mihon",
-      "name": "Mihon",
+      "id": "client_cloudstream",
+      "name": "CloudStream",
+      "score": 35,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "client_grayjay",
+      "name": "Grayjay",
+      "score": 35,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "pu_installerx",
+      "name": "InstallerX Revived",
       "score": 35,
       "missing": [
         "ícone oficial",
@@ -277,6 +295,14 @@
       ]
     },
     {
+      "id": "fd_org_woheller69_lavatories",
+      "name": "LavSeeker",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
       "id": "gh_178835117",
       "name": "Pixiv Shaft",
       "score": 60,
@@ -391,6 +417,38 @@
     {
       "id": "fd_io_ahxxm_ic",
       "name": "Image Compressor",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_lu_knaff_alain_share_to_folder",
+      "name": "Share to folder",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_cena_whyiamhere",
+      "name": "Why am I here?",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_sithakuru_sinhala_keyboard",
+      "name": "Sithakuru",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_androidcrypt",
+      "name": "androidcrypt",
       "score": 60,
       "missing": [
         "português"
@@ -567,6 +625,54 @@
     {
       "id": "fd_io_github_mimoguz_tripeaksneue",
       "name": "TriPeaks NEUE",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_top_kagg886_pmf",
+      "name": "Pixiv-MultiPlatform",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_resurrect_lrc_r",
+      "name": "Lrc-R",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_studio_okcode_open_alert_viewer",
+      "name": "Open Alert Viewer",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_aistudio_snoredetector_afkwd",
+      "name": "Snore Detector",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_dumdum",
+      "name": "DumDum",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_kjxbyz_picguard",
+      "name": "PicGuard",
       "score": 65,
       "missing": [
         "português"
@@ -1069,16 +1175,144 @@
       ]
     },
     {
-      "id": "revanced-manager",
-      "name": "ReVanced Manager",
-      "score": 75,
+      "id": "fd_de_singular_crystalball",
+      "name": "Crystal Ball",
+      "score": 70,
       "missing": [
-        "capturas de tela"
+        "português"
       ]
     },
     {
-      "id": "revanced-gmscore",
-      "name": "ReVanced GmsCore",
+      "id": "fd_de_swgross_calorimeter",
+      "name": "Calorimeter",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_varlorg_unote",
+      "name": "uNote | microNote",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_aisleron",
+      "name": "Lista de compras Aisleron",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_mlm_yadaw",
+      "name": "yadaw",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_callblocker",
+      "name": "Call Blocker",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_grappim_hateitorrateit_fdroid",
+      "name": "Hate It Or Rate It",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_net_ibbaa_keepitup",
+      "name": "Keep it up",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_sensors2_osc",
+      "name": "Sensors2OSC",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_y20k_trackbook",
+      "name": "Trackbook - Movement Recorder",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_cos_premy_mines",
+      "name": "Mines3D",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_baly_groceries_tracker_app",
+      "name": "Baly Groceries Tracker",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_mlm_wifi_exporter",
+      "name": "WiFi Exporter",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_exclude0122_xivpn",
+      "name": "XiVPN",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_waist_line",
+      "name": "Waistline",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_art_tessell_editor",
+      "name": "Tessella",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_ltrademark_hourly",
+      "name": "HRLY",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "revanced-manager",
+      "name": "ReVanced Manager",
       "score": 75,
       "missing": [
         "capturas de tela"
@@ -1181,7 +1415,31 @@
       ]
     },
     {
-      "id": "pu_hail",
+      "id": "fd_io_github_rumcajs_offlinewebsearch",
+      "name": "Offline Web Search",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_fr_pierre_randogpx",
+      "name": "Rando GPX",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_micw_openphotoframe",
+      "name": "OpenPhotoFrame",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "pu_netguard",
       "name": "Hail",
       "score": 85,
       "missing": [
@@ -1247,6 +1505,30 @@
     {
       "id": "fd_dev_linwood_flow_nightly",
       "name": "Linwood Flow Nightly",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_srkovnar_legacyphotoframe",
+      "name": "LegacyPhotoFrame",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_dcmcand_gymlog",
+      "name": "GymLog",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_mostafa_brickblast",
+      "name": "Brick Blast",
       "score": 85,
       "missing": [
         "português"
@@ -1483,9 +1765,127 @@
       "missing": [
         "português"
       ]
+    },
+    {
+      "id": "fd_com_aradar_vibecheck",
+      "name": "Vibecheck: Private Mood Tracker",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_studio4plus_homerplayer2",
+      "name": "Homer Audio Player for Seniors",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_sherpr_app",
+      "name": "Sherpr",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_deskilo_app",
+      "name": "DesKilo",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_net_quietflare_cycluna",
+      "name": "Cycluna",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_opendataensemble_formulus",
+      "name": "Formulus",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_pritcloud_appstow",
+      "name": "AppStow",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_snood21_workprofilevpnswitcher",
+      "name": "Work Profile VPN Switcher",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_androidlabs_applistbackup",
+      "name": "AppListBackup",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_pinpoint",
+      "name": "Pinpoint - Personal POI Mapping",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_pascalstier_fossyprotokoll",
+      "name": "Fossy Protokoll",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_goushik_upiwallet",
+      "name": "UPI Expense Tracker",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vadimfrolov_duorem",
+      "name": "Duorem",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_mohasi_glucoglance",
+      "name": "Gluco Glance",
+      "score": 90,
+      "missing": [
+        "português"
+      ]
     }
   ],
   "brokenMedia": [
+    {
+      "id": "revanced-manager",
+      "name": "ReVanced Manager",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
+    },
     {
       "id": "port_ppsspp",
       "name": "PPSSPP",
@@ -1515,18 +1915,6 @@
       "name": "GSYVideoPlayer",
       "field": "screenshot",
       "url": "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
-    },
-    {
-      "id": "revanced-manager",
-      "name": "ReVanced Manager",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
-    },
-    {
-      "id": "revanced-gmscore",
-      "name": "ReVanced GmsCore",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
     },
     {
       "id": "gh_516598834",
@@ -1599,12 +1987,6 @@
       "name": "IdeaMemo",
       "field": "screenshot",
       "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/detail.png"
-    },
-    {
-      "id": "gh_1305551246",
-      "name": "Gander",
-      "field": "screenshot",
-      "url": "https://raw.githubusercontent.com/mokshablr/gander/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
     },
     {
       "id": "gh_206478384",
@@ -1779,6 +2161,12 @@
       "name": "Uniapp Admin",
       "field": "screenshot",
       "url": "https://github.com/user-attachments/assets/65369fa3-a51c-4da0-bb1f-167aad91af98"
+    },
+    {
+      "id": "gh_608766656",
+      "name": "FoodExpirationDates",
+      "field": "screenshot",
+      "url": "https://packages.codeberg.org/~izzy/fdroid/repo/com.lorenzovainigli.foodexpirationdates.foss/en-US/phoneScreenshots/02.jpg"
     },
     {
       "id": "fd_io_github_giuig_auraninja",

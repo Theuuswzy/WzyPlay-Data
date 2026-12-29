@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Test port eligibility rules
+        run: node --test scripts/port_rules.test.mjs
       - name: Normalize ports and emulators before validation
         run: node scripts/discover_ports.mjs
         env:

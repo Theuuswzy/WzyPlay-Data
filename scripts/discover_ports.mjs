@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { isAndroidApkAsset, isAndroidApkUrl, isPcPackageUrl, pcAsset, repositorySlug, requiresExternalData, hasExternalDataAsset } from './port_rules.mjs';
 
 const ROOT = process.cwd();
 const CATALOG_PATHS = [
@@ -11,10 +13,8 @@ const UA = {
   'User-Agent': 'WzyPlay-Port-Curator/1.0',
   Accept: 'application/vnd.github+json',
 };
-const EXTERNAL_DATA = /\\bobb\\b|obb[-_ ]?file|data[-_ ]files|game[-_ ]data|original[-_ ](?:game[-_ ])?(?:files|assets)|copy[-_ ](?:the[-_ ])?(?:game[-_ ])?(?:assets|data|files)|requires?[-_ ](?:the[-_ ])?(?:original[-_ ](?:game[-_ ])?)?(?:data|assets|files)|proprietary[-_ ]assets|commercial[-_ ]game[-_ ]data|legally[-_ ]obtained[-_ ](?:copy|files)/i;
 const EMULATOR = /\bemulator\b|emulador|ppsspp|duckstation|dolphin(?: emulator)?|melon.?ds|lemuroid|retroarch|mupen|pcsx|vita3k|citra|lime3ds|yuzu|gamecube|playstation 1|nintendo ds/i;
 const PORT = /\bport(?:ed|ing)?\b|source port|game engine port|reimplementation|game port/i;
-const BAD_ASSET = /source|symbols?|debug|mapping|checksum|sha\d*|\.asc$|\.sig$|\.idsig$/i;
 
 async function getJson(url) {
   const headers = { ...UA };
@@ -37,27 +37,14 @@ function formatSize(bytes) {
   return bytes >= 1048576 ? (bytes / 1048576).toFixed(1) + ' MB' : Math.round(bytes / 1024) + ' KB';
 }
 function androidAsset(assets) {
-  const candidates = (assets || []).filter(a => /\.apk$/i.test(a.name || '') && !BAD_ASSET.test(a.name || ''));
+  const candidates = (assets || []).filter(isAndroidApkAsset);
   return candidates.find(a => /arm64|aarch64|v8a/i.test(a.name)) ||
     candidates.find(a => /universal|all/i.test(a.name)) || candidates[0] || null;
-}
-function pcAsset(assets) {
-  const candidates = (assets || []).filter(a => {
-    const name = a.name || '';
-    if (BAD_ASSET.test(name)) return false;
-    return /\\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(name);
-  });
-  return candidates[0] || null;
 }
 function looksLikePort(repo, readme, release) {
   const hay = [repo.name, repo.description, ...(repo.topics || []), readme.slice(0, 90000), release.body]
     .filter(Boolean).join(' ');
   return PORT.test(hay) && !EMULATOR.test([repo.name, repo.description, ...(repo.topics || [])].join(' '));
-}
-function requiresExternalData(repo, readme, release) {
-  const hay = [repo.description, readme.slice(0, 90000), release.body]
-    .filter(Boolean).join(' ');
-  return EXTERNAL_DATA.test(hay);
 }
 function cleanDescription(value, fallback) {
   const text = String(value || '').replace(/\s+/g, ' ').trim();
@@ -141,19 +128,12 @@ async function discoverPorts(existing) {
   });
   return found.sort((a, b) => b.stars - a.stars);
 }
-function repositorySlug(app) {
-  if (app.githubRepo) return String(app.githubRepo).replace(/\\.git$/i, '');
-  const url = String(app.repoUrl || '');
-  const match = url.match(/github\.com\/([^/]+\/[^/?#]+)/i);
-  return match ? match[1].replace(/\\.git$/i, '') : '';
-}
-
 async function legacyPortNeedsExternalData(app) {
   const hay = [app.name, app.githubRepo, app.description].join(' ');
   if (/devilutionx|openmw|openxcom|xash3d|openrct2|fheroes2|sonic3air/i.test(hay)) return true;
 
   const slug = repositorySlug(app);
-  if (!slug) return EXTERNAL_DATA.test(app.description || '');
+  if (!slug) return requiresExternalData({ description: app.description || '' });
 
   let readme = await getText('https://raw.githubusercontent.com/' + slug + '/main/README.md');
   if (!readme) readme = await getText('https://raw.githubusercontent.com/' + slug + '/master/README.md');
@@ -161,9 +141,7 @@ async function legacyPortNeedsExternalData(app) {
 
   try {
     const release = await getJson('https://api.github.com/repos/' + slug + '/releases/latest');
-    return (release.assets || []).some(asset =>
-      /\\.obb$|(?:main|patch)[-_ ]?\\d+.*\\.zip$|(?:game|obb)[-_ ]?data/i.test(asset.name || '')
-    );
+    return hasExternalDataAsset(release.assets);
   } catch {
     return false;
   }
@@ -186,14 +164,14 @@ async function normalizeLegacy(apps) {
         app.category = 'Emuladores';
       } else if (String(app.platform || 'Android').toUpperCase() === 'PC') {
         const url = app.downloadUrl || '';
-        if (PORT.test(hay) && /\\.(exe|msi|dmg|appimage|deb|rpm)(?:$|[?#])/i.test(url)) {
+        if (PORT.test(hay) && isPcPackageUrl(url)) {
           app.category = 'Ports PC';
         } else {
           continue;
         }
       } else if (PORT.test(hay)) {
         const url = app.downloadUrl || '';
-        if (!/\\.apk(?:$|[?#])/i.test(url) || await legacyPortNeedsExternalData(app)) continue;
+        if (!isAndroidApkUrl(url) || await legacyPortNeedsExternalData(app)) continue;
         app.category = 'Ports Android';
       } else {
         const downloadable = Boolean(app.downloadUrl || app.packageName || app.githubRepo || app.repoUrl);
@@ -231,4 +209,7 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, 'ports-curation-report.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
   console.log('PORTS_CURATION=' + JSON.stringify(summary));
 }
-main().catch(error => { console.error(error); process.exit(1); });
+export { androidAsset, discoverPorts, normalizeLegacy, looksLikePort, legacyPortNeedsExternalData };
+if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
+  main().catch(error => { console.error(error); process.exit(1); });
+}
