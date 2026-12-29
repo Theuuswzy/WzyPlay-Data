@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T23:08:42.652Z",
+  "generatedAt": "2026-12-29T12:42:39.647Z",
   "summary": {
-    "total": 2683,
-    "matched": 2434,
+    "total": 3327,
+    "matched": 3080,
     "iconsAdded": 0,
-    "screenshotsAdded": 1,
+    "screenshotsAdded": 0,
     "descriptionsTranslated": 0,
-    "descriptionsLocalized": 22,
-    "failedImages": 75,
-    "averageQuality": 90
+    "descriptionsLocalized": 115,
+    "failedImages": 74,
+    "averageQuality": 88
   },
   "appsNeedingAttention": [
     {
@@ -51,24 +51,6 @@
     },
     {
       "id": "client_grayjay",
-      "name": "Grayjay",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "pu_installerx",
-      "name": "InstallerX Revived",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "pu_lspatch",
       "name": "Mihon",
       "score": 35,
       "missing": [
@@ -84,15 +66,6 @@
         "ícone oficial",
         "capturas de tela",
         "português"
-      ]
-    },
-    {
-      "id": "morphe-microg",
-      "name": "Morphe MicroG",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
       ]
     },
     {
@@ -258,16 +231,7 @@
     },
     {
       "id": "morphe-manager",
-      "name": "Morphe Manager",
-      "score": 50,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "cromite",
-      "name": "Cromite",
+      "name": "Grayjay",
       "score": 50,
       "missing": [
         "ícone oficial",
@@ -334,6 +298,238 @@
     {
       "id": "fd_org_woheller69_tlgemma",
       "name": "TLgemma ",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_woheller69_lavatories",
+      "name": "LavSeeker",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_chmouel_noisetimer",
+      "name": "Noise Timer",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_anchor_chain",
+      "name": "Anchor Chain",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_gdf_hema_timer",
+      "name": "GDF HEMA Timer",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_xvzan_simplemoneytracker",
+      "name": "Simple Money Tracker",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_alexjyong_babbypaint",
+      "name": "BabbyPaint",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_astrostrike_game",
+      "name": "Astro Strike",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_dailybeat_app",
+      "name": "DailyBeat",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_asafonov_spass",
+      "name": "Spass",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_codeg0blin_videowallpaper",
+      "name": "Video Live Wallpaper",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_autismprime_animationmaker",
+      "name": "Animation Maker",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_technicjelle_simple_audio_converter",
+      "name": "Simple Audio Converter",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_fir_tube",
+      "name": "FirTube",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sasas991_wolpanel",
+      "name": "Wol Panel",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_frabon_captainslog",
+      "name": "Captain's Log",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_symeonchen_wakeupscreen",
+      "name": "WakeUpScreen",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_unlicense_launcher",
+      "name": "UnlicenseLauncher",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_neion_nlchr2",
+      "name": "NeionLauncher",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_jayc180_rhythmengine",
+      "name": "Prog Metronome",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_ru_hugeping_reinstead",
+      "name": "RE:INSTEAD",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_glosdalen_app",
+      "name": "Glosdalen",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_jpi59_ethicnotes",
+      "name": "Ethic Notes",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_poretsky_tuningfork",
+      "name": "Tuning fork",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_fairytrick_fairymahjong",
+      "name": "Fairy Mahjong",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_jeffin_v_apiflow",
+      "name": "API Flow",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_net_dege_salmon",
+      "name": "Salmon",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_eu_domob_heliodos",
+      "name": "Heliodos",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_background_work_around",
+      "name": "BackgroundWorkAround",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_caniwebview_android",
+      "name": "CanIWebView",
       "score": 55,
       "missing": [
         "português"
@@ -454,6 +650,230 @@
     {
       "id": "fd_io_ahxxm_ic",
       "name": "Image Compressor",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_cat_naval_atalaya",
+      "name": "Atalaya",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_be_chvp_nanoledger",
+      "name": "NanoLedger",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_lu_knaff_alain_share_to_folder",
+      "name": "Share to folder",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sidhant_colorbook",
+      "name": "Colorbook : Drawing for Kids",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_cena_whyiamhere",
+      "name": "Why am I here?",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_ro_bucharest_transit",
+      "name": "Bucharest Transit",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_halftab_breakthrough",
+      "name": "BreakThrough",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_shivangsagar_presencia",
+      "name": "Presencia",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_fr_pierre_chiffreslettres",
+      "name": "Numbers & Letters",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_scarf_gc",
+      "name": "gc",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vipedev_kords2",
+      "name": "Kords ",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_x56_verify",
+      "name": "0x56erify",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_woheller69_arity",
+      "name": "ArityCalc",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_xmission_trevin_android_tangram",
+      "name": "Tangram",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_mrjohn6774_skypulse",
+      "name": "SkyPulse",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sidhant_triplematch",
+      "name": "Triple Match",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_sithakuru_sinhala_keyboard",
+      "name": "Sithakuru",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_rama_txori",
+      "name": "Txori",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_shapeshed_kiosk",
+      "name": "Kiosk",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_avmedia_remotevideocam",
+      "name": "Remote Video Camera",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_marionoll_wgautoconnect",
+      "name": "WG Auto Connect",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_hs_aalen_don",
+      "name": "Aalener Optik-Formelrechner",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_rama_tui",
+      "name": "Tūī",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_stopptanz_app",
+      "name": "Stopptanz",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_androidcrypt",
+      "name": "androidcrypt",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_cc_polysfaer_stochapop",
+      "name": "Stochastic Reminder",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_woheller69_level",
+      "name": "Bubble",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_wordgame_nian",
+      "name": "Nian",
       "score": 60,
       "missing": [
         "português"
@@ -614,6 +1034,310 @@
     {
       "id": "fd_io_github_mimoguz_tripeaksneue",
       "name": "TriPeaks NEUE",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_shuyu_gsygithub_gsygithubappflutter",
+      "name": "GSYGithubAppFlutter",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_siddharthagolu_fastlog",
+      "name": "FastLog",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sidhant_huespill",
+      "name": "Hue Spill",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_cookiesextractor_app",
+      "name": "Cookie Extractor",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_peer_topeer_global_send",
+      "name": "Global Send",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_randombits_intervaltimer",
+      "name": "Interval Timer",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_top_kagg886_pmf",
+      "name": "Pixiv-MultiPlatform",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_inky_fitnesscalendar",
+      "name": "Fitness Calendar",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_newsrssreader",
+      "name": "Lenta Reader",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_resurrect_lrc_r",
+      "name": "Lrc-R",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_life_furrer_m9",
+      "name": "M9",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_gameoftrees_gotweb_authenticator",
+      "name": "Gotweb",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_fpf_sentinellens",
+      "name": "Sentinel Lens",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_mv_qtlab",
+      "name": "QT Lab",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_studio_okcode_open_alert_viewer",
+      "name": "Open Alert Viewer",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_danilolutz_cubetimer",
+      "name": "CubeTimer",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_rtbishop_look4sat",
+      "name": "Look4Sat: Satellite tracker",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_aistudio_snoredetector_afkwd",
+      "name": "Snore Detector",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_kde_bettercounter",
+      "name": "BetterCounter",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_ezberlin_keinplan",
+      "name": "KeinPlan",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_shiyu_sime",
+      "name": "是语输入法",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_github_sourzo_a_rithist",
+      "name": "a-rithist",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_cliffracertech_soundaura",
+      "name": "SoundAura",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sidhant_jigsaw",
+      "name": "Jigsaw Solitaire",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vtrack",
+      "name": "Autometer",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_asafonov_accelerace",
+      "name": "Accelerrace",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_dev_fiedri_vibe",
+      "name": "Vibe - Music Player",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_amanoteam_flonne",
+      "name": "Goregram",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sidhant_einsteinriddle",
+      "name": "Einstein's Riddle",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_areada",
+      "name": "Areada",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_github_xiaoshihou_jiyi",
+      "name": "Jiyi",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_billthefarmer_buses",
+      "name": "Buses",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_dumdum",
+      "name": "DumDum",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_mymiggi_tankblick",
+      "name": "Tankblick",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_powerdino_splatoon3_companion",
+      "name": "Octo8",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_tech_xvanturing_freeproxy",
+      "name": "FreeProxy",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_chenyifaer_fafarunner",
+      "name": "FaFa Runner",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_kjxbyz_picguard",
+      "name": "PicGuard",
       "score": 65,
       "missing": [
         "português"
@@ -1060,409 +1784,257 @@
       ]
     },
     {
-      "id": "revanced-manager",
-      "name": "ReVanced Manager",
-      "score": 75,
-      "missing": [
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_dolphin",
-      "name": "Dolphin Emulator",
-      "score": 75,
-      "missing": [
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "port_ppsspp",
-      "name": "PPSSPP",
-      "score": 75,
-      "missing": [
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "client_aniyomi",
-      "name": "Aniyomi",
-      "score": 75,
-      "missing": [
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "fd_com_metapurge_app",
-      "name": "MetaPurge",
-      "score": 75,
+      "id": "fd_com_labnex_app",
+      "name": "LabNex for GitLab",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "syncthing-fork",
-      "name": "Syncthing-Fork",
-      "score": 80,
+      "id": "fd_io_github_nofuturekid_nova",
+      "name": "NOVA",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "gh_1249975515",
-      "name": "Skyadb",
-      "score": 80,
+      "id": "fd_org_blitzortung_android_app",
+      "name": "Blitzortung Lightning Monitor",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "gh_231891447",
-      "name": "Boundo",
-      "score": 80,
+      "id": "fd_cn_super12138_todo",
+      "name": "VerveDo",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_aeropayout_game",
-      "name": "AeroPayout",
-      "score": 80,
+      "id": "fd_com_byterdevs_rsswidget",
+      "name": "HomeFeed - RSS Widget",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_github_helltar_anpaside",
-      "name": "ANPASIDE",
-      "score": 80,
+      "id": "fd_dev_nemeyes_ncarousel",
+      "name": "NCarousel",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_dubrowgn_wattz",
-      "name": "Wattz",
-      "score": 80,
+      "id": "fd_cloud_phylum_drive",
+      "name": "Phylum Drive",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_bombfork_opensecretsanta",
-      "name": "Open Secret Santa",
-      "score": 80,
+      "id": "fd_com_ma_tehro",
+      "name": "Tehran Metro",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "gh_510342492",
-      "name": "Client",
-      "score": 85,
+      "id": "fd_com_tombursch_kitchenowl",
+      "name": "KitchenOwl",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_dev_armbat",
-      "name": "Armbat",
-      "score": 85,
+      "id": "fd_de_ciluvien_mensen",
+      "name": "mensen",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_jbselfcompany_tyr",
-      "name": "Tyr - P2P Email",
-      "score": 85,
+      "id": "fd_de_singular_crystalball",
+      "name": "Crystal Ball",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_meenbeese_chronos",
-      "name": "Chronos",
-      "score": 85,
+      "id": "fd_com_checkmk_unofficial_checkmk_monitoring",
+      "name": "Unofficial CheckMK Monitoring",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_biz_binarysolutions_imageconverter",
-      "name": "Image Converter",
-      "score": 85,
+      "id": "fd_com_codedead_advancedpassgen",
+      "name": "Advanced PassGen",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_fr_luteal_app",
-      "name": "Luteal",
-      "score": 85,
+      "id": "fd_com_siddarthkay_nullpointer",
+      "name": "null-pointer",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_bookorbit",
-      "name": "BookOrbit",
-      "score": 85,
+      "id": "fd_de_swgross_calorimeter",
+      "name": "Calorimeter",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_dev_linwood_flow_nightly",
-      "name": "Linwood Flow Nightly",
-      "score": 85,
+      "id": "fd_timur_prose",
+      "name": "ProseReader",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "pu_rethinkdns",
-      "name": "Hail",
-      "score": 90,
+      "id": "fd_com_aryanyadav_mylexicon",
+      "name": "MyLexicon",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_aeidolon_vaultexplorer",
-      "name": "Vault Explorer",
-      "score": 90,
+      "id": "fd_com_deedeedev_ytreader",
+      "name": "YtReader",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_hanan_bhatti_cobalt",
-      "name": "Cobalt",
-      "score": 90,
+      "id": "fd_ru_aleksandr_dccppthrottle",
+      "name": "DCC++Throttle",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_jemcik_jemrec",
-      "name": "JemRec",
-      "score": 90,
+      "id": "fd_net_timelegend_chaka_viewer_app",
+      "name": "Chaka Book Reader",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_money_manager_ex",
-      "name": "Money Manager Ex",
-      "score": 90,
+      "id": "fd_com_gpgapp",
+      "name": "GPG Key Manager",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_de_musivum_notenkladde",
-      "name": "Notenkladde",
-      "score": 90,
+      "id": "fd_com_sidhant_learnmath",
+      "name": "Learn Math",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_org_mlm_mages",
-      "name": "Mages",
-      "score": 90,
+      "id": "fd_io_github_vipaol_mobapp_game",
+      "name": "Mobapp Game",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_run_txtshr_txtshr",
-      "name": "txtshr",
-      "score": 90,
+      "id": "fd_net_pgaskin_remotedesktop",
+      "name": "Vento VNC/RDP Client",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_adb_captain",
-      "name": "ADB Captain",
-      "score": 90,
+      "id": "fd_com_nsheremet_filmlab",
+      "name": "FilmLab",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_proton_android_authenticator_fdroid",
-      "name": "Proton Authenticator",
-      "score": 90,
+      "id": "fd_com_avizitrx_sunrise_signal",
+      "name": "Sunrise Signal: Morning Wood Tracker",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_kompact",
-      "name": "Kompact - Image Editor",
-      "score": 90,
+      "id": "fd_si_jakobkreft_ontime",
+      "name": "OnTime - Presentation Timer",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_com_nightcode_luci",
-      "name": "Yet Another LuCI App",
-      "score": 90,
+      "id": "fd_com_topjohnwu_magisk",
+      "name": "Magisk",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_dev_calyptra_pappus",
-      "name": "Pappus Travel Planner",
-      "score": 90,
+      "id": "fd_app_varlorg_unote",
+      "name": "uNote | microNote",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_eu_darken_apl",
-      "name": "airplanes.live Flight Tracker",
-      "score": 90,
+      "id": "fd_com_aisleron",
+      "name": "Lista de compras Aisleron",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_bitscoper_bitscoper_cyberkit",
-      "name": "Bitscoper CyberKit",
-      "score": 90,
+      "id": "fd_com_resurrect_flac_r",
+      "name": "Flac-R",
+      "score": 70,
       "missing": [
         "português"
       ]
     },
     {
-      "id": "fd_io_github_sak_read_it_later",
-      "name": "Read Later",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_mintux_kueaplan",
-      "name": "KüA-Plan",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_signalsense_app",
-      "name": "SignalSense – Network Switch Alerts",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_pwhs_universalantisplit",
-      "name": "Universal Anti-Split",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_bodysignal_app",
-      "name": "Body Signal",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_boldwallet",
-      "name": "Bold Bitcoin Wallet",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_evcc_android",
-      "name": "evcc - smart charging",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_tech_lolli_toolbox",
-      "name": "ServerBox",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_thothterm_debian",
-      "name": "ThothTerm • ThothDock",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_develz_crawl",
-      "name": "Dungeon Crawl Stone Soup",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_kapoue_hestia",
-      "name": "Hestia",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_unprompted_tildefriends_fdroid",
-      "name": "Tilde Friends",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_studio_coldstream_waste_works",
-      "name": "Waste Works",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vecturagames_android_app_passwordmaster",
-      "name": "Password Master",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_canapestudio_webmote",
-      "name": "Webmote – Remote for LG TV",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_knotwork_android",
-      "name": "Knotwork: build your agent",
-      "score": 90,
+      "id": "fd_dev_arthurcose_languagedex",
+      "name": "Language Dex",
+      "score": 70,
       "missing": [
         "português"
       ]
@@ -1470,14 +2042,8 @@
   ],
   "brokenMedia": [
     {
-      "id": "revanced-manager",
-      "name": "ReVanced Manager",
-      "field": "icon",
-      "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
-    },
-    {
       "id": "revanced-gmscore",
-      "name": "Tubular",
+      "name": "ReVanced GmsCore",
       "field": "icon",
       "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
     },
@@ -1512,16 +2078,16 @@
       "url": "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
     },
     {
-      "id": "gh_60561834",
-      "name": "Android",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/713d71c5-3dec-4ec4-a3f2-8d28d025a9c6"
-    },
-    {
       "id": "gh_516598834",
       "name": "Saber",
       "field": "icon",
       "url": "https://raw.githubusercontent.com/saber-notes/saber/HEAD/metadata/en-US/images/icon.png"
+    },
+    {
+      "id": "gh_60561834",
+      "name": "Android",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/713d71c5-3dec-4ec4-a3f2-8d28d025a9c6"
     },
     {
       "id": "gh_1109834595",
@@ -1704,18 +2270,6 @@
       "url": "https://upload-images.jianshu.io/upload_images/9305757-29f7facf2c51304f.png?imageMogr2/auto-orient/strip|imageView2/2/w/980/format/webp"
     },
     {
-      "id": "gh_1157865223",
-      "name": "Otter Music",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/a20b5785-c4b3-4f44-86d9-f07350caf873"
-    },
-    {
-      "id": "gh_1157865223",
-      "name": "Otter Music",
-      "field": "screenshot",
-      "url": "https://github.com/user-attachments/assets/475cb456-ed0f-40e9-829d-a746dffd2688"
-    },
-    {
       "id": "gh_296253606",
       "name": "JetQuotes",
       "field": "screenshot",
@@ -1726,6 +2280,18 @@
       "name": "JetQuotes",
       "field": "screenshot",
       "url": "https://github.com/TheCodeMonks/Notes-App/blob/master/screenshots/ANDROID%20ROOM%20DB%20DIAGRAM.jpg"
+    },
+    {
+      "id": "gh_1157865223",
+      "name": "Otter Music",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/a20b5785-c4b3-4f44-86d9-f07350caf873"
+    },
+    {
+      "id": "gh_1157865223",
+      "name": "Otter Music",
+      "field": "screenshot",
+      "url": "https://github.com/user-attachments/assets/475cb456-ed0f-40e9-829d-a746dffd2688"
     },
     {
       "id": "gh_1360065819",
