@@ -1,43 +1,16 @@
 {
-  "generatedAt": "2026-12-29T16:21:57.612Z",
+  "generatedAt": "2026-12-30T13:02:45.755Z",
   "summary": {
-    "total": 3327,
-    "matched": 3078,
+    "total": 3972,
+    "matched": 3726,
     "iconsAdded": 0,
     "screenshotsAdded": 0,
     "descriptionsTranslated": 0,
-    "descriptionsLocalized": 15,
-    "failedImages": 56,
-    "averageQuality": 90
+    "descriptionsLocalized": 24,
+    "failedImages": 57,
+    "averageQuality": 89
   },
   "appsNeedingAttention": [
-    {
-      "id": "client_cloudstream",
-      "name": "CloudStream",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "client_grayjay",
-      "name": "Grayjay",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "pu_installerx",
-      "name": "InstallerX Revived",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
     {
       "id": "port_android_1428877004",
       "name": "DriftWM For Android",
@@ -45,15 +18,6 @@
       "missing": [
         "ícone oficial",
         "português"
-      ]
-    },
-    {
-      "id": "morphe-microg",
-      "name": "Morphe MicroG",
-      "score": 45,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
       ]
     },
     {
@@ -190,15 +154,6 @@
       ]
     },
     {
-      "id": "cromite",
-      "name": "Cromite",
-      "score": 50,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
       "id": "gh_188356313",
       "name": "GZXTaoBaoAppFlutter",
       "score": 50,
@@ -297,6 +252,54 @@
     {
       "id": "fd_org_woheller69_lavatories",
       "name": "LavSeeker",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_zoffcc_applications_tofshare",
+      "name": "ToFShare",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_github_shadowsocks_plugin_v2ray",
+      "name": "V2ray Plugin",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_andicodes_vergissnix",
+      "name": "VergissNix",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_jl_musicalnotes",
+      "name": "Musical Notes",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_audioattack_openlink",
+      "name": "Easy Open Link",
+      "score": 55,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_agrigolo_opendrummer",
+      "name": "OpenDrummer - Drum Loops",
       "score": 55,
       "missing": [
         "português"
@@ -449,6 +452,70 @@
     {
       "id": "fd_com_androidcrypt",
       "name": "androidcrypt",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_shirakumo_ocelot",
+      "name": "Ocelot",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_red_pictionary_generator",
+      "name": "Pictionary Generator",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_informationsanarchistik_teapot_megamichi_duckrun",
+      "name": "DuckRun",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_nodomain_collectthecookies",
+      "name": "Collect the Cookies!",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_aidinhut_simpletextcrypt",
+      "name": "Simple Text Crypt",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_markusfisch_android_wavelines",
+      "name": "Wave Lines Live Wallpaper",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_net_warsmash_phone",
+      "name": "Warsmash",
+      "score": 60,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_kirkezz_rttt",
+      "name": "RTTT",
       "score": 60,
       "missing": [
         "português"
@@ -673,6 +740,94 @@
     {
       "id": "fd_com_kjxbyz_picguard",
       "name": "PicGuard",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_hassaneltantawy_alazkar",
+      "name": "Al-Azkar",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_tadris_flang",
+      "name": "Flang",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_asafonov_blockbuster",
+      "name": "Block'Buster",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_yepgoryo_eggreturnshome",
+      "name": "Egg Returns Home",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_futuristicgoo_squealer",
+      "name": "Squealer",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_billthefarmer_crossword",
+      "name": "Crossword",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_sleistikow_roamingborders",
+      "name": "Roaming Borders",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_godau_fynn_moodledirect",
+      "name": "dawdle",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_mlm_games_musicore",
+      "name": "Musicore",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_cat_naval_florae",
+      "name": "Florae",
+      "score": 65,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_at_krixec_ied",
+      "name": "IED",
       "score": 65,
       "missing": [
         "português"
@@ -1311,8 +1466,120 @@
       ]
     },
     {
+      "id": "fd_com_gifboard",
+      "name": "GifBoard",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_wordtracer_app",
+      "name": "Word Tracer",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_net_inbox_pager",
+      "name": "Inbox Pager",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_me_proton_android_lumo",
+      "name": "Lumo",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_org_runnerup_free",
+      "name": "RunnerUp",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_ua_syt0r_kanji_fdroid",
+      "name": "Kanji Dojo",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_guruswarupa_launchh",
+      "name": "Launch - Minimalist Launcher",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_umerfarooq_littlerelay",
+      "name": "Little Relay",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_duenndns_gmdice",
+      "name": "GameMaster Dice",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_felixwiemuth_simplereminder",
+      "name": "SimpleReminder",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_daih_psychphinder",
+      "name": "psychphinder",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_app_fedilab_fediplan",
+      "name": "Fediplan",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vonglasow_michael_satstat",
+      "name": "SatStat",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
+    },
+    {
       "id": "revanced-manager",
-      "name": "ReVanced Manager",
+      "name": "CloudStream",
+      "score": 75,
+      "missing": [
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "rvx-manager",
+      "name": "Grayjay",
       "score": 75,
       "missing": [
         "capturas de tela"
@@ -1345,6 +1612,22 @@
     {
       "id": "fd_com_metapurge_app",
       "name": "MetaPurge",
+      "score": 75,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_cc_calliope_mini",
+      "name": "Calliope mini",
+      "score": 75,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_ulysseszh_sunproxy",
+      "name": "SunProxy",
       "score": 75,
       "missing": [
         "português"
@@ -1433,6 +1716,30 @@
     {
       "id": "fd_io_github_micw_openphotoframe",
       "name": "OpenPhotoFrame",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_de_cyberit_wasgeht",
+      "name": "Was geht App?",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_gurkenwerfer_calyx",
+      "name": "Calyx - Grow Tracker",
+      "score": 80,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_aj_wa_contact_adder",
+      "name": "WA Adder",
       "score": 80,
       "missing": [
         "português"
@@ -1529,6 +1836,38 @@
     {
       "id": "fd_com_mostafa_brickblast",
       "name": "Brick Blast",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vaishnavmandlik_librestatus",
+      "name": "LibreStatus",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_io_github_ebraminio_bouncy",
+      "name": "Bouncy",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_mufradat_africaquiz",
+      "name": "Africa Quiz",
+      "score": 85,
+      "missing": [
+        "português"
+      ]
+    },
+    {
+      "id": "fd_com_vinithreddybanda_whatsapstatus",
+      "name": "Whatsap Status",
       "score": 85,
       "missing": [
         "português"
@@ -1685,204 +2024,12 @@
       "missing": [
         "português"
       ]
-    },
-    {
-      "id": "fd_com_boldwallet",
-      "name": "Bold Bitcoin Wallet",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_evcc_android",
-      "name": "evcc - smart charging",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_thothterm_debian",
-      "name": "ThothTerm • ThothDock",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_develz_crawl",
-      "name": "Dungeon Crawl Stone Soup",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_kapoue_hestia",
-      "name": "Hestia",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_unprompted_tildefriends_fdroid",
-      "name": "Tilde Friends",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_studio_coldstream_waste_works",
-      "name": "Waste Works",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vecturagames_android_app_passwordmaster",
-      "name": "Password Master",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_canapestudio_webmote",
-      "name": "Webmote – Remote for LG TV",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_app_knotwork_android",
-      "name": "Knotwork: build your agent",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_aradar_vibecheck",
-      "name": "Vibecheck: Private Mood Tracker",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_studio4plus_homerplayer2",
-      "name": "Homer Audio Player for Seniors",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_sherpr_app",
-      "name": "Sherpr",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_deskilo_app",
-      "name": "DesKilo",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_quietflare_cycluna",
-      "name": "Cycluna",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_opendataensemble_formulus",
-      "name": "Formulus",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_pritcloud_appstow",
-      "name": "AppStow",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_io_github_snood21_workprofilevpnswitcher",
-      "name": "Work Profile VPN Switcher",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_androidlabs_applistbackup",
-      "name": "AppListBackup",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_pinpoint",
-      "name": "Pinpoint - Personal POI Mapping",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_pascalstier_fossyprotokoll",
-      "name": "Fossy Protokoll",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_goushik_upiwallet",
-      "name": "UPI Expense Tracker",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_vadimfrolov_duorem",
-      "name": "Duorem",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_com_mohasi_glucoglance",
-      "name": "Gluco Glance",
-      "score": 90,
-      "missing": [
-        "português"
-      ]
     }
   ],
   "brokenMedia": [
     {
       "id": "revanced-manager",
-      "name": "ReVanced Manager",
+      "name": "CloudStream",
       "field": "icon",
       "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
     },
@@ -1987,30 +2134,6 @@
       "name": "IdeaMemo",
       "field": "screenshot",
       "url": "https://raw.githubusercontent.com/ldlywt/IdeaMemo/HEAD/screenshots/en/detail.png"
-    },
-    {
-      "id": "gh_722933925",
-      "name": "Bangumi",
-      "field": "screenshot",
-      "url": "https://img.xiaoyv.com.cn/image/bangumi/poster-1.jpg?_"
-    },
-    {
-      "id": "gh_722933925",
-      "name": "Bangumi",
-      "field": "screenshot",
-      "url": "https://img.xiaoyv.com.cn/image/bangumi/poster-2.jpg?_"
-    },
-    {
-      "id": "gh_722933925",
-      "name": "Bangumi",
-      "field": "screenshot",
-      "url": "https://img.xiaoyv.com.cn/image/bangumi/poster-3.jpg?_"
-    },
-    {
-      "id": "gh_722933925",
-      "name": "Bangumi",
-      "field": "screenshot",
-      "url": "https://img.xiaoyv.com.cn/image/bangumi/poster-4.jpg?_"
     },
     {
       "id": "gh_206478384",
@@ -2215,6 +2338,36 @@
       "name": "Auraninja",
       "field": "screenshot",
       "url": "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.auraninja/en-US/phoneScreenshots/Screenshot_20260330-081618_Auraninja.png"
+    },
+    {
+      "id": "fd_com_eipna_centsation",
+      "name": "Centsation",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/com.eipna.centsation/en-US/phoneScreenshots/screenshot_1.jpg"
+    },
+    {
+      "id": "fd_com_eipna_centsation",
+      "name": "Centsation",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/com.eipna.centsation/en-US/phoneScreenshots/screenshot_2.jpg"
+    },
+    {
+      "id": "fd_com_eipna_centsation",
+      "name": "Centsation",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/com.eipna.centsation/en-US/phoneScreenshots/screenshot_3.jpg"
+    },
+    {
+      "id": "fd_com_eipna_centsation",
+      "name": "Centsation",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/com.eipna.centsation/en-US/phoneScreenshots/screenshot_4.jpg"
+    },
+    {
+      "id": "fd_com_eipna_centsation",
+      "name": "Centsation",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/com.eipna.centsation/en-US/phoneScreenshots/screenshot_5.jpg"
     }
   ]
 }
