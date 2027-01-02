@@ -1,28 +1,19 @@
 {
-  "generatedAt": "2027-01-01T13:53:11.442Z",
+  "generatedAt": "2027-01-02T12:32:24.426Z",
   "summary": {
-    "total": 4899,
-    "matched": 1200,
+    "total": 4903,
+    "matched": 4651,
     "iconsAdded": 0,
     "screenshotsAdded": 0,
-    "descriptionsTranslated": 7,
-    "descriptionsLocalized": 1,
-    "failedImages": 72,
+    "descriptionsTranslated": 1,
+    "descriptionsLocalized": 8,
+    "failedImages": 77,
     "averageQuality": 89
   },
   "appsNeedingAttention": [
     {
-      "id": "client_cloudstream",
-      "name": "CloudStream",
-      "score": 35,
-      "missing": [
-        "ícone oficial",
-        "capturas de tela"
-      ]
-    },
-    {
-      "id": "client_mihon",
-      "name": "Mihon",
+      "id": "client_grayjay",
+      "name": "Grayjay",
       "score": 35,
       "missing": [
         "ícone oficial",
@@ -45,6 +36,15 @@
       "missing": [
         "ícone oficial",
         "português"
+      ]
+    },
+    {
+      "id": "morphe-microg",
+      "name": "Morphe MicroG",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
       ]
     },
     {
@@ -172,6 +172,24 @@
       ]
     },
     {
+      "id": "port_android_1520573629",
+      "name": "DeadSpace2 Android",
+      "score": 45,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
+      "id": "morphe-manager",
+      "name": "Mihon",
+      "score": 50,
+      "missing": [
+        "ícone oficial",
+        "capturas de tela"
+      ]
+    },
+    {
       "id": "cromite",
       "name": "Cromite",
       "score": 50,
@@ -181,8 +199,8 @@
       ]
     },
     {
-      "id": "morphe-manager",
-      "name": "Morphe Manager",
+      "id": "frost-facebook",
+      "name": "Frost para Facebook",
       "score": 50,
       "missing": [
         "ícone oficial",
@@ -432,14 +450,6 @@
     {
       "id": "fd_com_emmanuelmess_itsdicey",
       "name": "Its Dicey!",
-      "score": 55,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_de_toshsoft_tsvnc",
-      "name": "TSVNC",
       "score": 55,
       "missing": [
         "português"
@@ -808,14 +818,6 @@
     {
       "id": "fd_com_lindevhard_android_raspfinder",
       "name": "RaspFinder",
-      "score": 60,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_net_basov_lws_fdroid",
-      "name": "lWS",
       "score": 60,
       "missing": [
         "português"
@@ -1256,14 +1258,6 @@
     {
       "id": "fd_ru_meefik_linuxdeploy",
       "name": "Linux Deploy",
-      "score": 65,
-      "missing": [
-        "português"
-      ]
-    },
-    {
-      "id": "fd_org_pipoypipagames_cowsrevenge",
-      "name": "Cow's Revenge",
       "score": 65,
       "missing": [
         "português"
@@ -2028,12 +2022,20 @@
       "missing": [
         "português"
       ]
+    },
+    {
+      "id": "fd_com_github_webierta_carfoin",
+      "name": "Carfoin",
+      "score": 70,
+      "missing": [
+        "português"
+      ]
     }
   ],
   "brokenMedia": [
     {
-      "id": "revanced-gmscore",
-      "name": "ReVanced GmsCore",
+      "id": "revanced-manager",
+      "name": "ReVanced Manager",
       "field": "icon",
       "url": "https://raw.githubusercontent.com/ReVanced/revanced-branding/main/assets/revanced-logo/revanced-logo.png"
     },
@@ -2134,12 +2136,6 @@
       "url": "https://github.com/JackyAndroid/AndroidTVLauncher/blob/master/Cat/src/main/res/mipmap-xxhdpi/ic_launcher.jpg"
     },
     {
-      "id": "gh_676949780",
-      "name": "Openlib",
-      "field": "screenshot",
-      "url": "https://www.gnu.org/graphics/gplv3-127x51.png"
-    },
-    {
       "id": "gh_1316755412",
       "name": "Usque App",
       "field": "icon",
@@ -2198,6 +2194,12 @@
       "name": "BegzarApp",
       "field": "screenshot",
       "url": "https://github.com/user-attachments/assets/1c5c49fa-a98f-458d-bf9b-942a78a2f298"
+    },
+    {
+      "id": "gh_1328301514",
+      "name": "MeloX Android",
+      "field": "icon",
+      "url": "https://raw.githubusercontent.com/MeloX-Third/MeloX-Android/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
     },
     {
       "id": "gh_1157865223",
@@ -2320,6 +2322,12 @@
       "url": "https://github.com/user-attachments/assets/868031fc-0ddb-4a21-80c5-867fbd368235"
     },
     {
+      "id": "gh_92960080",
+      "name": "Lunary Ethereum Wallet",
+      "field": "screenshot",
+      "url": "http://rehanced.com/apps/lunary/githubbanner.png"
+    },
+    {
       "id": "gh_216512773",
       "name": "Uniapp Admin",
       "field": "screenshot",
@@ -2336,12 +2344,6 @@
       "name": "Uniapp Admin",
       "field": "screenshot",
       "url": "https://github.com/user-attachments/assets/65369fa3-a51c-4da0-bb1f-167aad91af98"
-    },
-    {
-      "id": "gh_92960080",
-      "name": "Lunary Ethereum Wallet",
-      "field": "screenshot",
-      "url": "http://rehanced.com/apps/lunary/githubbanner.png"
     },
     {
       "id": "fd_io_github_giuig_auraninja",
@@ -2432,6 +2434,36 @@
       "name": "ImageType | Accessible Editor",
       "field": "screenshot",
       "url": "https://apt.izzysoft.de/fdroid/repo/com.ahmedsamy.imagetype/en-US/phoneScreenshots/Screenshot_05.jpg"
+    },
+    {
+      "id": "fd_io_github_tiefseetauchner_tiefprompt",
+      "name": "tiefprompt",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/io.github.tiefseetauchner.tiefprompt/en-US/phoneScreenshots/home_screen_dark_.png"
+    },
+    {
+      "id": "fd_io_github_tiefseetauchner_tiefprompt",
+      "name": "tiefprompt",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/io.github.tiefseetauchner.tiefprompt/en-US/phoneScreenshots/load_script_default_.png"
+    },
+    {
+      "id": "fd_io_github_tiefseetauchner_tiefprompt",
+      "name": "tiefprompt",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/io.github.tiefseetauchner.tiefprompt/en-US/phoneScreenshots/prompter_screen_OpenDyslexic_.png"
+    },
+    {
+      "id": "fd_io_github_tiefseetauchner_tiefprompt",
+      "name": "tiefprompt",
+      "field": "screenshot",
+      "url": "https://apt.izzysoft.de/fdroid/repo/io.github.tiefseetauchner.tiefprompt/en-US/phoneScreenshots/prompter_screen_roboto_.png"
+    },
+    {
+      "id": "fd_de_georgelsas_tuttocounter",
+      "name": "Tutto Counter",
+      "field": "icon",
+      "url": "https://f-droid.org/repo/de.georgelsas.tuttocounter/en-US/icon_Jv3URSp9rEnZWjTAUFMWQ-Tn-hy03mUlQjfvzSntshc=.png"
     },
     {
       "id": "fd_tk_giesecke_disaster_radio",
